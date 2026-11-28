@@ -19,6 +19,12 @@ A first step for engaging diverse communities is mapping the coverage of the CO:
 
 The next step is to determine which communities the CO could seek to engage. This might result on a long list. The CO can prepare a strategy of which communities will be approached first, based on the resources available such as time and volunteers, and on whether said communities have their own organisations. Approaching community leaders can facilitate contact points, as they are aware of the needs and issues their communities face. An open and honest listening attitude is of high relevance during all the exchanges.
 
+When you approach a community, go to where its members already are rather than expecting them to come to you. Choose times, venues and spaces that suit them, and co-create engagement activities with them. This builds a sense of ownership and reduces the feeling of outsiders taking over, which matters most where there is a history of distrust towards researchers or authorities (Schuerz et al., 2026). Where a community is wary, start with a less contentious entry point: one marine project found fishers far more willing to report sightings of sea turtles, which they see as a lucky charm, than of dolphins, which compete with them for fish (MarineVertebrates; Schuerz et al., 2026).
+
+{% hint style="info" %}
+"Because everyone can't go to the library, we have to go where they are." — a practitioner from a library-based citizen science initiative (Schuerz et al., 2026)
+{% endhint %}
+
 It is important to note that engaging diverse communities is an ongoing process that develops slowly. Building up connections with communities that are not yet participating takes time and requires dedicated attention. It is possible that the various communities will not be represented in a CO. However, it is important to stay open to all groups and make sure the interests and voices of the community at large are well represented in the CO.
 
 On a final note, it is worth to note that it will be impossible for a CO to engage all the communities, however the toolkit offers various resources that cover specific groups which can be used when required.
@@ -51,6 +57,10 @@ _(not yet identified)_
 
 [https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/](https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/)
 
+**PAPER**: **Social impact and the value of inclusion in citizen science** analyses 23 inclusive citizen science initiatives across Europe, the strategies they used to overcome barriers to participation, and what inclusion achieved for participants, communities and society. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
+
+**PAPER**: **'Hard to reach' or 'easy to ignore'** offers strategies and reflections from citizen social science on including co-researchers from groups that are often described as hard to reach. [https://doi.org/10.22323/1.393.0017](https://doi.org/10.22323/1.393.0017)
+
 **FURTHER READING**: CitiMeasure’s **Guidelines on Competencies for Digital Inclusion**. These guidelines unpack 27 clusters of skills, knowledge, and attitudes for digital inclusion of different actors in citizen science projects, as well as 32 specific recommendations on how to enhance those competencies better. [https://citimeasure.eu/inclusion-guidelines/#page=1](https://citimeasure.eu/inclusion-guidelines/#page=1)
 
 ## You may also be interested in…
@@ -74,5 +84,9 @@ Fletcher, A. (2008). _Hart’s Ladder of Participation_. [https://higherlogicdow
 Nadasdy, Paul. “The Politics of Tek: Power and the ‘Integration’ of Knowledge.” _Arctic Anthropology_, vol. 36, no. 1/2, 1999, pp. 1–18. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf).
 
 Oxfam (2022). _Beyond Consultation: Unpacking the most essential components of meaningful participation by refugee leaders_. [https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/](https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/)
+
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
+
+Wöhrer, V., Buchner, T., Kerschhofer-Puhalo, N., Kieslinger, B., Mayer, K., Schuerz, S., Streicher, B., et al. (2021). 'Hard to reach' or 'easy to ignore'. Strategies and reflections on including co-researchers. _Proceedings of Austrian Citizen Science Conference 2020 — PoS(ACSC2020)_, 017. [https://doi.org/10.22323/1.393.0017](https://doi.org/10.22323/1.393.0017)
 
 YouCount (2022). _Inclusive & transformative Citizen Social Science with young people_. [https://www.youcountproject.eu/blog/10-key-learnings-from-our-webinars](https://www.youcountproject.eu/blog/10-key-learnings-from-our-webinars)

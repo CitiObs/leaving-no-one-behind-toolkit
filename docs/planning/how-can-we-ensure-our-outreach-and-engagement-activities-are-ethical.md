@@ -17,11 +17,18 @@ As citizen observatories aim to engage with a more diverse and representative ra
 
 ## How to get started
 
-During the planning and preparation stages of a CS initiative or CO, it is useful to turn to guidance that provides a framework for considering the ethics of these activities. One such guidance document is the PRO-Ethics Framework and Guidelines \[1], which the CitiObs project has adapted to the context of Citizen Observatories and their activities.
+During the planning and preparation stages of a CS initiative or CO, it is useful to turn to guidance that provides a framework for considering the ethics of these activities. One such guidance document is the PRO-Ethics Framework and Guidelines (Wiarda et al., 2023), which the CitiObs project has adapted to the context of Citizen Observatories and their activities.
+
+Ethical engagement is also a matter of care and reciprocity. Inclusive initiatives describe a duty of care towards participants and their communities, and the need to return value to them, whether as knowledge, social resources or advocacy outcomes (Schuerz et al., 2026). In practice, this means:
+
+* agreeing roles and expectations openly at the start, so that no one is surprised later;
+* planning tangible returns for participants, such as access to their own data, updates on what their contributions led to, or skills they can use elsewhere;
+* keeping the burden of data collection and evaluation on participants as light as possible;
+* planning follow-up beyond the formal end of the project, so that relationships are not simply dropped.
 
 ## Useful resources
 
-**FRAMEWORK & GUIDELINES**: The **PRO-Ethics Framework and Guidelines \[1]** provide structured guidance to support the ethical implementation of engagement and participatory processes in the activities of research funding organizations (RFOs), who wish to engage citizens and societal actors in design, execution and evaluation of research funding programmes. These guidelines were developed via an iterative process within the EU-funded PRO-Ethics project and tested in practice by 10 participatory pilots in different countries, incorporating best practices and insights identified along the way. The framework is structured to reflect different stages of the participatory process (i.e. before, during, and after) and aid RFOs in identifying and addressing the ethical challenges and limitations that might arise.
+**FRAMEWORK & GUIDELINES**: The **PRO-Ethics Framework and Guidelines** provide structured guidance to support the ethical implementation of engagement and participatory processes in the activities of research funding organizations (RFOs), who wish to engage citizens and societal actors in design, execution and evaluation of research funding programmes. These guidelines were developed via an iterative process within the EU-funded PRO-Ethics project and tested in practice by 10 participatory pilots in different countries, incorporating best practices and insights identified along the way. The framework is structured to reflect different stages of the participatory process (i.e. before, during, and after) and aid RFOs in identifying and addressing the ethical challenges and limitations that might arise. [https://doi.org/10.5281/zenodo.8089673](https://doi.org/10.5281/zenodo.8089673)
 
 ## You may also be interested in…
 
@@ -35,4 +42,6 @@ During the planning and preparation stages of a CS initiative or CO, it is usefu
 
 ## References
 
-\[1] Wiarda, Giannelos, Schuerz, Reber, & Doorn. (2023). Ethics Framework and Guidelines for Participatory Processes in the Activities of Research Funding Organizations. Zenodo. [https://doi.org/10.5281/zenodo.8089673](https://doi.org/10.5281/zenodo.8089673)
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
+
+Wiarda, Giannelos, Schuerz, Reber, & Doorn. (2023). Ethics Framework and Guidelines for Participatory Processes in the Activities of Research Funding Organizations. Zenodo. [https://doi.org/10.5281/zenodo.8089673](https://doi.org/10.5281/zenodo.8089673)

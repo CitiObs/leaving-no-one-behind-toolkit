@@ -25,6 +25,8 @@ Perform an EDI ‘health check’ within the CO
 
 ✓ Design the programme in line with community priorities.
 
+✓ Avoid framing people by a single demographic category, and respect their intersectional identities: most people who are left behind face more than one kind of disadvantage (Schuerz et al., 2026).
+
 ✓ Examples (in resources):
 
 * SOCIO-BEE Inclusion and Non-discrimination Checklist
@@ -40,6 +42,8 @@ Inclusive language goes beyond the use of different languages (such as Greek, Ca
 
 COs can train their teams on inclusive communication and to be aware of the language used as well as accessibility considerations such as fonts and colours. This awareness on inclusiveness extends to how activities are organised and the work of the CO in general. Given that language plays such a big role in shaping our views and the world around us, focusing on it will aid the CO's team to become more aware of how inclusive the activities are.
 
+Allow time to build a shared vocabulary. Language barriers go beyond multilingualism: participants and team members may bring different frames of reference and understand the same terms differently. Simplified materials help, and co-creation can help a group develop a shared language together (Schuerz et al., 2026). Some audiences need more again: written materials do not translate directly into sign languages, so making them accessible takes extra time and effort.
+
 ✓ _Make your communication and activities inclusive_
 
 * Train your team about inclusive (science) communication.
@@ -48,6 +52,7 @@ COs can train their teams on inclusive communication and to be aware of the lang
 * Take into consideration accessibility issues (fonts, colours).
 * Be mindful of the different backgrounds of participants when recruiting and onboarding.
 * Organise activities (e.g. meetings, events, workshops, training) as inclusive as possible considering the physical space, the background knowledge that is assumed people have, and the language that is used.
+* Allow time to agree on shared terms and a common understanding of the project's aims.
 * Examples (in resources):
   * The GlobeScape “Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication” workshop
   * The SensJus Visual Consent Form
@@ -59,9 +64,11 @@ COs can train their teams on inclusive communication and to be aware of the lang
   * BTUS Electronic Guide 2: Making activities accessible
   * BTUS Electronic Guide 3: Positive meetings and get togethers
 
-## Case study
+## Lessons learned from the Acting4DHH project
 
-_(Not yet identified_)
+{% hint style="info" %}
+Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, brought deaf and hard of hearing (DHH) and hearing residents of Thessaloniki together to map communication barriers and inaccessible places in their city. In its second round, the team adapted the project to its DHH participants: fewer activities at a slower pace, more time to build a shared understanding of the aims and terminology, and extra time for materials, because written text does not translate directly into sign language. Art- and movement-based methods also helped. The roughly 20 participants reported stronger community bonds, more patience with the frictions of DHH–hearing communication, and a sense of empowerment (Schuerz et al., 2026). [Read more about Acting4DHH](https://impetus4cs.eu/acting4dhh/)
+{% endhint %}
 
 ## Useful resources
 
@@ -77,6 +84,8 @@ _(Not yet identified_)
 **GUIDE**: The PARTOS **Inclusive Communication Guiding Principles** provides an overview of 10 principles to keep in mind to ensure the communication in your project is inclusive. [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
 
 **FRAMEWORK/PAPER**: The **Pandya’s Framework for engaging diverse communities in Citizen Science** is a framework for designing citizen-science programs that align with community priorities. The focus in on the US and the absence of alignment between community priorities and research objectives. [https://esajournals.onlinelibrary.wiley.com/doi/full/10.1890/120007](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1890/120007).
+
+**PAPER**: **How can inclusive citizen science transform the Sustainable Development Agenda?** sets out recommendations for a wider and more meaningful inclusion of people in the design of citizen science initiatives. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
 
 **WORKSHOP:** The **GlobeScape “Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication” workshop** is intended to be an opportunity for science communicators from different regions of the world to see how issues of justice, equity, diversity and inclusion can factor into their practices. However, it can easily be adapted to other practices such as Citizen Observatories. [https://zenodo.org/record/7764990#.ZCG0UHZBxD9.](https://zenodo.org/record/7764990#.ZCG0UHZBxD9.)
 
@@ -104,7 +113,7 @@ _(Not yet identified_)
 
 [How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
-[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+[How can we ensure our outreach and engagement activities are ethical?](how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 
 [How do we engage specific communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
 
@@ -130,10 +139,14 @@ Pandya, R.E. (2012), A framework for engaging diverse communities in citizen sci
 
 Partos. (n.d.). _Inclusive Communication Guiding Principles_. Partos. [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
 
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
+
 SensJus. (n.d.). _Our visual consent forms now out as Creative Commons_. [https://doi.org/10.53962/qnyw-vvcd](https://doi.org/10.53962/qnyw-vvcd)
 
 Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [https://shapingourlives.org.uk/report/venue-accessibility-checklist/](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
 
 SOCIO-BEE. (2023). Inclusion and Non-discrimination Checklist. _Document under review, link will be placed at a later stage._
+
+Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
 
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)
