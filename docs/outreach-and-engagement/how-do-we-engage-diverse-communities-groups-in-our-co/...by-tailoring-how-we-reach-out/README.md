@@ -12,3 +12,5 @@ Choose this route once you know which groups you want to reach, and need to adap
 * Work with trusted messengers from the community, and pay them for their time.
 
 The [NESTA Marketing Mix](nesta-marketing-mix.md) from the NESTA Development Impact and You (DIY) Toolkit helps you work through each of these factors from the point of view of the people you want to involve.
+
+The [Best practices for a diverse and inclusive project](best-practices-for-a-diverse-and-inclusive-project.md) checklist, based on the CSI-COP project, suggests channels and organisations to reach out through, and the benefits of taking part worth highlighting. To involve d/Deaf and Hard of Hearing adults, the [Inclusive approaches for d/Deaf and Hard of Hearing](inclusive-approaches-for-d-deaf-and-hard-of-hearing.md) guide covers interpreters, visual materials, vocabulary and working with DHH associations.

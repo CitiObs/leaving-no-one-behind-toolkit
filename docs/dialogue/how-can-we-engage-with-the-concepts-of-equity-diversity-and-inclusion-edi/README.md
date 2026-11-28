@@ -15,9 +15,9 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 
 [How can we understand what 'Leave No One Behind' (LNOB) means?](../../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
-[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
+[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical/)
 
-[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/)
 
 [How do we engage specific communities/groups in our Citizen Observatory?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
 
@@ -30,6 +30,8 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 * [The Inclusion Wheel](...by-preparing-for-an-internal-dialogue/the-inclusion-wheel.md)
 * [NESTA Thinking Hats](...by-preparing-for-an-internal-dialogue/nesta-thinking-hats.md)
 * [NESTA Value Mapping](...by-preparing-for-an-internal-dialogue/nesta-value-mapping.md)
+* [DiverSci First Aid Kit](...by-preparing-for-an-internal-dialogue/diversci-first-aid-kit.md)
+* [ECSA workshop: How dominant white culture manifests in citizen/community science](...by-preparing-for-an-internal-dialogue/ecsa-workshop-how-dominant-white-culture-manifests-in-citizen-community-science.md)
 
 [_…by learning more from local groups in the community?_](...by-learning-more-from-local-groups-in-the-community/)
 
@@ -51,6 +53,8 @@ Diversci. (n.d.). _Our Community_. Diversci. [https://www.diversci.eu/our-commun
 Diversci. (n.d.). _Spark Evaluation Workshop_. Diversci. [https://www.diversci.eu/evaluation-workshop/](https://www.diversci.eu/evaluation-workshop/)
 
 Diversci. (n.d.). _Strategy: Equity, Diversity & Inclusion Indicators in your organisation (checklist)_. Diversci. [https://www.diversci.eu/strategy/](https://www.diversci.eu/strategy/)
+
+European Citizen Science Association. (n.d.). _Diversity & inclusiveness workshop #1: How dominant white culture manifests in citizen/community science_ \[Video]. YouTube. [https://youtu.be/7CpCEM95Plg](https://youtu.be/7CpCEM95Plg)
 
 Partos. (n.d.). _Community of Practice on Inclusive Communication_. Partos. [https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/](https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/)
 

@@ -26,6 +26,8 @@ Ethical engagement is also a matter of care and reciprocity. Inclusive initiativ
 * keeping the burden of data collection and evaluation on participants as light as possible;
 * planning follow-up beyond the formal end of the project, so that relationships are not simply dropped.
 
+Talking about care openly helps a team and its participants agree what it means for them. The [A-Z of Care Cards](a-z-of-care-cards.md) offer prompts for starting that conversation at the beginning of a workshop or project.
+
 Remember that taking part unpaid, in one's free time, is not possible for many people, especially those from under-represented groups. Consider payment or other incentives. The [Luna](https://impetus4cs.eu/luna-the-experiential-landscape-of-a-menstrual-cycle/) project in Ljubljana could not pay its participants, but it gave them access to their own data and support to explore research questions of their own (Albert, 2025).
 
 ## Useful resources
@@ -34,17 +36,23 @@ Remember that taking part unpaid, in one's free time, is not possible for many p
 
 ## You may also be interested in…
 
-[How can we understand what 'Leave No One Behind' (LNOB) means?](../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
-[How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
+[How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
-[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/)
 
-[How do we engage diverse communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
+[How do we engage diverse communities/groups in our Citizen Observatory?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
+
+## Resources in this section
+
+* [A-Z of Care Cards](a-z-of-care-cards.md)
 
 ## References
 
 Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
+
+Knowle West Media Centre. (2022). _A-Z of Care_ \[Card set]. Creativity + Care programme. [https://kwmc.org.uk/archive-sites/bristolapproach/resources/a-z-of-care/index.html](https://kwmc.org.uk/archive-sites/bristolapproach/resources/a-z-of-care/index.html)
 
 Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
 

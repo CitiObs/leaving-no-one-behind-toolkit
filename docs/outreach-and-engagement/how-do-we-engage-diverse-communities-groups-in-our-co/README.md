@@ -31,10 +31,10 @@ On a final note, it is worth to note that it will be impossible for a CO to enga
 
 ### Three routes to get started
 
-Three approaches, each supported by tools from the NESTA Development Impact and You (DIY) Toolkit, can help you put this into practice:
+Three approaches, each supported by practical tools, can help you put this into practice:
 
 * [_…by defining who we want to reach?_](...by-defining-who-we-want-to-reach/) Name the groups you are missing, and understand their needs.
-* [_…by tailoring how we reach out?_](...by-tailoring-how-we-reach-out/) Adapt your message, channels and offer to each group.
+* [_…by tailoring how we reach out?_](...by-tailoring-how-we-reach-out/) Adapt your message, channels and offer to each group, including d/Deaf and Hard of Hearing adults.
 * [_…by mapping their experience of taking part?_](...by-mapping-their-experience-of-taking-part/) Find where people drop out of your CO, and why.
 
 ## Example from the Map4Rec project
@@ -54,10 +54,6 @@ Map4Rec engaged Ukrainian refugee children in exploring and mapping informal pla
 **TOOL**: Roger Hart's **Ladder of Youth Participation** A tool to think about the levels of **youth voice** that programs incorporate.
 
 [https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder\_of\_Participation\_1.pdf](https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder_of_Participation_1.pdf)
-
-**GUIDELINE**: The **CitSci4All** project has worked on guidance for Deaf and Hard of Hearing (DHH) engagement in citizen science projects based on the input and insights gathered from DHH trainers and citizen science experts. We have prepared a shorter version of their document with ways to facilitate inclusion OF DHH adults in citizen science projects. _\[The document can be found on Appendix IV; it will be uploaded in the online version of this toolkit]._
-
-**GUIDELINE**: Best practices for a diverse and inclusive project. This guideline has been extracted from a deliverable by the EU Horizon2020 project CSI-COP focusing on Guidelines for Diverse Citizen Science Recruitment. _\[The document can be found on Appendix V; it will be uploaded in the online version of this toolkit]._
 
 **PAPER**: In **The Politics of Tek: Power and the ‘Integration’ of Knowledge**, Paul Nadasdy reflects on power imbalances that can prevail when projects seek to integrate **aboriginal or indigenous knowledge**, and how communities are forced to express themselves in ways that conform to what policy makers and scientists see as useful data. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf)
 
@@ -79,9 +75,9 @@ Map4Rec engaged Ukrainian refugee children in exploring and mapping informal pla
 
 [How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
-[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
+[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical/)
 
-[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/)
 
 ## Resources in this section
 
@@ -93,6 +89,8 @@ Map4Rec engaged Ukrainian refugee children in exploring and mapping informal pla
 [_…by tailoring how we reach out?_](...by-tailoring-how-we-reach-out/)
 
 * [NESTA Marketing Mix](...by-tailoring-how-we-reach-out/nesta-marketing-mix.md)
+* [Inclusive approaches for d/Deaf and Hard of Hearing](...by-tailoring-how-we-reach-out/inclusive-approaches-for-d-deaf-and-hard-of-hearing.md)
+* [Best practices for a diverse and inclusive project](...by-tailoring-how-we-reach-out/best-practices-for-a-diverse-and-inclusive-project.md)
 
 [_…by mapping their experience of taking part?_](...by-mapping-their-experience-of-taking-part/)
 

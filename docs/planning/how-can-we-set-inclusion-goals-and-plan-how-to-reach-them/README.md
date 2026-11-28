@@ -13,6 +13,10 @@ Many Citizen Observatories (COs) say they want to be inclusive, but few write do
 
 ## How to get started
 
+### Check where you stand
+
+Before setting goals, take stock of how inclusion is built into your CO and its partner organisations today. The [DiverSci EDI Indicators](diversci-edi-indicators.md) offer a short checklist covering governance, programme planning and work with external stakeholders. The boxes you cannot yet tick are good candidates for your first goals.
+
 ### Map the route to inclusion
 
 Start by agreeing what inclusion would look like for your CO: who should take part, who should benefit, and who should have a say in decisions. The [NESTA Theory of Change](nesta-theory-of-change.md) helps you lay out the steps from your day-to-day activities to that long-term change, and to write down the assumptions each step depends on, such as "people will come to evening meetings". These assumptions are often where inclusion fails, so build the Theory of Change with community representatives who can spot them.
@@ -32,13 +36,14 @@ Be specific about people. "Residents of the two streets next to the ring road" l
 
 ## You may also be interested in…
 
-* [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+* [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/)
 * [How can we evaluate our efforts to be more diverse and inclusive?](../../evaluation/how-can-we-evaluate-our-efforts-to-be-more-diverse-and-inclusive/)
 
 ## Resources in this section
 
 * [NESTA Theory of Change](nesta-theory-of-change.md)
 * [NESTA Evidence Planning](nesta-evidence-planning.md)
+* [DiverSci EDI Indicators](diversci-edi-indicators.md)
 
 ## References
 

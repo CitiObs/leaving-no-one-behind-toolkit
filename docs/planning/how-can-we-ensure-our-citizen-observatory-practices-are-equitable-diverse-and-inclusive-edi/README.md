@@ -29,7 +29,7 @@ Perform an EDI ‘health check’ within the CO
 
 ✓ Examples (in resources):
 
-* SOCIO-BEE Inclusion and Non-discrimination Checklist
+* [SOCIO-BEE Checklist for Social Inclusion](socio-bee-checklist-for-social-inclusion.md)
 * BTUS Practical Guide: Towards inclusive user involvement
 * BTUS Electronic Guide: Some Key questions for inclusive involvement
 * Pandya’s Framework for engaging diverse communities in Citizen Science
@@ -54,6 +54,7 @@ Allow time to build a shared vocabulary. Language barriers go beyond multilingua
 * Organise activities (e.g. meetings, events, workshops, training) as inclusive as possible considering the physical space, the background knowledge that is assumed people have, and the language that is used.
 * Allow time to agree on shared terms and a common understanding of the project's aims.
 * Examples (in resources):
+  * [Partos Inclusive Communication Guiding Principles](partos-inclusive-communication-guiding-principles.md)
   * The GlobeScape “Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication” workshop
   * The SensJus Visual Consent Form
   * The OXFAM Inclusive Language Guide
@@ -72,16 +73,12 @@ Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, broug
 
 ## Useful resources
 
-**CHECKLIST:** The **SOCIO-BEE Inclusion and Non-discrimination Checklist** is designed to help Citizen Science projects reflect on inclusion processes and equality at all stages. The aim of this questionnaire is not only to encourage reflection and debate on the need to take into account the criteria of inclusion and equality in citizen science but also to help projects and the people involved in them to improve their dynamics of participation and management of the knowledge generated. _\[Clarification on the missing link – the checklist is currently under its final review and will be published later this year in the SOCIO-BEE website. We will add the proper link in the online version of this toolkit]._
-
 **GUIDE:** The **BTUS Practical Guide: Towards inclusive user involvement** is a report which purpose is to offer practical help to develop more inclusive involvement for the future so that everyone who wants to be involved has equal opportunities to do so. [https://shapingourlives.org.uk/report/beyond-the-usual-suspects-guide](https://shapingourlives.org.uk/report/beyond-the-usual-suspects-guide). This guide also includes several interesting electronic guides and other resources:
 
 * The **BTUS Electronic Guide 1: Some Key questions for inclusive involvement** contains several key questions to ask yourself and discuss in relation to your CO. [https://shapingourlives.org.uk/report/beyond-the-usual-suspects-electronic-guide-1-some-key-questions](https://shapingourlives.org.uk/report/beyond-the-usual-suspects-electronic-guide-1-some-key-questions).
 * The **BTUS Electronic Guide 2: Making activities accessible** contains recommendation about communication of the activity, travel, accommodation and the venue. [https://shapingourlives.org.uk/report/beyond-the-usual-suspects-electronic-guide-2-making-activities-accessible](https://shapingourlives.org.uk/report/beyond-the-usual-suspects-electronic-guide-2-making-activities-accessible).
 * The **BTUS Electronic Guide 3: Positive meetings and get togethers** highlights important issues and experiences of involving a diverse range of services users during events. [https://shapingourlives.org.uk/report/beyond-the-usual-suspects-electronic-guide-3-positive-meetings-and-get-togethers](https://shapingourlives.org.uk/report/beyond-the-usual-suspects-electronic-guide-3-positive-meetings-and-get-togethers).
 * The **Shaping Our Lives Venue Accessibility Checklist** helps ensure that rooms and facilities for meetings and gatherings are accessible to all- [https://shapingourlives.org.uk/report/venue-accessibility-checklist](https://shapingourlives.org.uk/report/venue-accessibility-checklist).
-
-**GUIDE**: The PARTOS **Inclusive Communication Guiding Principles** provides an overview of 10 principles to keep in mind to ensure the communication in your project is inclusive. [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
 
 **FRAMEWORK/PAPER**: The **Pandya’s Framework for engaging diverse communities in Citizen Science** is a framework for designing citizen-science programs that align with community priorities. The focus in on the US and the absence of alignment between community priorities and research objectives. [https://esajournals.onlinelibrary.wiley.com/doi/full/10.1890/120007](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1890/120007).
 
@@ -109,13 +106,18 @@ Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, broug
 
 ## You may also be interested in…
 
-[How can we understand what 'Leave No One Behind' (LNOB) means?](../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
-[How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
+[How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
-[How can we ensure our outreach and engagement activities are ethical?](how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
+[How can we ensure our outreach and engagement activities are ethical?](../how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical/)
 
-[How do we engage specific communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
+[How do we engage specific communities/groups in our Citizen Observatory?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
+
+## Resources in this section
+
+* [SOCIO-BEE Checklist for Social Inclusion](socio-bee-checklist-for-social-inclusion.md)
+* [Partos Inclusive Communication Guiding Principles](partos-inclusive-communication-guiding-principles.md)
 
 ## References
 
@@ -135,19 +137,19 @@ CitiMeasure. (n.d.). _Guidelines on Competencies for Digital Inclusion_. [https:
 
 Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & Postle, K. (2011). _Making a Change: A guide to running successful and accessible workshops and training_. Shaping Our Lives. [https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/](https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/)
 
+López Belloso, M., Segú Odriozola, M., & Beloki Marañon, U. (2024). _SOCIO-BEE checklist for social inclusion_. SOCIO-BEE project, Universidad de Deusto. [https://socio-bee.eu/wp-content/uploads/2024/07/SOCIO-BEE-Inclusion-checklist.pdf](https://socio-bee.eu/wp-content/uploads/2024/07/SOCIO-BEE-Inclusion-checklist.pdf)
+
+Martens, E., & Oomen, W. (2023). _Basic principles for inclusive communication for international cooperation_. Partos Innovation Hub; Humanitarian Communication Expertise Centre (HuCom). [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
+
 Oxfam. (2023). _Inclusive Language Guide_. [https://doi.org/10.21201/2021.7611](https://doi.org/10.21201/2021.7611)
 
 Pandya, R.E. (2012), A framework for engaging diverse communities in citizen science in the US. _Frontiers in Ecology and the Environment_, 10: 314-317. [https://doi.org/10.1890/120007](https://doi.org/10.1890/120007)
-
-Partos. (n.d.). _Inclusive Communication Guiding Principles_. Partos. [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
 
 Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
 
 SensJus. (n.d.). _Our visual consent forms now out as Creative Commons_. [https://doi.org/10.53962/qnyw-vvcd](https://doi.org/10.53962/qnyw-vvcd)
 
 Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [https://shapingourlives.org.uk/report/venue-accessibility-checklist/](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
-
-SOCIO-BEE. (2023). Inclusion and Non-discrimination Checklist. _Document under review, link will be placed at a later stage._
 
 Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
 
