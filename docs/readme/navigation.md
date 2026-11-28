@@ -6,11 +6,11 @@ icon: arrows-up-down-left-right
 
 ## How to Navigate this Toolkit
 
-This toolkit has been designed to make it easy for the reader to move about freely, and jump to any particular section as needed.  However, we have attempted to organise it along a logical sequence (inspired by the [NESTA Open Book of Social Innovation](https://www.nesta.org.uk/report/the-open-book-of-social-innovation/)) that roughly represents the life-cycle of a project or an initiative:&#x20;
+This toolkit has been designed to make it easy for the reader to move about freely, and jump to any particular section as needed. However, we have attempted to organise it along a logical sequence (inspired by the [NESTA Development Impact and You (DIY) Toolkit](https://diy-toolkit.org/background/)) that roughly represents the life-cycle of a project or an initiative:
 
 <figure><img src="../.gitbook/assets/LNOB NAVIGATION.png" alt=""><figcaption></figcaption></figure>
 
-1. **REFLECTION** - turn to this section to read about the 'Leave No One Behind' pledge and reflect the concepts of justice, equity, diversity and inclusion&#x20;
+1. **REFLECTION** - turn to this section to read about the 'Leave No One Behind' pledge and reflect the concepts of justice, equity, diversity and inclusion
 2. **DIALOGUE** — turn to this section to explore why engaging in dialogue is an important first step towards understanding issues of equity, diversity and inclusion in your initiative, and to find tools and resources to help you facilitate an internal team discussion or engage with the wider community
 3. **INSIGHT GATHERING** — turn to this section to discover facilitation methods and tools that can help you gain a deeper understanding of who may be left behind in your own context, by exploring lived experience, geographical context, and existing roles and inequities
 4. **PLANNING** — turn to this section to find frameworks and checklists to help you ensure your outreach and engagement activities are conducted in an ethical way, and that your Citizen Observatory practices are equitable, diverse and inclusive
@@ -23,7 +23,7 @@ This toolkit has been designed to make it easy for the reader to move about free
 The title page of each section introduces the topic with a description of its contents, followed by question-led sub-pages that:
 
 * describe why that question is relevant, and
-* how to get started,&#x20;
+* how to get started,
 * list useful resources
 * provide example case studies (when available),
 * provide links to other relevant sections of the CitiObs Toolkits, and
