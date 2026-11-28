@@ -23,6 +23,8 @@ Beresford, P. (2013). _Beyond the usual suspects. Towards inclusive user involve
 
 Bond. (2023). _Anti-racism and decolonizing. A framework for organisations_. [https://www.bond.org.uk/resources/anti-racism-and-decolonising/](https://www.bond.org.uk/resources/anti-racism-and-decolonising/)
 
+Buzzelli, M., Jerrett, M., Burnett, R., & Finklestein, N. (2003). Spatiotemporal perspectives on air pollution and environmental justice in Hamilton, Canada, 1985–1996. _Annals of the Association of American Geographers, 93_(3), 557–573. [https://doi.org/10.1111/1467-8306.9303003](https://doi.org/10.1111/1467-8306.9303003)
+
 Chase, J., Russo, P., Roche, J. (2023). _GlobalScape Workshop Materials: Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication_. [https://doi.org/10.5281/zenodo.7764990](https://doi.org/10.5281/zenodo.7764990)
 
 CitiMeasure, May 31, 2023. [Closing the gap: how cities are ensuring digital inclusion](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)
@@ -32,6 +34,10 @@ CitSci4all. (n.d.) _Toolkit for Citizen Science for climate change initiatives w
 CIVICUS, Development Initiatives & Project Everyone (2016). _Leave No One Behind Toolkit_. Leave No One Behind Partnership. [www.leavenoonebehind.global](http://www.leavenoonebehind.global)
 
 Collective Impact Forum. (2023). _Racial Equity Toolkit_. (Requires sign-up) [https://collectiveimpactforum.org/resource/racial-equity-toolkit/](https://collectiveimpactforum.org/resource/racial-equity-toolkit/)
+
+Corburn, J., Osleeb, J., & Porter, M. (2006). Urban asthma and the neighbourhood environment in New York City. _Health & Place, 12_(2), 167–179. [https://doi.org/10.1016/j.healthplace.2004.11.002](https://doi.org/10.1016/j.healthplace.2004.11.002)
+
+da Schio, N. (2022). The empowering virtues of citizen science: Claiming clean air in Brussels. _Engaging Science, Technology, and Society, 8_(1), 29–52. [https://doi.org/10.17351/ests2022.795](https://doi.org/10.17351/ests2022.795)
 
 Diversci. (n.d.). _Our Community_. Diversci. [https://www.diversci.eu/our-community/](https://www.diversci.eu/our-community/)
 
@@ -43,19 +49,31 @@ Diversci. (n.d.). _First Aid Kit_. Diversci. [https://www.diversci.eu/first-aid-
 
 Fletcher, A. (2008). _Hart’s Ladder of Participation_. [https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder\_of\_Participation\_1.pdf](https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder_of_Participation_1.pdf)
 
+Gabrys, J. (2017). Citizen sensing, air pollution and fracking: From ‘caring about your air’ to speculative practices of evidencing harm. _The Sociological Review, 65_(2\_suppl), 172–192. [https://doi.org/10.1177/0081176917710421](https://doi.org/10.1177/0081176917710421)
+
 Gharesifard, M., Vivas Lalinde, I. et al. (2022). _CitiMeasure Guidelines on Competencies for Digital Inclusion_. Eurocities / CitiMeasure. EU Technical Support Instrument, Grant Agreement 101046124. [https://www.citimeasure.eu/wp-content/uploads/2022/10/CitiMeasure-Digital-Inclusion-instrument-v1\_2-FINAL.pdf](https://www.citimeasure.eu/wp-content/uploads/2022/10/CitiMeasure-Digital-Inclusion-instrument-v1_2-FINAL.pdf)
 
 Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & Postle, K. (2011). _Making a Change: A guide to running successful and accessible workshops and training_. Shaping Our Lives. [https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/](https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/)
 
 Interactivity Foundation (2024). _How to Host a Community Conversation_. [https://www.interactivityfoundation.org/how-to/how-to-host-a-community-conversation/](https://www.interactivityfoundation.org/how-to/how-to-host-a-community-conversation/)
 
+Kaźmierczak, A. (2018). _Unequal exposure and unequal impacts: Social vulnerability to air pollution, noise and extreme temperatures in Europe_ (EEA Report No 22/2018). European Environment Agency. [https://www.eea.europa.eu/publications/unequal-exposure-and-unequal-impacts](https://www.eea.europa.eu/publications/unequal-exposure-and-unequal-impacts)
+
 Kharas, H., McArthur, J. W., & Ohno, I. (2019). _Leave No One Behind. Time for Specifics on the Sustainable Development Goals_. Brookings Institution Press. [https://www.brookings.edu/books/leave-no-one-behind/](https://www.brookings.edu/books/leave-no-one-behind/)
 
+Kieslinger, B., Mayer, K., Schaefer, T., & Schuerz, S. (2022). _Whitepaper on co-evaluation of citizen social science_. Zenodo. [https://doi.org/10.5281/zenodo.7139025](https://doi.org/10.5281/zenodo.7139025)
+
 Leave No One Behind Partnership / Project Everyone (2016). _Leave No One Behind Film_. Available via YouTube: [https://www.youtube.com/watch?v=pBqe8JD62QE](https://www.youtube.com/watch?v=pBqe8JD62QE)
+
+Mullen, C., Flores, A., Grineski, S., & Collins, T. (2022). Exploring the distributional environmental justice implications of an air quality monitoring network in Los Angeles County. _Environmental Research, 206_, 112612. [https://doi.org/10.1016/j.envres.2021.112612](https://doi.org/10.1016/j.envres.2021.112612)
 
 Nadasdy, Paul. “The Politics of Tek: Power and the ‘Integration’ of Knowledge.” _Arctic Anthropology_, vol. 36, no. 1/2, 1999, pp. 1–18. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf)
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _People & Connections Map_. Based on the Stakeholder Mapping tool by Namahn and Yellow Window Service Design, Design Flanders (2012). [https://diy-toolkit.org/tools/people-connections-map/](https://diy-toolkit.org/tools/people-connections-map/)
+
+Ottinger, G. (2013). Changing knowledge, local knowledge, and knowledge gaps: STS insights into procedural justice. _Science, Technology, & Human Values, 38_(2), 250–270. [https://doi.org/10.1177/0162243912469669](https://doi.org/10.1177/0162243912469669)
+
+Ottinger, G. (2017). Making sense of citizen science: Stories as a hermeneutic resource. _Energy Research & Social Science, 31_, 41–49.
 
 Oxfam (2022). _Beyond Consultation: Unpacking the most essential components of meaningful participation by refugee leaders_. [https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/](https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/)
 
@@ -69,9 +87,21 @@ Partos. (n.d.). _Inclusive Communication Guiding Principles_. Partos. [https://w
 
 Partos. (n.d.). _Leave No One Behind Platform_. Partos. [https://www.partos.nl/werkgroep/leave-no-one-behind-platform/](https://www.partos.nl/werkgroep/leave-no-one-behind-platform/)
 
+Passani, A., & Ancona, A. (2023). _IMPETUS D5.1 Impact assessment methodology and collaterals_. Zenodo. [https://doi.org/10.5281/zenodo.10277363](https://doi.org/10.5281/zenodo.10277363)
+
+Pateman, R. M., & West, S. E. (2023). Citizen science: Pathways to impact and why participant diversity matters. _Citizen Science: Theory and Practice, 8_(1), 50. [https://doi.org/10.5334/cstp.569](https://doi.org/10.5334/cstp.569)
+
+Pritchard, H., & Gabrys, J. (2016). From citizen sensing to collective monitoring: Working through the perceptive and affective problematics of environmental pollution. _GeoHumanities, 2_(2), 354–371. [https://doi.org/10.1080/2373566X.2016.1234355](https://doi.org/10.1080/2373566X.2016.1234355)
+
+Rickenbacker, H., Brown, F., & Bilec, M. (2019). Creating environmental consciousness in underserved communities: Implementation and outcomes of community-based environmental justice and air pollution research. _Sustainable Cities and Society, 47_, 101473. [https://doi.org/10.1016/j.scs.2019.101473](https://doi.org/10.1016/j.scs.2019.101473)
+
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
+
 SensJus. (n.d.). _Our visual consent forms now out as Creative Commons_. [https://doi.org/10.53962/qnyw-vvcd](https://doi.org/10.53962/qnyw-vvcd)
 
 Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [https://shapingourlives.org.uk/report/venue-accessibility-checklist/](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
+
+Tubridy, F., Mölter, A., Lennon, M., & Pilla, F. (2022). Citizen science and environmental justice: Exploring contradictory outcomes through a case study of air quality monitoring in Dublin. _Local Environment_. [https://doi.org/10.1080/13549839.2022.2068143](https://doi.org/10.1080/13549839.2022.2068143)
 
 UN Sustainable Development Group (UNSDG). (2022). _Operationalizing Leaving No One Behind. Good Practice Note for UN Country Teams_. [https://unsdg.un.org/sites/default/files/2022-04/Operationalizing%20LNOB%20-%20final%20with%20Annexes%20090422.pdf](https://unsdg.un.org/sites/default/files/2022-04/Operationalizing%20LNOB%20-%20final%20with%20Annexes%20090422.pdf)
 
@@ -87,9 +117,13 @@ United Nations General Assembly. (2015b). _Transforming Our World: The 2030 Agen
 
 United Nations, Department of Economic and Social Affairs (UN). (2015a). _2030 Agenda for Sustainable Development_. [https://sdgs.un.org/2030agenda](https://sdgs.un.org/2030agenda)
 
+Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
+
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)
 
 Wiarda, Giannelos, Schuerz, Reber, & Doorn. (2023). Ethics Framework and Guidelines for Participatory Processes in the Activities of Research Funding Organizations. Zenodo. [https://doi.org/10.5281/zenodo.8089673](https://doi.org/10.5281/zenodo.8089673)
+
+Wöhrer, V., Buchner, T., Kerschhofer-Puhalo, N., Kieslinger, B., Mayer, K., Schuerz, S., Streicher, B., et al. (2021). 'Hard to reach' or 'easy to ignore'. Strategies and reflections on including co-researchers. _Proceedings of Austrian Citizen Science Conference 2020 — PoS(ACSC2020)_, 017. [https://doi.org/10.22323/1.393.0017](https://doi.org/10.22323/1.393.0017)
 
 YESTEM. (n.d.). _The Equity Compass_. [https://yestem.org/tools/the-equity-compass/](https://yestem.org/tools/the-equity-compass/)
 
