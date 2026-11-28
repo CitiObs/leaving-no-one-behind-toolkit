@@ -26,7 +26,7 @@ Inclusion involves creating an environment where everyone feels valued, heard, a
 
 ### **Benefits of Equity, Diversity, and Inclusion**
 
-By actively engaging with equity, diversity, and inclusion, citizen observatories can reap numerous benefits. Firstly, they can enhance the quality and reliability of data by capturing a broader range of perspectives and knowledge systems. This inclusive approach can uncover unique insights, improve the accuracy of findings, and inform more robust decision-making. Additionally, citizen observatories can foster social cohesion by facilitating interactions between diverse groups, promoting dialogue, and fostering mutual understanding. For example, inviting local residents from diverse backgrounds to co-facilitate the trainings and workshops were found by Rickenbacker et al. (2019) to be crucial in promoting environmental justice among peers and empower participants. In addition, according to Turbridy et al. (2022), there are important issues surrounding the measurement and production of knowledge about air pollution that directly connects with inequality and power.
+By actively engaging with equity, diversity, and inclusion, citizen observatories can reap numerous benefits. Firstly, they can enhance the quality and reliability of data by capturing a broader range of perspectives and knowledge systems. This inclusive approach can uncover unique insights, improve the accuracy of findings, and inform more robust decision-making. Additionally, citizen observatories can foster social cohesion by facilitating interactions between diverse groups, promoting dialogue, and fostering mutual understanding. For example, inviting local residents from diverse backgrounds to co-facilitate the trainings and workshops were found by Rickenbacker et al. (2019) to be crucial in promoting environmental justice among peers and empower participants. In addition, according to Tubridy et al. (2022), there are important issues surrounding the measurement and production of knowledge about air pollution that directly connects with inequality and power.
 
 ## You may also be interested in...
 
@@ -39,6 +39,10 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 [How do we engage specific communities/groups in our Citizen Observatory?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
 
 <figure><img src="../../.gitbook/assets/jedi image with citiobs background.png" alt="" width="375"><figcaption></figcaption></figure>
+
+## Resources in this section
+
+* [GlobalScape JEDI Workshop Materials](globalscape-jedi-workshop-materials.md)
 
 ## References
 
@@ -59,3 +63,7 @@ Diversci. (n.d.). _Strategy: Equity, Diversity & Inclusion Indicators in your or
 Partos. (n.d.). _Community of Practice on Inclusive Communication_. Partos. [https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/](https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/)
 
 Partos. (n.d.). _Leave No One Behind Platform_. Partos. [https://www.partos.nl/werkgroep/leave-no-one-behind-platform/](https://www.partos.nl/werkgroep/leave-no-one-behind-platform/)
+
+Rickenbacker, H., Brown, F., & Bilec, M. (2019). Creating environmental consciousness in underserved communities: Implementation and outcomes of community-based environmental justice and air pollution research. _Sustainable Cities and Society, 47_, 101473. [https://doi.org/10.1016/j.scs.2019.101473](https://doi.org/10.1016/j.scs.2019.101473)
+
+Tubridy, F., Mölter, A., Lennon, M., & Pilla, F. (2022). Citizen science and environmental justice: Exploring contradictory outcomes through a case study of air quality monitoring in Dublin. _Local Environment_. [https://doi.org/10.1080/13549839.2022.2068143](https://doi.org/10.1080/13549839.2022.2068143)

@@ -32,7 +32,7 @@
   * [How can we gain insights into LNOB or JEDI in our own context?](insight-gathering/how-can-we-gain-insights-into-lnob-or-jedi-in-our-own-context/README.md)
     * [...by considering lived experience in the living environment?](insight-gathering/how-can-we-gain-insights-into-lnob-or-jedi-in-our-own-context/...by-considering-lived-experience-in-the-living-environment.md)
     * [...by considering the geographical context?](insight-gathering/how-can-we-gain-insights-into-lnob-or-jedi-in-our-own-context/...by-considering-the-geographical-context.md)
-    * [...by considering roles and inequities?](insight-gathering/how-can-we-gain-insights-into-lnob-or-jedi-in-our-own-context/...by-considering-roles-and-inequities.md)
+    * [...by considering roles and inequities?](insight-gathering/how-can-we-gain-insights-into-lnob-or-jedi-in-our-own-context/...by-consideration-of-roles-and-inequities.md)
 * [PLANNING](planning/README.md)
   * [How can we ensure our outreach and engagement activities are ethical?](planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
   * [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)

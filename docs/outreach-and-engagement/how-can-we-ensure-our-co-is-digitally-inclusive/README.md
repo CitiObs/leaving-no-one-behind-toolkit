@@ -22,6 +22,10 @@ Then invest deliberately in skills and capacity. Specific barriers can arise for
 Technology is only one barrier. Choose venues, times and formats that suit the people you want to reach: as one library-based initiative put it, "we have to go where they are" (Schuerz et al., 2026).
 {% endhint %}
 
+## Resources in this section
+
+* [CitiMeasure Guidelines on Competencies for Digital Inclusion](citimeasure-guidelines-on-competencies-for-digital-inclusion.md)
+
 ## References
 
 CitiMeasure. (2023, May 31). _Closing the gap: How cities are ensuring digital inclusion_. [https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)

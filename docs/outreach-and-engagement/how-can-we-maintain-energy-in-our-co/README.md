@@ -36,6 +36,10 @@ A study of 23 inclusive citizen science initiatives found that intrinsic and ext
 "I think you shouldn't underestimate the fun factor or the beauty factor." — a practitioner who ran a BioBlitz with students from underserved communities (Schuerz et al., 2026)
 {% endhint %}
 
+## Resources in this section
+
+* [The Energy Diagnosis Chart](the-energy-diagnosis-chart.md)
+
 #### **REFERENCES: Citizen Science Participation, Motivation, and Retention**
 
 **Inclusive Citizen Science**

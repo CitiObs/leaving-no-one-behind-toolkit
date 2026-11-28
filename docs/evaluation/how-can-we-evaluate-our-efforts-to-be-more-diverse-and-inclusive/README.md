@@ -35,6 +35,10 @@ Keep the burden on participants in mind: favour short, familiar formats, and giv
 
 **PAPER / REPORT:** **Social impact and the value of inclusion in citizen science** analyses 23 inclusive initiatives from the ECS, IMPETUS and CoAct projects, and sets out the outcomes of inclusion at personal, community and societal levels. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
 
+## Resources in this section
+
+* [Evaluation Hints & Tips](evaluation-hints-and-tips.md)
+
 ## References
 
 Kieslinger, B., Mayer, K., Schaefer, T., & Schuerz, S. (2022). _Whitepaper on co-evaluation of citizen social science_. Zenodo. [https://doi.org/10.5281/zenodo.7139025](https://doi.org/10.5281/zenodo.7139025)

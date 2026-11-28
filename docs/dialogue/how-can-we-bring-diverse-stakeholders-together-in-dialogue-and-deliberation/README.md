@@ -20,6 +20,12 @@ Invite local decision-makers into the conversation early, not only once results 
 
 Make space for voices that are rarely heard. In one initiative, so many women over 65 in rural areas wanted to take part, saying that nobody usually wants to hear their opinion, that a planned focus group became a co-design workshop (AGORA; Schuerz et al., 2026).
 
+## Resources in this section
+
+* [ASTC Community Science: Dialogue & Deliberation Toolkit](astc-community-science-dialogue-and-deliberation-toolkit.md)
+* [Core Dialogue Skills](core-dialogue-skills.md)
+* [How to Host a Community Conversation](how-to-host-a-community-conversation.md)
+
 ## References
 
 Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
