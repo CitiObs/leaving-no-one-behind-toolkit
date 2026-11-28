@@ -17,6 +17,8 @@
   * [How can we engage with the LNOB pledge?](dialogue/how-can-we-engage-with-the-lnob-pledge/README.md)
     * [LNOB Workshop](dialogue/how-can-we-engage-with-the-lnob-pledge/lnob-workshop.md)
     * [LNOB Workshop Slide Deck](dialogue/how-can-we-engage-with-the-lnob-pledge/lnob-workshop-slide-deck.md)
+    * [UNDP: What does it mean to leave no one behind?](dialogue/how-can-we-engage-with-the-lnob-pledge/undp-what-does-it-mean-to-leave-no-one-behind.md)
+    * [Brookings: Leave No One Behind](dialogue/how-can-we-engage-with-the-lnob-pledge/brookings-leave-no-one-behind.md)
   * [How can we engage with the concepts of Equity, Diversity, and Inclusion (EDI)?](dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/README.md)
     * [...by preparing for an internal dialogue?](dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/...by-preparing-for-an-internal-dialogue/README.md)
       * [Diversci Spark — Self-Evaluation Workshop](dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/...by-preparing-for-an-internal-dialogue/diversci-spark-self-evaluation-workshop.md)
