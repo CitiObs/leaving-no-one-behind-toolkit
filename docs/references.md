@@ -47,7 +47,7 @@ Corburn, J., Osleeb, J., & Porter, M. (2006). Urban asthma and the neighbourhood
 
 da Schio, N. (2022). The empowering virtues of citizen science: Claiming clean air in Brussels. _Engaging Science, Technology, and Society, 8_(1), 29–52. [https://doi.org/10.17351/ests2022.795](https://doi.org/10.17351/ests2022.795)
 
-de Bono, E. (1985). _Six thinking hats_. Little, Brown and Company.
+de Bono, E. (1985). _Six thinking hats_. Little, Brown and Company. [https://search.worldcat.org/title/13316763](https://search.worldcat.org/title/13316763)
 
 Design Council. (2011). _Service safari_. Keeping Connected Design Challenge. Design Council.
 
@@ -139,7 +139,7 @@ Nesta. (2009). _Creative enterprise toolkit_. Nesta. [http://www.nesta.org.uk/pu
 
 Nesta. (2011). _Prototyping in public spaces_. Nesta. [http://www.nesta.org.uk/publications/prototyping-public-services](http://www.nesta.org.uk/publications/prototyping-public-services)
 
-Nesta. (2011). _Theory of change_. Nesta.
+Nesta. (2011). _Theory of change_. Nesta. [https://www.nesta.org.uk/toolkit/theory-change](https://www.nesta.org.uk/toolkit/theory-change)
 
 Ostrom, E. (1996). Crossing the great divide: Coproduction, synergy, and development. _World Development, 24_(6), 1073–1087. [https://doi.org/10.1016/0305-750X(96)00023-X](https://doi.org/10.1016/0305-750X\(96\)00023-X)
 

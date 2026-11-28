@@ -101,4 +101,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Thinking Hats_. [https://diy-toolkit.org/tools/thinking-hats/](https://diy-toolkit.org/tools/thinking-hats/)
 
-de Bono, E. (1985). _Six thinking hats_. Little, Brown and Company.
+de Bono, E. (1985). _Six thinking hats_. Little, Brown and Company. [https://search.worldcat.org/title/13316763](https://search.worldcat.org/title/13316763)
