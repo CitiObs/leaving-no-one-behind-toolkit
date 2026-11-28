@@ -2,7 +2,7 @@
 icon: comment-question
 ---
 
-# What does 'Leave No One Behind' mean?
+# How can we understand what 'Leave No One Behind' (LNOB) means?
 
 ## The UN pledge to leave no one behind
 
@@ -36,9 +36,9 @@ The UNDP has defined three mutually reinforcing “levers” that UN member stat
 
 3\.     **Enact:** integrated, equity-focused SDG policies, interventions, and budgets.
 
-Given the urgency of achieving the SDGs, the UNDP encourages countries to implement approaches to move all three “levers” forward simultaneously by improving what is known about who is left behind, where they are, and why. They furthermore encourage leaders in all walks of life to become agents of change, challenging and disrupting business as usual, building national consensus on the policies the pledge requires, making hard choices and finding innovative ways around trade-offs.
+Given the urgency of achieving the SDGs, the UNDP encourages countries to implement approaches to move all three levers forward simultaneously by improving what is known about who is left behind, where they are, and why. They furthermore encourage leaders in all walks of life to become agents of change, challenging and disrupting business as usual, building national consensus on the policies the pledge requires, making hard choices and finding innovative ways around trade-offs.
 
-COs and citizen science or community science initiatives can take inspiration from these levers by considering their role as change agents for positive change for a healthier and more sustainable living environment for all:
+COs and CS initiatives can take inspiration from these levers by considering their role as change agents for positive change for a healthier and more sustainable living environment for all in the following ways:
 
 1. **Examine by gathering, analysing, and using data and evidence** of the environmental factors that impact peoples' lives;
 2. **Empower by expanding the opportunities to engage** as city residents and members of civil society with local and regional decision makers who can act on that data towards the achievement of the SDGs; and

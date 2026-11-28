@@ -12,21 +12,21 @@ This principle, promoted under the Sustainable Development Goals (SDGs) emphasiz
 
 <figure><img src="../../.gitbook/assets/sdgs relating aq.webp" alt=""><figcaption></figcaption></figure>
 
-#### **Equity in Exposure and Vulnerability**
+### **Equity in Exposure and Vulnerability**
 
 Air pollution affects people from all walks of life, but its impacts are disproportionately borne by marginalised communities. The exposure to air pollution is closely linked to poor housing conditions, closeness to polluting industries, and road infrastructure, thus also linked to socio-economic inequalities and discrimination (Buzzelli et al., 2003; Corburn et al., 2006; Mullen et al., 2022, Turbridy et al., 2022)_._ Vulnerable groups, including residents in low-income neighbourhoods or informal settlements, those with lower levels of education, ethnic minorities, dis/abled people, religious minorities, and gender nonconforming individuals, tend to face higher exposure to pollutants due to discriminating housing policies which result in greater exposure to pollution sources and limited access to green spaces (Kaÿmierczak, 2018, 6).
 
 Not only are these communities more exposed to air pollution, a study by Mullen et al. (2022) revealed that the number of PurpleAir air-quality sensors (a community system of PM (10, 2.5, 1.0) low-cost sensors measuring particulate matter) per capita were significantly reduced in areas with higher percentages of Hispanic, Black, and lower income residents in Los Angeles County, making a double burden for these marginalised communities. By incorporating the principle of 'leaving no one behind,' community participation in air quality monitoring can ensure that these groups are not overlooked, and their concerns and experiences are adequately addressed.
 
-#### Empowering Local Communities
+### Empowering Local Communities
 
 Engaging communities in air quality monitoring processes and resulting actions can foster a sense of ownership and empowerment. Bottom-up approaches, starting at individual- and community- level, are as important as seeking policy-based approaches to reduce emissions and environmental injustice (Rickenbacker et al., 2019). However, Mullen et al (2022, p.9) argued that “the self-organizing nature of a non-governmental air quality monitoring network such as PurpleAir can be exclusionary and may reproduce patterns of environmental injustice.”  Without the principle of inclusivity, certain voices may be marginalised or excluded, perpetuating existing power imbalances. Residents of low-income and racialised neighbourhoods also seem to have reduced access to information about local air pollution (Mullen et al., 2022). ‘Leaving no one behind' ensures that all community members, regardless of their socioeconomic status or background, have equal opportunities to engage in decision-making processes, shaping policies that directly impact their lives. (For guidance on the participation dynamics aspects of these latter activities, see the _CitiObs D1.6 ‘Participation Dynamics Toolkit’_).
 
-#### Enhancing Data Quality and Representativeness
+### Enhancing Data Quality and Representativeness
 
 Accurate and representative air quality data is crucial for informed decision-making and effective policy interventions. However, although appropriate to meet legal provisions, the concepts and indicators used by governments rarely resonate with the lived experience and local experiential knowledge of people living in polluted areas (da Schio, 2022; Gabrys, 2017; Ottinger, 2013; Turbridy et al., 2022). Without diverse participants, monitoring initiatives may fail to capture the full range of local conditions and experiences. Neglecting certain communities undermines the quality and representativeness of the data, potentially leading to skewed analyses and inadequate policies. By embracing the principle of 'leaving no one behind,' community-based monitoring initiatives can collect more comprehensive and representative data, providing a more accurate understanding of air pollution patterns and impacts.
 
-#### Co-Designing Solutions
+### Co-Designing Solutions
 
 Community engagement is not limited to data collection; it should also extend to the co-designing of solutions. Embracing the concept of 'leaving no one behind' ensures that decision-making processes consider the unique needs, priorities, and knowledge of all community members. Studies have shown that local communities engaging with researchers in a practice of perceiving and documenting air pollution are “responding to environmental problems and creating political capacities” (Pritchard & Gabrys, 2016, p. 368) and marginalised communities have been seen to create new knowledge about local effects of air pollution emissions (Ottinger, 2017, Mullen et al., 2022). By actively involving marginalised groups, air quality interventions can be tailored to address specific challenges faced by these communities, fostering more effective and sustainable solutions for everybody.
 
@@ -68,14 +68,3 @@ United Nations Development Programme. (n.d.). _What does it mean to leave no one
 
 United Nations Development Programme. (2018). _What does it mean to leave no one behind? A UNDP discussion paper and framework for implementation_. [https://www.undp.org/publications/what-does-it-mean-leave-no-one-behind](https://www.undp.org/publications/what-does-it-mean-leave-no-one-behind)
 
-&#x20;
-
-<br>
-
-&#x20;
-
-<br>
-
-***
-
-\[1] There are strong linkages between air pollution exposures and human health effects and the World Health Organization (World Health Organization, 2021) estimates that annually, air pollution causes 7 million deaths and other health issues worldwide. Air pollution ‘increases morbidity and mortality from cardiovascular and respiratory diseases and from lung cancer, with increasing evidence of effects on other organ systems’ (WHO, 2021, p. xiv). Common sources of air pollution include emissions from combustion using fossil or biomass fuels for transportation and energy production. Domestic heating is also a major source of air pollution in many parts of the world (WHO, 2021). According to the WHO, “more than 90% of the global population in 2019 lived in areas where concentrations exceeded the 2005 WHO air quality guideline” (WHO, 2021, p. 6).
