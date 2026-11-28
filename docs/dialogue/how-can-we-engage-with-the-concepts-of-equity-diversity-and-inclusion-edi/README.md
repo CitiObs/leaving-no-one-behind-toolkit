@@ -17,7 +17,7 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 
 [What does Leave No One Behind (LNOB) mean?](/broken/pages/WOsEawIHqFrWoF9yAnov)
 
-[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical-1.md)
+[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 
 [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
 

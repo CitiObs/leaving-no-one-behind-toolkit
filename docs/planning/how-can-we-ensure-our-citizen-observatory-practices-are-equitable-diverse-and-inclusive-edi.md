@@ -1,5 +1,6 @@
 ---
 description: '[before, during, after]'
+icon: comment-question
 ---
 
 # How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?

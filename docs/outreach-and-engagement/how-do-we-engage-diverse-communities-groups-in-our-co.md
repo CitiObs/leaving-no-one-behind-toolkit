@@ -59,7 +59,7 @@ _(not yet identified)_
 
 [How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
-[How can we ensure that our outreach and engagement activities are ethical?](../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical-1.md)
+[How can we ensure that our outreach and engagement activities are ethical?](../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 
 [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
 

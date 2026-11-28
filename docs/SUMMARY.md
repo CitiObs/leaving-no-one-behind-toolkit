@@ -33,8 +33,6 @@
     * [...by consideration of Roles and Inequities](insight-gathering/how-can-we-gain-insights-into-lnob-or-jedi-in-our-own-context/...by-consideration-of-roles-and-inequities.md)
 * [PLANNING](planning/README.md)
   * [How can we ensure our outreach and engagement activities are ethical?](planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
-  * [Page 1](planning/page-1.md)
-  * [How can we ensure our outreach and engagement activities are ethical?](planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical-1.md)
   * [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
 * [OUTREACH & ENGAGEMENT](outreach-and-engagement/README.md)
   * [How do we engage diverse communities/groups in our CO?](outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
