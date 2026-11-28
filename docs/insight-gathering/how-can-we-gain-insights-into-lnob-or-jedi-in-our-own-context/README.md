@@ -12,6 +12,18 @@ Instead of asking how inclusive your initiative is, ask who is left out. Initiat
 
 In the section below we briefly introduce and describe the selected methods, along with images of the Method Cards that were utilised during the method feedback selection workshops. Descriptive documentation will be developed during the upcoming testing phase with the Frontrunner and Alliance Cases. The final LNOB Toolkit will contain this more detailed documentation, along with guidance for the application of these methods with different stakeholder groups, at different stages of the CO lifecycle.
 
+## Resources in this section
+
+[_…by considering lived experience in the living environment?_](...by-considering-lived-experience-in-the-living-environment/)
+
+* [NESTA Experience Tour](...by-considering-lived-experience-in-the-living-environment/nesta-experience-tour.md)
+* [NESTA Shadowing](...by-considering-lived-experience-in-the-living-environment/nesta-shadowing.md)
+
+[_…by listening to the people we hope to involve?_](...by-listening-to-the-people-we-hope-to-involve/)
+
+* [NESTA Interview Guide](...by-listening-to-the-people-we-hope-to-involve/nesta-interview-guide.md)
+* [NESTA Question Ladder](...by-listening-to-the-people-we-hope-to-involve/nesta-question-ladder.md)
+
 ## References
 
 Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)

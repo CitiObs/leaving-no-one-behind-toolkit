@@ -19,7 +19,7 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 
 [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
 
-[How do we engage specific communities/groups in our Citizen Observatory?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
+[How do we engage specific communities/groups in our Citizen Observatory?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
 
 ## Resources in this section
 
@@ -28,10 +28,13 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 * [Diversci Spark — Self-Evaluation Workshop](...by-preparing-for-an-internal-dialogue/diversci-spark-self-evaluation-workshop.md)
 * [The Equity Compass](...by-preparing-for-an-internal-dialogue/the-equity-compass.md)
 * [The Inclusion Wheel](...by-preparing-for-an-internal-dialogue/the-inclusion-wheel.md)
+* [NESTA Thinking Hats](...by-preparing-for-an-internal-dialogue/nesta-thinking-hats.md)
+* [NESTA Value Mapping](...by-preparing-for-an-internal-dialogue/nesta-value-mapping.md)
 
 [_…by learning more from local groups in the community?_](...by-learning-more-from-local-groups-in-the-community/)
 
 * [NESTA People and Connections Map](...by-learning-more-from-local-groups-in-the-community/nesta-people-and-connections-map.md)
+* [NESTA Building Partnerships Map](...by-learning-more-from-local-groups-in-the-community/nesta-building-partnerships-map.md)
 
 ## References
 

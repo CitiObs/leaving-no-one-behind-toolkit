@@ -36,6 +36,7 @@ Drawing on 23 inclusive citizen science initiatives, Schuerz et al. (2026) make 
 
 * [How can we ensure our outreach and engagement activities are ethical?](how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md) Consider the ethics of your activities before, during and after them.
 * [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md) Check your practices, communication and activities for inclusion.
+* [How can we set inclusion goals and plan how to reach them?](how-can-we-set-inclusion-goals-and-plan-how-to-reach-them/) Make inclusion an explicit goal, map the route to it, and plan the evidence you will need.
 
 ## References
 

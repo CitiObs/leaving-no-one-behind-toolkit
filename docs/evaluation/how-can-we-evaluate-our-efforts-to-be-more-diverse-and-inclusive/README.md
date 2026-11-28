@@ -25,6 +25,8 @@ Know who is taking part. Collecting basic demographic data on your participants,
 
 The [Evaluation Hints & Tips](evaluation-hints-and-tips.md) offer practical advice for getting started with evaluating inclusion.
 
+Treat evaluation as a cycle rather than a one-off report. The [NESTA Learning Loop](nesta-learning-loop.md) helps you capture what you learned from stories, feedback and outcomes, including from people who stopped taking part, and decide what to change next. [NESTA Improvement Triggers](nesta-improvement-triggers.md) then helps you turn the barriers you found into concrete changes.
+
 {% hint style="info" %}
 Keep the burden on participants in mind: favour short, familiar formats, and give them something back from the evaluation, such as a summary of what you learned together.
 {% endhint %}
@@ -40,6 +42,8 @@ Keep the burden on participants in mind: favour short, familiar formats, and giv
 ## Resources in this section
 
 * [Evaluation Hints & Tips](evaluation-hints-and-tips.md)
+* [NESTA Learning Loop](nesta-learning-loop.md)
+* [NESTA Improvement Triggers](nesta-improvement-triggers.md)
 
 ## References
 

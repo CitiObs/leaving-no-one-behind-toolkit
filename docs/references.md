@@ -27,6 +27,8 @@ Beresford, P. (2013). _Beyond the usual suspects. Towards inclusive user involve
 
 Bond. (2023). _Anti-racism and decolonizing. A framework for organisations_. [https://www.bond.org.uk/resources/anti-racism-and-decolonising/](https://www.bond.org.uk/resources/anti-racism-and-decolonising/)
 
+Business Design Toolkit. (2010). _Personas_.
+
 Buzzelli, M., Jerrett, M., Burnett, R., & Finklestein, N. (2003). Spatiotemporal perspectives on air pollution and environmental justice in Hamilton, Canada, 1985–1996. _Annals of the Association of American Geographers, 93_(3), 557–573. [https://doi.org/10.1111/1467-8306.9303003](https://doi.org/10.1111/1467-8306.9303003)
 
 Chase, J., Russo, P., Roche, J. (2023). _GlobalScape Workshop Materials: Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication_. [https://doi.org/10.5281/zenodo.7764990](https://doi.org/10.5281/zenodo.7764990)
@@ -45,6 +47,10 @@ Corburn, J., Osleeb, J., & Porter, M. (2006). Urban asthma and the neighbourhood
 
 da Schio, N. (2022). The empowering virtues of citizen science: Claiming clean air in Brussels. _Engaging Science, Technology, and Society, 8_(1), 29–52. [https://doi.org/10.17351/ests2022.795](https://doi.org/10.17351/ests2022.795)
 
+de Bono, E. (1985). _Six thinking hats_. Little, Brown and Company.
+
+Design Council. (2011). _Service safari_. Keeping Connected Design Challenge. Design Council.
+
 Diversci. (n.d.). _Our Community_. Diversci. [https://www.diversci.eu/our-community/](https://www.diversci.eu/our-community/)
 
 Diversci. (n.d.). _Spark Evaluation Workshop_. Diversci. [https://www.diversci.eu/evaluation-workshop/](https://www.diversci.eu/evaluation-workshop/)
@@ -52,6 +58,8 @@ Diversci. (n.d.). _Spark Evaluation Workshop_. Diversci. [https://www.diversci.e
 Diversci. (n.d.). _Strategy: Equity, Diversity & Inclusion Indicators in your organisation (checklist)_. Diversci. [https://www.diversci.eu/strategy/](https://www.diversci.eu/strategy/)
 
 Diversci. (n.d.). _First Aid Kit_. Diversci. [https://www.diversci.eu/first-aid-kit/](https://www.diversci.eu/first-aid-kit/)
+
+Eberle, B. (1997). _Scamper worksheet_. Prufrock Press.
 
 Fletcher, A. (2008). _Hart’s Ladder of Participation_. [https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder\_of\_Participation\_1.pdf](https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder_of_Participation_1.pdf)
 
@@ -63,7 +71,13 @@ Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & P
 
 Haklay, M. (2013). Citizen science and volunteered geographic information: Overview and typology of participation. In D. Sui, S. Elwood, & M. Goodchild (Eds.), _Crowdsourcing geographic knowledge: Volunteered geographic information (VGI) in theory and practice_ (pp. 105–122). Springer. [https://doi.org/10.1007/978-94-007-4587-2\_7](https://doi.org/10.1007/978-94-007-4587-2_7)
 
+IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO.
+
+IDEO. (2011). _Human centered design toolkit_ (2nd ed.). IDEO. [http://www.ideo.com/work/human-centered-design-toolkit/](http://www.ideo.com/work/human-centered-design-toolkit/)
+
 Interactivity Foundation (2024). _How to Host a Community Conversation_. [https://www.interactivityfoundation.org/how-to/how-to-host-a-community-conversation/](https://www.interactivityfoundation.org/how-to/how-to-host-a-community-conversation/)
+
+Julier, J., & Kimbell, L. (2012). _The social design methods menu_. Fieldstudio. [http://www.lucykimbell.com/stuff/Fieldstudio\_SocialDesignMethodsMenu.pdf](http://www.lucykimbell.com/stuff/Fieldstudio_SocialDesignMethodsMenu.pdf)
 
 Kaźmierczak, A. (2018). _Unequal exposure and unequal impacts: Social vulnerability to air pollution, noise and extreme temperatures in Europe_ (EEA Report No 22/2018). European Environment Agency. [https://www.eea.europa.eu/publications/unequal-exposure-and-unequal-impacts](https://www.eea.europa.eu/publications/unequal-exposure-and-unequal-impacts)
 
@@ -77,9 +91,55 @@ Mullen, C., Flores, A., Grineski, S., & Collins, T. (2022). Exploring the distri
 
 Nadasdy, Paul. “The Politics of Tek: Power and the ‘Integration’ of Knowledge.” _Arctic Anthropology_, vol. 36, no. 1/2, 1999, pp. 1–18. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf)
 
+Namahn & Yellow Window Service Design. (2012). _Service design toolkit_. Design Flanders.
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Building Partnerships Map_. Based on Tennyson, R. (2003), 12 Phases in the Partnering Process, in _The Partnering Toolbook_. [https://diy-toolkit.org/tools/building-partnerships-map/](https://diy-toolkit.org/tools/building-partnerships-map/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Causes Diagram_. Based on the Cause Diagram by Namahn and Yellow Window Service Design, Design Flanders (2012), in the _Service Design Toolkit_. [https://diy-toolkit.org/tools/causes-diagram/](https://diy-toolkit.org/tools/causes-diagram/)
+
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Creative Workshop_. Inspired by Polaine, Løvlie and Reason (2013). [https://diy-toolkit.org/tools/creative-workshop/](https://diy-toolkit.org/tools/creative-workshop/)
 
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Evidence Planning_. Based on Nesta (2009), Worksheet 2b: Evidence Modelling, in the _Creative Enterprise Toolkit_. [https://diy-toolkit.org/tools/evidence-planning/](https://diy-toolkit.org/tools/evidence-planning/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Experience Map_. Based on Stickdorn, M. and Schneider, J. (2010), Customer Journey Canvas, in _This is Service Design Thinking_. [https://diy-toolkit.org/tools/experience-map/](https://diy-toolkit.org/tools/experience-map/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Experience Tour_. Inspired by Design Council (2011), _Service Safari_, Keeping Connected Design Challenge. [https://diy-toolkit.org/tools/experience-tour/](https://diy-toolkit.org/tools/experience-tour/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Improvement Triggers_. Based on Eberle, B. (1997), _Scamper Worksheet_. [https://diy-toolkit.org/tools/improvement-triggers/](https://diy-toolkit.org/tools/improvement-triggers/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Interview Guide_. Adapted from IDEO and Bill & Melinda Gates Foundation (2012), Develop an interview approach, in the _Human Centred Design Toolkit_. [https://diy-toolkit.org/tools/interview-guide/](https://diy-toolkit.org/tools/interview-guide/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Learning Loop_. Adapted from IDEO (2011), Deliver: Create a learning plan, in the _Human Centered Design Toolkit_ (2nd ed.). [https://diy-toolkit.org/tools/learning-loop/](https://diy-toolkit.org/tools/learning-loop/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Marketing Mix_. Adapted from Nesta (2009), Worksheet 4a: Marketing Mix, in the _Creative Enterprise Toolkit_. [https://diy-toolkit.org/tools/marketing-mix/](https://diy-toolkit.org/tools/marketing-mix/)
+
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _People & Connections Map_. Based on the Stakeholder Mapping tool by Namahn and Yellow Window Service Design, Design Flanders (2012). [https://diy-toolkit.org/tools/people-connections-map/](https://diy-toolkit.org/tools/people-connections-map/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Personas_. Based on the Business Design Toolkit (2010), Personas. [https://diy-toolkit.org/tools/personas/](https://diy-toolkit.org/tools/personas/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Problem Definition_. Inspired by Julier, J. and Kimbell, L. (2012), Problem Definition, in _The Social Design Methods Menu_. [https://diy-toolkit.org/tools/problem-definition/](https://diy-toolkit.org/tools/problem-definition/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Prototype Testing Plan_. Based on Nesta (2011), _Prototyping in Public Spaces_. [https://diy-toolkit.org/tools/prototype-testing-plan/](https://diy-toolkit.org/tools/prototype-testing-plan/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Question Ladder_. Inspired by Teachers College, Columbia University (2012), Question, in the _Social Innovation Toolkit_. [https://diy-toolkit.org/tools/question-ladder/](https://diy-toolkit.org/tools/question-ladder/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Shadowing_. Adapted from Polaine, Løvlie and Reason (2013), _Service Design: From Insight to Implementation_. [https://diy-toolkit.org/tools/shadowing/](https://diy-toolkit.org/tools/shadowing/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Storyworld_. Based on Julier, J. and Kimbell, L. (2012), Storyworld, in _The Social Design Methods Menu_. [https://diy-toolkit.org/tools/storyworld/](https://diy-toolkit.org/tools/storyworld/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Target Group_. Based on Nesta (2009), Worksheet 3a: Your Customers, in the _Creative Enterprise Toolkit_. [https://diy-toolkit.org/tools/target-group/](https://diy-toolkit.org/tools/target-group/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Theory of Change_. Adapted from Nesta (2011), _Theory of Change_. [https://diy-toolkit.org/tools/theory-of-change/](https://diy-toolkit.org/tools/theory-of-change/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Thinking Hats_. Based on de Bono, E. (1985). _Six Thinking Hats_. [https://diy-toolkit.org/tools/thinking-hats/](https://diy-toolkit.org/tools/thinking-hats/)
+
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Value Mapping_. Based on Nesta (2009), Worksheet 2a: Your Values, in the _Creative Enterprise Toolkit_. [https://diy-toolkit.org/tools/value-mapping/](https://diy-toolkit.org/tools/value-mapping/)
+
+Nesta. (2009). _Creative enterprise toolkit_. Nesta. [http://www.nesta.org.uk/publications/creative-enterprise-toolkit](http://www.nesta.org.uk/publications/creative-enterprise-toolkit)
+
+Nesta. (2011). _Prototyping in public spaces_. Nesta. [http://www.nesta.org.uk/publications/prototyping-public-services](http://www.nesta.org.uk/publications/prototyping-public-services)
+
+Nesta. (2011). _Theory of change_. Nesta.
 
 Ostrom, E. (1996). Crossing the great divide: Coproduction, synergy, and development. _World Development, 24_(6), 1073–1087. [https://doi.org/10.1016/0305-750X(96)00023-X](https://doi.org/10.1016/0305-750X\(96\)00023-X)
 
@@ -120,6 +180,12 @@ SensJus. (n.d.). _Our visual consent forms now out as Creative Commons_. [https:
 Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [https://shapingourlives.org.uk/report/venue-accessibility-checklist/](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
 
 Shirk, J. L., Ballard, H. L., Wilderman, C. C., Phillips, T., Wiggins, A., Jordan, R., McCallie, E., Minarchek, M., Lewenstein, B. V., Krasny, M. E., & Bonney, R. (2012). Public participation in scientific research: A framework for deliberate design. _Ecology and Society, 17_(2), Article 29. [https://doi.org/10.5751/ES-04705-170229](https://doi.org/10.5751/ES-04705-170229)
+
+Stickdorn, M., & Schneider, J. (2010). _This is service design thinking_. BIS Publishers.
+
+Teachers College, Columbia University. (2012). Question. In _Social innovation toolkit_. [http://www.socialinnovationtoolkit.com/question.html](http://www.socialinnovationtoolkit.com/question.html)
+
+Tennyson, R. (2003). _The partnering toolbook_. International Business Leaders Forum.
 
 Tubridy, F., Mölter, A., Lennon, M., & Pilla, F. (2022). Citizen science and environmental justice: Exploring contradictory outcomes through a case study of air quality monitoring in Dublin. _Local Environment_. [https://doi.org/10.1080/13549839.2022.2068143](https://doi.org/10.1080/13549839.2022.2068143)
 

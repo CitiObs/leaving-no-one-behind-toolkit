@@ -29,6 +29,14 @@ It is important to note that engaging diverse communities is an ongoing process 
 
 On a final note, it is worth to note that it will be impossible for a CO to engage all the communities, however the toolkit offers various resources that cover specific groups which can be used when required.
 
+### Three routes to get started
+
+Three approaches, each supported by tools from the NESTA Development Impact and You (DIY) Toolkit, can help you put this into practice:
+
+* [_…by defining who we want to reach?_](...by-defining-who-we-want-to-reach/) Name the groups you are missing, and understand their needs.
+* [_…by tailoring how we reach out?_](...by-tailoring-how-we-reach-out/) Adapt your message, channels and offer to each group.
+* [_…by mapping their experience of taking part?_](...by-mapping-their-experience-of-taking-part/) Find where people drop out of your CO, and why.
+
 ## Example from the Map4Rec project
 
 {% hint style="info" %}
@@ -67,13 +75,28 @@ Map4Rec engaged Ukrainian refugee children in exploring and mapping informal pla
 
 ## You may also be interested in…
 
-[How can we understand what 'Leave No One Behind' (LNOB) means?](../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
-[How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
+[How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
-[How can we ensure that our outreach and engagement activities are ethical?](../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
+[How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 
-[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+[How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
+
+## Resources in this section
+
+[_…by defining who we want to reach?_](...by-defining-who-we-want-to-reach/)
+
+* [NESTA Target Group](...by-defining-who-we-want-to-reach/nesta-target-group.md)
+* [NESTA Personas](...by-defining-who-we-want-to-reach/nesta-personas.md)
+
+[_…by tailoring how we reach out?_](...by-tailoring-how-we-reach-out/)
+
+* [NESTA Marketing Mix](...by-tailoring-how-we-reach-out/nesta-marketing-mix.md)
+
+[_…by mapping their experience of taking part?_](...by-mapping-their-experience-of-taking-part/)
+
+* [NESTA Experience Map](...by-mapping-their-experience-of-taking-part/nesta-experience-map.md)
 
 ## References
 

@@ -22,7 +22,8 @@ Co-creation takes time, trust and careful facilitation, and it can reproduce exi
 
 ## In this section
 
-* [How can we co-design our CO with the people it affects?](how-can-we-co-design-our-co-with-the-people-it-affects/) — generate and develop ideas for your CO together with residents, partners and community groups.
+* [How can we define the problem together with the communities we work with?](how-can-we-define-the-problem-together-with-the-communities-we-work-with/) — agree what problem your CO is trying to solve, and what lies behind it.
+* [How can we co-design our CO with the people it affects?](how-can-we-co-design-our-co-with-the-people-it-affects/) — generate, test and refine ideas for your CO together with residents, partners and community groups.
 
 ## References
 

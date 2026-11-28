@@ -115,7 +115,7 @@ Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, broug
 
 [How can we ensure our outreach and engagement activities are ethical?](how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 
-[How do we engage specific communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
+[How do we engage specific communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
 
 ## References
 

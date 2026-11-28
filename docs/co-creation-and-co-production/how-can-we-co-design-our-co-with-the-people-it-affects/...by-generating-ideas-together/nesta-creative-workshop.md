@@ -175,7 +175,7 @@ Included in other toolkits: [Development Impact and You (DIY) Toolkit](https://d
 
 ## Related tools
 
-* [NESTA People and Connections Map](../../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/...by-learning-more-from-local-groups-in-the-community/nesta-people-and-connections-map.md): map the people and organisations around your CO to decide who to invite
+* [NESTA People and Connections Map](../../../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/...by-learning-more-from-local-groups-in-the-community/nesta-people-and-connections-map.md): map the people and organisations around your CO to decide who to invite
 
 ## Source and downloads
 

@@ -14,6 +14,8 @@ One way to learn more about the equity, diversity and inclusion in your own loca
 
 ✓ Be aware that gatekeepers can block access as well as open it. Large, well-known organisations are not always the best way in; a trusted member of the community may reach people that formal channels do not.
 
+✓ Map who already works with the groups you hope to involve with the [NESTA People and Connections Map](nesta-people-and-connections-map.md), and plan each partnership phase by phase with the [NESTA Building Partnerships Map](nesta-building-partnerships-map.md).
+
 {% hint style="info" %}
 One initiative trying to engage Venezuelan migrants in Spain first approached large NGOs with refugee programmes, without success. It finally reached the community through a woman who was herself from Venezuela and well connected within it (AGORA; Schuerz et al., 2026).
 {% endhint %}

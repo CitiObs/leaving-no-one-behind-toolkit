@@ -1,7 +1,7 @@
 ---
 description: >-
   Bring the people your Citizen Observatory affects into designing it, by
-  generating and developing ideas together.
+  generating, testing and refining ideas together.
 icon: comment-question
 ---
 
@@ -13,15 +13,17 @@ Co-design means that the people a Citizen Observatory (CO) is meant to serve hel
 
 ## How to get started
 
-### Hold a creative workshop with the people your CO affects
+### Generate ideas together
 
-A creative workshop brings together the people involved in or affected by your work: the communities you want to reach, partners, outside experts and others who would benefit from talking to each other. Together they share experiences and co-create possible solutions. The [NESTA Creative Workshop](nesta-creative-workshop.md) offers a ready-made plan for such a session, in which participants generate a range of ideas, select and build on the best ones, and agree a shared picture of how they could be put into practice (Nesta, 2014).
-
-Because mixing people from different backgrounds needs careful planning, the workshop works best with a clear, timed schedule and a decision in advance about how small groups will share their ideas (Nesta, 2014).
+A creative workshop brings together the people involved in or affected by your work: the communities you want to reach, partners, outside experts and others who would benefit from talking to each other. Together they share experiences and co-create possible solutions. The [NESTA Creative Workshop](...by-generating-ideas-together/nesta-creative-workshop.md) offers a ready-made plan for such a session, in which participants generate a range of ideas, select and build on the best ones, and agree a shared picture of how they could be put into practice (Nesta, 2014). See [_…by generating ideas together?_](...by-generating-ideas-together/) for the steps.
 
 {% embed url="https://vimeo.com/925060502" %}
 Video introduction to Creative Workshops. Video: Stby for the Nesta DIY Toolkit
 {% endembed %}
+
+### Test and refine ideas together
+
+Ideas that look sound on paper can still exclude people in practice. Test rough, low-cost versions with people from the groups you want to involve, in the places where the activity will really happen, before you invest in them. The [NESTA Prototype Testing Plan](...by-testing-and-refining-ideas-together/nesta-prototype-testing-plan.md) helps you plan when and how to test, and [NESTA Storyworld](...by-testing-and-refining-ideas-together/nesta-storyworld.md) keeps your discussions anchored in the everyday lives of the people you are designing for. See [_…by testing and refining ideas together?_](...by-testing-and-refining-ideas-together/) for the steps.
 
 {% hint style="info" %}
 Ask a trusted community organisation to help you invite participants, and plan the small groups so that no one is the only voice of their community at a table.
@@ -35,13 +37,21 @@ Ask a trusted community organisation to help you invite participants, and plan t
 
 ## You may also be interested in…
 
+* [How can we define the problem together with the communities we work with?](../how-can-we-define-the-problem-together-with-the-communities-we-work-with/)
 * [How can we bring diverse stakeholders together in dialogue and deliberation?](../../dialogue/how-can-we-bring-diverse-stakeholders-together-in-dialogue-and-deliberation/)
-* [How do we engage diverse communities/groups in our CO?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
+* [How do we engage diverse communities/groups in our CO?](../../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co/)
 * Creating successful COs Toolkit: [I want to set up a Citizen Observatory through a suitable co-design process](https://creating.toolkit.citiobs.eu/creating-and-running-a-citizen-observatory/i-want-to-set-up-a-citizen-observatory-through-a-suitable-co-design-process)
 
 ## Resources in this section
 
-* [NESTA Creative Workshop](nesta-creative-workshop.md)
+[_…by generating ideas together?_](...by-generating-ideas-together/)
+
+* [NESTA Creative Workshop](...by-generating-ideas-together/nesta-creative-workshop.md)
+
+[_…by testing and refining ideas together?_](...by-testing-and-refining-ideas-together/)
+
+* [NESTA Prototype Testing Plan](...by-testing-and-refining-ideas-together/nesta-prototype-testing-plan.md)
+* [NESTA Storyworld](...by-testing-and-refining-ideas-together/nesta-storyworld.md)
 
 ## References
 
