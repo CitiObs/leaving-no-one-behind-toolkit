@@ -101,4 +101,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Experience Map_. [https://diy-toolkit.org/tools/experience-map/](https://diy-toolkit.org/tools/experience-map/)
 
-Stickdorn, M., & Schneider, J. (2010). _This is service design thinking_. BIS Publishers.
+Stickdorn, M., & Schneider, J. (2010). _This is service design thinking_. BIS Publishers. [https://www.servicedesignbooks.org/isbn/9789063692568/this-is-service-design-thinking](https://www.servicedesignbooks.org/isbn/9789063692568/this-is-service-design-thinking)

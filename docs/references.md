@@ -49,7 +49,7 @@ da Schio, N. (2022). The empowering virtues of citizen science: Claiming clean a
 
 de Bono, E. (1985). _Six thinking hats_. Little, Brown and Company. [https://search.worldcat.org/title/13316763](https://search.worldcat.org/title/13316763)
 
-Design Council. (2011). _Service safari_. Keeping Connected Design Challenge. Design Council.
+Design Council. (2011). _Service safari_. Keeping Connected Design Challenge. Design Council. [https://www.designcouncil.org.uk/keeping-connected/](https://www.designcouncil.org.uk/keeping-connected/)
 
 Diversci. (n.d.). _Our Community_. Diversci. [https://www.diversci.eu/our-community/](https://www.diversci.eu/our-community/)
 
@@ -59,7 +59,7 @@ Diversci. (n.d.). _Strategy: Equity, Diversity & Inclusion Indicators in your or
 
 Diversci. (n.d.). _First Aid Kit_. Diversci. [https://www.diversci.eu/first-aid-kit/](https://www.diversci.eu/first-aid-kit/)
 
-Eberle, B. (1997). _Scamper worksheet_. Prufrock Press.
+Eberle, B. (1997). _Scamper worksheet_. Prufrock Press. Current edition (2008): [https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462](https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462)
 
 Fletcher, A. (2008). _Hart’s Ladder of Participation_. [https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder\_of\_Participation\_1.pdf](https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder_of_Participation_1.pdf)
 
@@ -71,7 +71,7 @@ Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & P
 
 Haklay, M. (2013). Citizen science and volunteered geographic information: Overview and typology of participation. In D. Sui, S. Elwood, & M. Goodchild (Eds.), _Crowdsourcing geographic knowledge: Volunteered geographic information (VGI) in theory and practice_ (pp. 105–122). Springer. [https://doi.org/10.1007/978-94-007-4587-2\_7](https://doi.org/10.1007/978-94-007-4587-2_7)
 
-IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO.
+IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO. [https://www.ideo.com/post/designkit](https://www.ideo.com/post/designkit)
 
 IDEO. (2011). _Human centered design toolkit_ (2nd ed.). IDEO. [http://www.ideo.com/work/human-centered-design-toolkit/](http://www.ideo.com/work/human-centered-design-toolkit/)
 
@@ -91,7 +91,7 @@ Mullen, C., Flores, A., Grineski, S., & Collins, T. (2022). Exploring the distri
 
 Nadasdy, Paul. “The Politics of Tek: Power and the ‘Integration’ of Knowledge.” _Arctic Anthropology_, vol. 36, no. 1/2, 1999, pp. 1–18. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf)
 
-Namahn & Yellow Window Service Design. (2012). _Service design toolkit_. Design Flanders.
+Namahn & Yellow Window Service Design. (2012). _Service design toolkit_. Design Flanders. [https://www.namahn.com/?p=1123](https://www.namahn.com/?p=1123)
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Building Partnerships Map_. Based on Tennyson, R. (2003), 12 Phases in the Partnering Process, in _The Partnering Toolbook_. [https://diy-toolkit.org/tools/building-partnerships-map/](https://diy-toolkit.org/tools/building-partnerships-map/)
 
@@ -145,7 +145,7 @@ Ostrom, E. (1996). Crossing the great divide: Coproduction, synergy, and develop
 
 Ottinger, G. (2013). Changing knowledge, local knowledge, and knowledge gaps: STS insights into procedural justice. _Science, Technology, & Human Values, 38_(2), 250–270. [https://doi.org/10.1177/0162243912469669](https://doi.org/10.1177/0162243912469669)
 
-Ottinger, G. (2017). Making sense of citizen science: Stories as a hermeneutic resource. _Energy Research & Social Science, 31_, 41–49.
+Ottinger, G. (2017). Making sense of citizen science: Stories as a hermeneutic resource. _Energy Research & Social Science, 31_, 41–49. [https://doi.org/10.1016/j.erss.2017.06.014](https://doi.org/10.1016/j.erss.2017.06.014)
 
 Oxfam (2022). _Beyond Consultation: Unpacking the most essential components of meaningful participation by refugee leaders_. [https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/](https://policy-practice.oxfam.org/resources/beyond-consultation-unpacking-the-most-essential-components-of-meaningful-parti-621363/)
 
@@ -163,7 +163,7 @@ Passani, A., & Ancona, A. (2023). _IMPETUS D5.1 Impact assessment methodology an
 
 Pateman, R. M., & West, S. E. (2023). Citizen science: Pathways to impact and why participant diversity matters. _Citizen Science: Theory and Practice, 8_(1), 50. [https://doi.org/10.5334/cstp.569](https://doi.org/10.5334/cstp.569)
 
-Polaine, A., Løvlie, L., & Reason, B. (2013). _Service design: From insight to implementation_. Rosenfeld Media.
+Polaine, A., Løvlie, L., & Reason, B. (2013). _Service design: From insight to implementation_. Rosenfeld Media. [https://polaine.com/books](https://polaine.com/books)
 
 Pritchard, H., & Gabrys, J. (2016). From citizen sensing to collective monitoring: Working through the perceptive and affective problematics of environmental pollution. _GeoHumanities, 2_(2), 354–371. [https://doi.org/10.1080/2373566X.2016.1234355](https://doi.org/10.1080/2373566X.2016.1234355)
 
@@ -181,11 +181,11 @@ Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [htt
 
 Shirk, J. L., Ballard, H. L., Wilderman, C. C., Phillips, T., Wiggins, A., Jordan, R., McCallie, E., Minarchek, M., Lewenstein, B. V., Krasny, M. E., & Bonney, R. (2012). Public participation in scientific research: A framework for deliberate design. _Ecology and Society, 17_(2), Article 29. [https://doi.org/10.5751/ES-04705-170229](https://doi.org/10.5751/ES-04705-170229)
 
-Stickdorn, M., & Schneider, J. (2010). _This is service design thinking_. BIS Publishers.
+Stickdorn, M., & Schneider, J. (2010). _This is service design thinking_. BIS Publishers. [https://www.servicedesignbooks.org/isbn/9789063692568/this-is-service-design-thinking](https://www.servicedesignbooks.org/isbn/9789063692568/this-is-service-design-thinking)
 
 Teachers College, Columbia University. (2012). Question. In _Social innovation toolkit_. [http://www.socialinnovationtoolkit.com/question.html](http://www.socialinnovationtoolkit.com/question.html)
 
-Tennyson, R. (2003). _The partnering toolbook_. International Business Leaders Forum.
+Tennyson, R. (2003). _The partnering toolbook_. International Business Leaders Forum. Fourth edition (2011): [https://archive.thepartneringinitiative.org/wp-content/uploads/2014/08/Partnering-Toolbook-en-20113.pdf](https://archive.thepartneringinitiative.org/wp-content/uploads/2014/08/Partnering-Toolbook-en-20113.pdf)
 
 Tubridy, F., Mölter, A., Lennon, M., & Pilla, F. (2022). Citizen science and environmental justice: Exploring contradictory outcomes through a case study of air quality monitoring in Dublin. _Local Environment_. [https://doi.org/10.1080/13549839.2022.2068143](https://doi.org/10.1080/13549839.2022.2068143)
 

@@ -102,4 +102,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Experience Tour_. [https://diy-toolkit.org/tools/experience-tour/](https://diy-toolkit.org/tools/experience-tour/)
 
-Design Council. (2011). _Service safari_. Keeping Connected Design Challenge. Design Council.
+Design Council. (2011). _Service safari_. Keeping Connected Design Challenge. Design Council. [https://www.designcouncil.org.uk/keeping-connected/](https://www.designcouncil.org.uk/keeping-connected/)

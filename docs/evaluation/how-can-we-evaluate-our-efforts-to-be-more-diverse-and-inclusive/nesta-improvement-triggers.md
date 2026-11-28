@@ -97,4 +97,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Improvement Triggers_. [https://diy-toolkit.org/tools/improvement-triggers/](https://diy-toolkit.org/tools/improvement-triggers/)
 
-Eberle, B. (1997). _Scamper worksheet_. Prufrock Press.
+Eberle, B. (1997). _Scamper worksheet_. Prufrock Press. Current edition (2008): [https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462](https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462)

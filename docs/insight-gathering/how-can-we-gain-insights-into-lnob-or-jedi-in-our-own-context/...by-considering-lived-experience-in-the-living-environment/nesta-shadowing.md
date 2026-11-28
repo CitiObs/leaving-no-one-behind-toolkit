@@ -103,4 +103,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Shadowing_. [https://diy-toolkit.org/tools/shadowing/](https://diy-toolkit.org/tools/shadowing/)
 
-Polaine, A., Løvlie, L., & Reason, B. (2013). _Service design: From insight to implementation_. Rosenfeld Media.
+Polaine, A., Løvlie, L., & Reason, B. (2013). _Service design: From insight to implementation_. Rosenfeld Media. [https://polaine.com/books](https://polaine.com/books)

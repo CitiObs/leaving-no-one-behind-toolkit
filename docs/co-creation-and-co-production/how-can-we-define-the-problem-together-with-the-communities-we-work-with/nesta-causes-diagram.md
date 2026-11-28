@@ -100,4 +100,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Causes Diagram_. [https://diy-toolkit.org/tools/causes-diagram/](https://diy-toolkit.org/tools/causes-diagram/)
 
-Namahn & Yellow Window Service Design. (2012). _Service design toolkit_. Design Flanders.
+Namahn & Yellow Window Service Design. (2012). _Service design toolkit_. Design Flanders. [https://www.namahn.com/?p=1123](https://www.namahn.com/?p=1123)

@@ -99,4 +99,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Building Partnerships Map_. [https://diy-toolkit.org/tools/building-partnerships-map/](https://diy-toolkit.org/tools/building-partnerships-map/)
 
-Tennyson, R. (2003). _The partnering toolbook_. International Business Leaders Forum.
+Tennyson, R. (2003). _The partnering toolbook_. International Business Leaders Forum. Fourth edition (2011): [https://archive.thepartneringinitiative.org/wp-content/uploads/2014/08/Partnering-Toolbook-en-20113.pdf](https://archive.thepartneringinitiative.org/wp-content/uploads/2014/08/Partnering-Toolbook-en-20113.pdf)

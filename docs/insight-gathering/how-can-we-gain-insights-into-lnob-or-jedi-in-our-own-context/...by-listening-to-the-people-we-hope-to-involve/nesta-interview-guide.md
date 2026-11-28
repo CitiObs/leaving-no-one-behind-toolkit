@@ -104,4 +104,4 @@ SOURCE: Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Interview Guide_. [https://diy-toolkit.org/tools/interview-guide/](https://diy-toolkit.org/tools/interview-guide/)
 
-IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO.
+IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO. [https://www.ideo.com/post/designkit](https://www.ideo.com/post/designkit)
