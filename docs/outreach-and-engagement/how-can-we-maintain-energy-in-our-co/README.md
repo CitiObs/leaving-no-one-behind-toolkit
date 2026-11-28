@@ -21,7 +21,27 @@ Generic advice such as "build community" or "improve communication" is not terri
 
 **For inclusivity especially:** Energy imbalances often affect marginalized participants first. When roles are unclear or effort underestimated, people with fewer social anchors in the project tend to drop out before anyone notices. A shared energy diagnosis can surface these patterns early and help you redistribute effort and recognition equitably.
 
+**What inclusive initiatives have found helps**
+
+A study of 23 inclusive citizen science initiatives found that intrinsic and extrinsic motivations both matter, and that flexibility and enjoyment go hand in hand (Schuerz et al., 2026):
+
+* **Connect to lived experience.** People engage strongly when an issue touches their own lives, or when they gain information that is directly relevant to them. In one initiative, participants tracking their own menstrual cycles received their own data and could investigate their own research questions (Luna).
+* **Create a sense of belonging.** For older people sharing stories about their places and families, belonging was itself the motivation (LatviaPlaceNames).
+* **Offer small, non-monetary incentives.** "A cup of coffee for the climate" (AGORA) or a nature film night with a well-known science communicator (ViikkiLibrary) helped draw people in.
+* **Match the format to the group.** Gamified activities worked well with young people (BerlinBioBlitz), and art-based methods helped in collaboration with deaf and hard of hearing participants (Acting4DHH).
+* **Value novelty, fun and beauty.** Trying something new, being in nature, or doing something tactile or artistic can draw people in and keep them engaged (AGORA, BerlinBioBlitz).
+* **Give something back.** Keep participants updated on what their contributions lead to. One team shared the story of a dolphin it had tracked for two years with a fisher who reported sightings, and he went on to report more (MarineVertebrates).
+
+{% hint style="info" %}
+"I think you shouldn't underestimate the fun factor or the beauty factor." — a practitioner who ran a BioBlitz with students from underserved communities (Schuerz et al., 2026)
+{% endhint %}
+
 #### **REFERENCES: Citizen Science Participation, Motivation, and Retention**
+
+**Inclusive Citizen Science**
+
+* Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56.\
+  [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
 
 **Motivation & Initial Participation**
 

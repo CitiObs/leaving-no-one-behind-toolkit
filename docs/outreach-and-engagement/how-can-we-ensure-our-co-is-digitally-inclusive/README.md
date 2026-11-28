@@ -2,7 +2,7 @@
 icon: comment-question
 ---
 
-# How can we ensure our citizen observatory is digitally inclusive?
+# How can we ensure our CO is digitally inclusive?
 
 ## Why is it relevant?
 
@@ -12,4 +12,18 @@ Understanding why some people are digitally excluded, and what it would take to 
 
 Digital inclusion is not a purely technical problem. It is shaped by social, cultural, economic, and political context; by attitudes towards science, technology, and participation; by the presence or absence of trust; and by whether a project's design reflects the genuine needs and circumstances of the communities it seeks to involve. Addressing it well means embedding inclusive thinking from the very start — in how technologies are chosen, how tasks are designed, how training is provided, and how participants' contributions are recognised and valued.
 
-REFERENCE: CitiMeasure, May 31, 2023. [Closing the gap: how cities are ensuring digital inclusion](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)
+## How to get started
+
+Start by mapping the competencies your CO needs, and where your participants and team may need support. The [CitiMeasure Guidelines on Competencies for Digital Inclusion](citimeasure-guidelines-on-competencies-for-digital-inclusion.md) give a structured way to do this, covering the skills, knowledge and attitudes that digital inclusion depends on.
+
+Then invest deliberately in skills and capacity. Specific barriers can arise for groups with low digital literacy or limited mobility, such as older participants using mobile technology. Inclusive initiatives have addressed these barriers by supporting older participants with devices and digital infrastructure, and by using gamification to lower the threshold for young people (Schuerz et al., 2026). For many participants, learning to use a new smartphone or app is itself one of the benefits of taking part.
+
+{% hint style="info" %}
+Technology is only one barrier. Choose venues, times and formats that suit the people you want to reach: as one library-based initiative put it, "we have to go where they are" (Schuerz et al., 2026).
+{% endhint %}
+
+## References
+
+CitiMeasure. (2023, May 31). _Closing the gap: How cities are ensuring digital inclusion_. [https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)
+
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)

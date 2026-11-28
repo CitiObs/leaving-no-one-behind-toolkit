@@ -8,9 +8,15 @@ One way to learn more about the equity, diversity and inclusion in your own loca
 
 ✓ Seek local groups or Communities of Practice (CoP) in your city, location, or country to join where you can share ideas and learn about these topics.
 
-✓ Seek international/global CoPs that you might want to join, such as the [ECSA EIE Working Group](https://www.ecsa.ngo/working-groups/empowerment-inclusiveness-equity/), the [Diversci CoP](https://www.diversci.eu/our-community/), the [Partos Platform Leave No One Behind](https://leidenuniv1.sharepoint.com/sites/CitizenScienceLab-CitiObs/Shared%20Documents/CitiObs/Deliverables/Leave%20No%20One%20Behind%20Platform), or the [Partos CoP on Inclusive Communication](https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/).
+✓ Seek international/global CoPs that you might want to join, such as the [ECSA EIE Working Group](https://www.ecsa.ngo/working-groups/empowerment-inclusiveness-equity/), the [Diversci CoP](https://www.diversci.eu/our-community/), the [Partos Platform Leave No One Behind](https://www.partos.nl/werkgroep/leave-no-one-behind-platform/), or the [Partos CoP on Inclusive Communication](https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/).
 
+✓ Work with community champions and with civil society organisations that directly represent the groups you hope to involve. They provide a trusted environment in which new activities can build on existing practices and relationships, and they can act as bridges between your initiative and the community (Schuerz et al., 2026).
 
+✓ Be aware that gatekeepers can block access as well as open it. Large, well-known organisations are not always the best way in; a trusted member of the community may reach people that formal channels do not.
+
+{% hint style="info" %}
+One initiative trying to engage Venezuelan migrants in Spain first approached large NGOs with refugee programmes, without success. It finally reached the community through a woman who was herself from Venezuela and well connected within it (AGORA; Schuerz et al., 2026).
+{% endhint %}
 
 ## Useful resources
 
@@ -33,3 +39,7 @@ One way to learn more about the equity, diversity and inclusion in your own loca
 **WORKSHOP:** The **GlobeScape “Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication” workshop** is intended to be an opportunity for science communicators from different regions of the world to see how issues of justice, equity, diversity and inclusion can factor into their practices. This resource has formed the basis of our own LNOB Workshop slide-deck, adjusted to the context of Citizen Observatories and their activities rather than that of Science Communicators (as described in Section 1.1.). The original source material contains workshop templates to augment the workshop slides, and a complete filmed version of the workshop that can thus be followed online in one's own time.
 
 [https://zenodo.org/record/7764990#.ZCG0UHZBxD9.](https://zenodo.org/record/7764990#.ZCG0UHZBxD9.)
+
+## References
+
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)

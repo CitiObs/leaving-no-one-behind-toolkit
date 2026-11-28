@@ -11,3 +11,15 @@ Knowing that your citizen science initiative should be more inclusive is not the
 Unlike debates, which focus on points of disagreement and competing positions, or town-hall meetings, where community members have limited opportunity to speak and experts control the floor, dialogue and deliberation are cooperative rather than competitive. They create space to uncover common ground across diverse groups and allow multi-directional conversation between community members, policymakers, and practitioners — conversation that can surface assumptions, flatten traditional hierarchies, and make more room for those who experience systemic and institutional inequities.
 
 Critically, this approach is grounded in the conviction that communities — diverse groups of people with shared priorities and interests — should have a say in matters that affect them, that they have valuable insights to offer, and that the work they do together to address a problem is indispensable. For citizen observatories, where the issues being investigated often disproportionately impact the most marginalised groups, the deliberative skills of identifying topics, designing inclusive events, facilitating well, and sustaining engagement over time are not peripheral concerns — they are foundational to achieving equitable outcomes.
+
+## How to get started
+
+The [ASTC Community Science: Dialogue & Deliberation Toolkit](astc-community-science-dialogue-and-deliberation-toolkit.md) explains the approach and how to plan an event. Build your facilitation skills with the [Core Dialogue Skills](core-dialogue-skills.md), and use [How to Host a Community Conversation](how-to-host-a-community-conversation.md) for a step-by-step guide to running one.
+
+Invite local decision-makers into the conversation early, not only once results are in. Inclusive initiatives that collaborated with decision-makers during the initiative, and aligned their work with local policy priorities, were more likely to see their findings taken up (Schuerz et al., 2026). One collaboration between researchers and a municipality included a municipal representative in its core team, so that insights fed directly into local priorities and decisions (OeirasExperimenta). Another connected young people with their city council to have a say in local green-space developments, and continues to work with the council so that young people's voices are heard at every stage (DearGreenPlace).
+
+Make space for voices that are rarely heard. In one initiative, so many women over 65 in rural areas wanted to take part, saying that nobody usually wants to hear their opinion, that a planned focus group became a co-design workshop (AGORA; Schuerz et al., 2026).
+
+## References
+
+Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
