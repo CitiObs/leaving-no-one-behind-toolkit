@@ -77,6 +77,8 @@ Mullen, C., Flores, A., Grineski, S., & Collins, T. (2022). Exploring the distri
 
 Nadasdy, Paul. “The Politics of Tek: Power and the ‘Integration’ of Knowledge.” _Arctic Anthropology_, vol. 36, no. 1/2, 1999, pp. 1–18. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf)
 
+Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _Creative Workshop_. Inspired by Polaine, Løvlie and Reason (2013). [https://diy-toolkit.org/tools/creative-workshop/](https://diy-toolkit.org/tools/creative-workshop/)
+
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _People & Connections Map_. Based on the Stakeholder Mapping tool by Namahn and Yellow Window Service Design, Design Flanders (2012). [https://diy-toolkit.org/tools/people-connections-map/](https://diy-toolkit.org/tools/people-connections-map/)
 
 Ostrom, E. (1996). Crossing the great divide: Coproduction, synergy, and development. _World Development, 24_(6), 1073–1087. [https://doi.org/10.1016/0305-750X(96)00023-X](https://doi.org/10.1016/0305-750X\(96\)00023-X)
@@ -100,6 +102,8 @@ Partos. (n.d.). _Leave No One Behind Platform_. Partos. [https://www.partos.nl/w
 Passani, A., & Ancona, A. (2023). _IMPETUS D5.1 Impact assessment methodology and collaterals_. Zenodo. [https://doi.org/10.5281/zenodo.10277363](https://doi.org/10.5281/zenodo.10277363)
 
 Pateman, R. M., & West, S. E. (2023). Citizen science: Pathways to impact and why participant diversity matters. _Citizen Science: Theory and Practice, 8_(1), 50. [https://doi.org/10.5334/cstp.569](https://doi.org/10.5334/cstp.569)
+
+Polaine, A., Løvlie, L., & Reason, B. (2013). _Service design: From insight to implementation_. Rosenfeld Media.
 
 Pritchard, H., & Gabrys, J. (2016). From citizen sensing to collective monitoring: Working through the perceptive and affective problematics of environmental pollution. _GeoHumanities, 2_(2), 354–371. [https://doi.org/10.1080/2373566X.2016.1234355](https://doi.org/10.1080/2373566X.2016.1234355)
 

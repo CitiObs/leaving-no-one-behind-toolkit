@@ -1,10 +1,9 @@
 ---
 description: >-
-  Find out how you can involve diverse participants more deeply in the design
-  and delivery of your initiative, moving beyond data collection towards genuine
-  collaboration and shared ownership of the res
+  Involve diverse participants in designing and delivering your initiative,
+  moving beyond data collection towards shared ownership of the research.
 icon: circle-6
-cover: .gitbook/assets/section 6 heading.png
+cover: ../.gitbook/assets/section 6 heading.png
 coverY: 0
 coverHeight: 157
 ---
@@ -15,11 +14,15 @@ coverHeight: 157
 
 Most Citizen Science (CS) initiatives invite people into only one part of the research process: collecting data. Typologies of public participation distinguish these contributory projects from collaborative and co-created ones, in which members of the public also help to define the questions, design the methods, interpret the results and decide how they are used. Both the degree and the quality of that participation shape what a project achieves (Shirk et al., 2012). Haklay (2013) describes the most participatory mode as one in which communities shape the whole process, from defining the problem to acting on the results. Yet fully co-created projects remain rare (Senabre Hidalgo et al., 2021).
 
-For a Citizen Observatory (CO), co-creation is where a commitment to inclusion is most clearly tested. Reaching under-represented groups through outreach is an important step, but if those groups have no say in what is studied or how, the initiative will still reflect the priorities of the people who designed it. Pandya (2012) argues that engaging diverse communities depends on aligning research with their own questions and concerns, and on recognising the knowledge they bring. Without that, participation risks becoming what Arnstein (1969) called tokenism: people are informed or consulted, but power over decisions stays where it was. Cooper et al. (2021) make a similar point about CS itself: what makes it more inclusive is not what it is called, but approaches that address the interests and needs of the communities it has under-served.
+For a Citizen Observatory (CO), co-creation is where a commitment to inclusion is most clearly tested. Outreach to under-represented groups matters, but if they have no say in what is studied or how, the initiative will still reflect the priorities of the people who designed it. Pandya (2012) argues that engaging diverse communities depends on aligning research with their own questions and concerns, and on recognising the knowledge they bring. Without that, participation risks becoming what Arnstein (1969) called tokenism: people are informed or consulted, but power over decisions stays where it was. Cooper et al. (2021) make a similar point: CS becomes more inclusive through approaches that address the interests and needs of under-served communities, not through what it is called.
 
-The idea of co-production adds a further argument. Ostrom (1996) showed that public services can work better when the people who use them help to produce them, and the same holds for knowledge. Residents who live with an environmental problem know a great deal about its causes, its effects and the solutions that would work locally. Involving them as partners makes results more relevant and more likely to be used, and it can build skills, confidence and collective capacity in groups that are often left out of research. In Edinburgh, for example, young people in [Dear Green Place](https://impetus4cs.eu/dear-green-place-promoting-wellbeing-in-young-people-with-our-outdoors/) collected data on local green spaces and were then connected with policy makers at the city council to have their say on green space developments; the initiative continues to work with the council so that young people's voices are heard (Albert, 2025).
+The idea of co-production adds a further argument. Ostrom (1996) showed that public services can work better when the people who use them help to produce them, and the same holds for knowledge. Residents who live with an environmental problem know much about its causes, its effects and the solutions that would work locally. Involving them as partners makes results more relevant and more likely to be used, and can build skills, confidence and collective capacity in groups that are often left out of research. In Edinburgh, for example, young people in [Dear Green Place](https://impetus4cs.eu/dear-green-place-promoting-wellbeing-in-young-people-with-our-outdoors/) collected data on local green spaces and were then connected with the city council to have their say on green space developments (Albert, 2025).
 
-Co-creation takes time, trust and careful facilitation, and it can reproduce existing inequalities if the most confident voices dominate. It also means balancing good science with meaningful engagement, and deciding at which points in the project, and by whom, its direction is set (Albert, 2025). In Portugal, the [Museum of Food Waste](https://impetus4cs.eu/the-museum-of-food-waste) co-designed its data collection with students, canteen staff and teachers in six schools, producing protocols that engaged the students and could be replicated in other schools. The pages in this section offer practical ways to define problems together with communities and to generate and test ideas with the people your CO affects, so that diverse participants help to shape the initiative rather than simply contribute to it.
+Co-creation takes time, trust and careful facilitation, and it can reproduce existing inequalities if the most confident voices dominate. It also means balancing good science with meaningful engagement, and deciding at which points in the project, and by whom, its direction is set (Albert, 2025). In Portugal, the [Museum of Food Waste](https://impetus4cs.eu/the-museum-of-food-waste) co-designed its data collection with students, canteen staff and teachers in six schools, producing protocols that could be replicated elsewhere. The pages in this section offer practical ways to involve the people your CO affects in shaping it, rather than simply contributing to it.
+
+## In this section
+
+* [How can we co-design our CO with the people it affects?](how-can-we-co-design-our-co-with-the-people-it-affects/) — generate and develop ideas for your CO together with residents, partners and community groups.
 
 ## References
 
