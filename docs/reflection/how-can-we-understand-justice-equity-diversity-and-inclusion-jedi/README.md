@@ -2,7 +2,7 @@
 icon: comment-question
 ---
 
-# What does 'JEDI' mean?
+# How can we understand Justice, Equity, Diversity and Inclusion (JEDI)?
 
 ## The JEDI acronym stands for Justice, Equity, Diversity & Inclusion
 
@@ -30,7 +30,7 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 
 ## You may also be interested in...
 
-[What does Leave No One Behind (LNOB) mean?](/broken/pages/WOsEawIHqFrWoF9yAnov)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
 [How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 

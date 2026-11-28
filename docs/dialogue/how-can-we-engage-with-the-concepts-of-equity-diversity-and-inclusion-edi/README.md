@@ -11,11 +11,9 @@ As citizen observatories continue to make important contributions to environment
 
 By actively engaging with equity, diversity, and inclusion, citizen observatories can reap numerous benefits. Firstly, they can enhance the quality and reliability of data by capturing a broader range of perspectives and knowledge systems. This inclusive approach can uncover unique insights, improve the accuracy of findings, and inform more robust decision-making. Additionally, citizen observatories can foster social cohesion by facilitating interactions between diverse groups, promoting dialogue, and fostering mutual understanding. For example, inviting local residents from diverse backgrounds to co-facilitate the trainings and workshops were found by Rickenbacker et al. (2019) to be crucial in promoting environmental justice among peers and empower participants. In addition, according to Turbridy et al. (2022), there are important issues surrounding the measurement and production of knowledge about air pollution that directly connects with inequality and power.
 
-
-
 ## You may also be interested in...
 
-[What does Leave No One Behind (LNOB) mean?](/broken/pages/WOsEawIHqFrWoF9yAnov)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
 [How can we ensure that our outreach and engagement activities are ethical?](../../planning/how-can-we-ensure-our-outreach-and-engagement-activities-are-ethical.md)
 

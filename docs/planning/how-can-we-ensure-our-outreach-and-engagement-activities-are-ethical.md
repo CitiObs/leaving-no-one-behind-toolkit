@@ -25,7 +25,7 @@ During the planning and preparation stages of a CS initiative or CO, it is usefu
 
 ## You may also be interested in…
 
-[How can we understand what 'Leave No One Behind' (LNOB) means?](../reflection/what-does-leave-no-one-behind-mean/)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
 [How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 

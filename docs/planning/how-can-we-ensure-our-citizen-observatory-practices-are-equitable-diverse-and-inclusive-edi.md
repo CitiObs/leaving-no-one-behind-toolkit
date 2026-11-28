@@ -100,7 +100,7 @@ _(Not yet identified_)
 
 ## You may also be interested in…
 
-[What does Leave No One Behind (LNOB) mean?](/broken/pages/WOsEawIHqFrWoF9yAnov)
+[How can we understand what 'Leave No One Behind' (LNOB) means?](../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/)
 
 [How can we engage with the concepts of Equity, Diversity and Inclusion (EDI)?](../dialogue/how-can-we-engage-with-the-concepts-of-equity-diversity-and-inclusion-edi/)
 
