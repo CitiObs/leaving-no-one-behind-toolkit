@@ -22,6 +22,8 @@ Diversity refers to the inclusion and recognition of different perspectives, kno
 
 Inclusion involves creating an environment where everyone feels valued, heard, and actively engaged. Citizen observatories can promote inclusion by adopting participatory methodologies that empower people to co-create and co-govern projects. Emphasizing transparent and accessible communication channels can facilitate the exchange of ideas and ensure that information is disseminated in a manner that is understandable and relevant to diverse audiences. Building capacity and providing training opportunities can enable individuals from marginalised and vulnerable communities to actively contribute to monitoring efforts, data analysis, and decision-making processes.
 
+The United Nations defines social inclusion as improving the terms on which people, particularly those who are disadvantaged, take part in society, by enhancing their opportunities, access to resources, voice and respect for their rights. In citizen science, inclusion shows in three ways: actively involving groups that are usually excluded from science; co-design, so that community members shape the research rather than only take part in it; and methodological inclusivity, so that tools, methods and outputs are accessible and useful to a broad audience (Albert, 2025).
+
 <figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
 ### **Benefits of Equity, Diversity, and Inclusion**
@@ -45,6 +47,8 @@ By actively engaging with equity, diversity, and inclusion, citizen observatorie
 * [GlobalScape JEDI Workshop Materials](globalscape-jedi-workshop-materials.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 Bond. (2023). _Anti-racism and decolonizing. A framework for organisations_. [https://www.bond.org.uk/resources/anti-racism-and-decolonising/](https://www.bond.org.uk/resources/anti-racism-and-decolonising/)
 

@@ -7,6 +7,10 @@ icon: book-bookmark
 
 This list brings together the references and tool sources cited across the toolkit's pages.
 
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
+
+Arnstein, S. R. (1969). A ladder of citizen participation. _Journal of the American Institute of Planners, 35_(4), 216–224. [https://doi.org/10.1080/01944366908977225](https://doi.org/10.1080/01944366908977225)
+
 Association for Science and Discovery Centres. (n.d.). _Starting out_. Diversity, Equity, Inclusion and Accessibility in Science Centres and Museums. [https://inclusion.sciencecentres.org.uk/evaluating-inclusion/starting-out/](https://inclusion.sciencecentres.org.uk/evaluating-inclusion/starting-out/)
 
 Association for Science and Discovery Centres. (n.d.). _The Inclusion Wheel_. [https://inclusion.sciencecentres.org.uk/evaluating-inclusion/practical-creative-tools/inclusionreflection-wheel/](https://inclusion.sciencecentres.org.uk/evaluating-inclusion/practical-creative-tools/inclusionreflection-wheel/)
@@ -35,6 +39,8 @@ CIVICUS, Development Initiatives & Project Everyone (2016). _Leave No One Behind
 
 Collective Impact Forum. (2023). _Racial Equity Toolkit_. (Requires sign-up) [https://collectiveimpactforum.org/resource/racial-equity-toolkit/](https://collectiveimpactforum.org/resource/racial-equity-toolkit/)
 
+Cooper, C. B., Hawn, C. L., Larson, L. R., Parrish, J. K., Bowser, G., Cavalier, D., Dunn, R. R., Haklay, M., Gupta, K. K., Jelks, N. O., Johnson, V. A., Katti, M., Leggett, Z., Wilson, O. R., & Wilson, S. (2021). Inclusion in citizen science: The conundrum of rebranding. _Science, 372_(6549), 1386–1388. [https://doi.org/10.1126/science.abi6487](https://doi.org/10.1126/science.abi6487)
+
 Corburn, J., Osleeb, J., & Porter, M. (2006). Urban asthma and the neighbourhood environment in New York City. _Health & Place, 12_(2), 167–179. [https://doi.org/10.1016/j.healthplace.2004.11.002](https://doi.org/10.1016/j.healthplace.2004.11.002)
 
 da Schio, N. (2022). The empowering virtues of citizen science: Claiming clean air in Brussels. _Engaging Science, Technology, and Society, 8_(1), 29–52. [https://doi.org/10.17351/ests2022.795](https://doi.org/10.17351/ests2022.795)
@@ -55,6 +61,8 @@ Gharesifard, M., Vivas Lalinde, I. et al. (2022). _CitiMeasure Guidelines on Com
 
 Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & Postle, K. (2011). _Making a Change: A guide to running successful and accessible workshops and training_. Shaping Our Lives. [https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/](https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/)
 
+Haklay, M. (2013). Citizen science and volunteered geographic information: Overview and typology of participation. In D. Sui, S. Elwood, & M. Goodchild (Eds.), _Crowdsourcing geographic knowledge: Volunteered geographic information (VGI) in theory and practice_ (pp. 105–122). Springer. [https://doi.org/10.1007/978-94-007-4587-2\_7](https://doi.org/10.1007/978-94-007-4587-2_7)
+
 Interactivity Foundation (2024). _How to Host a Community Conversation_. [https://www.interactivityfoundation.org/how-to/how-to-host-a-community-conversation/](https://www.interactivityfoundation.org/how-to/how-to-host-a-community-conversation/)
 
 Kaźmierczak, A. (2018). _Unequal exposure and unequal impacts: Social vulnerability to air pollution, noise and extreme temperatures in Europe_ (EEA Report No 22/2018). European Environment Agency. [https://www.eea.europa.eu/publications/unequal-exposure-and-unequal-impacts](https://www.eea.europa.eu/publications/unequal-exposure-and-unequal-impacts)
@@ -70,6 +78,8 @@ Mullen, C., Flores, A., Grineski, S., & Collins, T. (2022). Exploring the distri
 Nadasdy, Paul. “The Politics of Tek: Power and the ‘Integration’ of Knowledge.” _Arctic Anthropology_, vol. 36, no. 1/2, 1999, pp. 1–18. [https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf](https://anthropology.cornell.edu/sites/anthro/files/Nadasdy%201999%20Politics%20of%20TEK%20new.pdf)
 
 Nesta / Development Impact and You (DIY) Toolkit (2014, updated 2024). _People & Connections Map_. Based on the Stakeholder Mapping tool by Namahn and Yellow Window Service Design, Design Flanders (2012). [https://diy-toolkit.org/tools/people-connections-map/](https://diy-toolkit.org/tools/people-connections-map/)
+
+Ostrom, E. (1996). Crossing the great divide: Coproduction, synergy, and development. _World Development, 24_(6), 1073–1087. [https://doi.org/10.1016/0305-750X(96)00023-X](https://doi.org/10.1016/0305-750X\(96\)00023-X)
 
 Ottinger, G. (2013). Changing knowledge, local knowledge, and knowledge gaps: STS insights into procedural justice. _Science, Technology, & Human Values, 38_(2), 250–270. [https://doi.org/10.1177/0162243912469669](https://doi.org/10.1177/0162243912469669)
 
@@ -95,11 +105,17 @@ Pritchard, H., & Gabrys, J. (2016). From citizen sensing to collective monitorin
 
 Rickenbacker, H., Brown, F., & Bilec, M. (2019). Creating environmental consciousness in underserved communities: Implementation and outcomes of community-based environmental justice and air pollution research. _Sustainable Cities and Society, 47_, 101473. [https://doi.org/10.1016/j.scs.2019.101473](https://doi.org/10.1016/j.scs.2019.101473)
 
+Sauermann, H., Vohland, K., Antoniou, V., Balázs, B., Göbel, C., Karatzas, K., Mooney, P., Perelló, J., Ponti, M., Samson, R., & Winter, S. (2020). Citizen science and sustainability transitions. _Research Policy, 49_(5), 103978. [https://doi.org/10.1016/j.respol.2020.103978](https://doi.org/10.1016/j.respol.2020.103978)
+
 Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
+
+Senabre Hidalgo, E., Perelló, J., Becker, F., Bonhoure, I., Legris, M., & Cigarini, A. (2021). Participation and co-creation in citizen science. In K. Vohland, A. Land-Zandstra, L. Ceccaroni, R. Lemmens, J. Perelló, M. Ponti, R. Samson, & K. Wagenknecht (Eds.), _The science of citizen science_ (pp. 199–218). Springer. [https://doi.org/10.1007/978-3-030-58278-4\_11](https://doi.org/10.1007/978-3-030-58278-4_11)
 
 SensJus. (n.d.). _Our visual consent forms now out as Creative Commons_. [https://doi.org/10.53962/qnyw-vvcd](https://doi.org/10.53962/qnyw-vvcd)
 
 Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [https://shapingourlives.org.uk/report/venue-accessibility-checklist/](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
+
+Shirk, J. L., Ballard, H. L., Wilderman, C. C., Phillips, T., Wiggins, A., Jordan, R., McCallie, E., Minarchek, M., Lewenstein, B. V., Krasny, M. E., & Bonney, R. (2012). Public participation in scientific research: A framework for deliberate design. _Ecology and Society, 17_(2), Article 29. [https://doi.org/10.5751/ES-04705-170229](https://doi.org/10.5751/ES-04705-170229)
 
 Tubridy, F., Mölter, A., Lennon, M., & Pilla, F. (2022). Citizen science and environmental justice: Exploring contradictory outcomes through a case study of air quality monitoring in Dublin. _Local Environment_. [https://doi.org/10.1080/13549839.2022.2068143](https://doi.org/10.1080/13549839.2022.2068143)
 

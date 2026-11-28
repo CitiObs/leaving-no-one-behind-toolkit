@@ -21,6 +21,8 @@ Decide early what change you hope inclusion will bring, and at what level. A stu
 
 Build inclusion into your monitoring indicators and evaluation framework, so you can show how your initiative makes sure no one is left behind rather than simply stating it. Co-evaluation, in which participants help decide what is assessed and how, can make evaluation part of the inclusive process itself.
 
+Know who is taking part. Collecting basic demographic data on your participants, while keeping to the data minimisation principle, shows whether you are reaching the people you set out to involve. Sharing it in anonymised form helps others learn who citizen science reaches (Albert, 2025).
+
 The [Evaluation Hints & Tips](evaluation-hints-and-tips.md) offer practical advice for getting started with evaluating inclusion.
 
 {% hint style="info" %}
@@ -40,6 +42,8 @@ Keep the burden on participants in mind: favour short, familiar formats, and giv
 * [Evaluation Hints & Tips](evaluation-hints-and-tips.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 Kieslinger, B., Mayer, K., Schaefer, T., & Schuerz, S. (2022). _Whitepaper on co-evaluation of citizen social science_. Zenodo. [https://doi.org/10.5281/zenodo.7139025](https://doi.org/10.5281/zenodo.7139025)
 

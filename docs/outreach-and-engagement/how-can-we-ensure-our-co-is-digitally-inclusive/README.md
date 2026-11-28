@@ -22,11 +22,19 @@ Then invest deliberately in skills and capacity. Specific barriers can arise for
 Technology is only one barrier. Choose venues, times and formats that suit the people you want to reach: as one library-based initiative put it, "we have to go where they are" (Schuerz et al., 2026).
 {% endhint %}
 
+## Example from the Dear Green Place project
+
+{% hint style="info" %}
+Dear Green Place, in Edinburgh, invited 55 young people to collect data on their local green spaces with the Our Outdoors app, and to generate evidence on how shared outdoor spaces affect health and well-being. To meet the needs of participants who were neurodivergent or had lower levels of digital literacy, and who needed more help with the app, the team also worked with a smaller group of 8 to 10 young people. The participants were then connected with local policy makers, so that their findings could shape decisions about green spaces in their city (Albert, 2025). [Read more about Dear Green Place](https://impetus4cs.eu/dear-green-place-promoting-wellbeing-in-young-people-with-our-outdoors/)
+{% endhint %}
+
 ## Resources in this section
 
 * [CitiMeasure Guidelines on Competencies for Digital Inclusion](citimeasure-guidelines-on-competencies-for-digital-inclusion.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 CitiMeasure. (2023, May 31). _Closing the gap: How cities are ensuring digital inclusion_. [https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)
 

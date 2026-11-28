@@ -67,7 +67,7 @@ Allow time to build a shared vocabulary. Language barriers go beyond multilingua
 ## Lessons learned from the Acting4DHH project
 
 {% hint style="info" %}
-Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, brought deaf and hard of hearing (DHH) and hearing residents of Thessaloniki together to map communication barriers and inaccessible places in their city. In its second round, the team adapted the project to its DHH participants: fewer activities at a slower pace, more time to build a shared understanding of the aims and terminology, and extra time for materials, because written text does not translate directly into sign language. Art- and movement-based methods also helped. The roughly 20 participants reported stronger community bonds, more patience with the frictions of DHH–hearing communication, and a sense of empowerment (Schuerz et al., 2026). [Read more about Acting4DHH](https://impetus4cs.eu/acting4dhh/)
+Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, brought deaf and hard of hearing (DHH) and hearing residents of Thessaloniki together to map communication barriers and inaccessible places in their city. Its first round, built around biodiversity monitoring, drew few DHH participants because the activities did not match their interests. In its second round, the team adapted the project to its DHH participants: fewer activities at a slower pace, more time to build a shared understanding of the aims and terminology, and extra time for materials, because written text does not translate directly into sign language. Art- and movement-based methods also helped. The roughly 20 participants reported stronger community bonds, more patience with the frictions of DHH–hearing communication, and a sense of empowerment (Albert, 2025; Schuerz et al., 2026). [Read more about Acting4DHH](https://impetus4cs.eu/acting4dhh/)
 {% endhint %}
 
 ## Useful resources
@@ -118,6 +118,8 @@ Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, broug
 [How do we engage specific communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 Beresford, P. (2013). _Beyond the usual suspects. Towards inclusive user involvement_. Shaping Our Lives. [https://lx.iriss.org.uk/content/beyond-usual-suspects-towards-inclusive-user-involvement](https://lx.iriss.org.uk/content/beyond-usual-suspects-towards-inclusive-user-involvement)
 

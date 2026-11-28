@@ -44,12 +44,18 @@ COs and CS initiatives can take inspiration from these levers by considering the
 2. **Empower by expanding the opportunities to engage** as city residents and members of civil society with local and regional decision makers who can act on that data towards the achievement of the SDGs; and
 3. **Enact via co-developed and co-promoted policies and interventions** that will improve both their living environment and opportunities for the furthest behind people, groups and communities.
 
+## Useful resources
+
+**PAPER / REPORT:** **Why inclusion needs to be at the forefront of citizen science**, a policy brief from the IMPETUS project, sets out the benefits of inclusive citizen science and the main barriers to it, with recommendations and examples from initiatives in the IMPETUS accelerator programme. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
+
 ## Resources in this section
 
 * [The Civicus LNOB Toolkit](the-civicus-lnob-toolkit.md)
 * [The LNOB Film](the-lnob-film.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 United Nations (UN). (1948) Universal Declaration of Human Rights. \[online] Available at: [https://www.un.org/en/about-us/universal-declaration-of-human-rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) \[Accessed 8 August 2024].
 

@@ -26,6 +26,8 @@ Ethical engagement is also a matter of care and reciprocity. Inclusive initiativ
 * keeping the burden of data collection and evaluation on participants as light as possible;
 * planning follow-up beyond the formal end of the project, so that relationships are not simply dropped.
 
+Remember that taking part unpaid, in one's free time, is not possible for many people, especially those from under-represented groups. Consider payment or other incentives. The [Luna](https://impetus4cs.eu/luna-the-experiential-landscape-of-a-menstrual-cycle/) project in Ljubljana could not pay its participants, but it gave them access to their own data and support to explore research questions of their own (Albert, 2025).
+
 ## Useful resources
 
 **FRAMEWORK & GUIDELINES**: The **PRO-Ethics Framework and Guidelines** provide structured guidance to support the ethical implementation of engagement and participatory processes in the activities of research funding organizations (RFOs), who wish to engage citizens and societal actors in design, execution and evaluation of research funding programmes. These guidelines were developed via an iterative process within the EU-funded PRO-Ethics project and tested in practice by 10 participatory pilots in different countries, incorporating best practices and insights identified along the way. The framework is structured to reflect different stages of the participatory process (i.e. before, during, and after) and aid RFOs in identifying and addressing the ethical challenges and limitations that might arise. [https://doi.org/10.5281/zenodo.8089673](https://doi.org/10.5281/zenodo.8089673)
@@ -41,6 +43,8 @@ Ethical engagement is also a matter of care and reciprocity. Inclusive initiativ
 [How do we engage diverse communities/groups in our Citizen Observatory?](../outreach-and-engagement/how-do-we-engage-diverse-communities-groups-in-our-co.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 Schuerz, S., Albert, A., Kieslinger, B., Passani, A., & Gold, M. (2026). Social impact and the value of inclusion in citizen science: A case study of 23 citizen science initiatives. _Citizen Science: Theory and Practice, 11_(1), 56. [https://doi.org/10.5334/cstp.1002](https://doi.org/10.5334/cstp.1002)
 

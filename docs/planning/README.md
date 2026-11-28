@@ -21,15 +21,16 @@ Planning also means deciding who to plan for. People are rarely left behind for 
 
 The barriers to plan around are both contextual, such as where activities take place, the language used, and the materials and technologies involved, and personal, such as perceived hierarchies and gatekeepers. Planned well, inclusion creates value at three levels: personal growth and empowerment for participants, stronger and more cohesive communities, and change at the level of society and policy (Schuerz et al., 2026).
 
-### Five recommendations for more inclusive citizen science
+### Recommendations for more inclusive citizen science
 
-Drawing on 23 inclusive citizen science initiatives, Schuerz et al. (2026) make five recommendations for practitioners and project leaders:
+Drawing on 23 inclusive citizen science initiatives, Schuerz et al. (2026) make five recommendations for practitioners and project leaders. The IMPETUS policy brief on inclusion (Albert, 2025) makes similar ones, and adds a sixth:
 
-1. **Contextual adaptation.** Fit inclusion to the local social context and the issue at hand. Meet communities where they are, start from non-threatening entry points, and align methods and formats with community needs. Invest in skills, address digital, mobility and accessibility barriers, connect to lived experience, and make taking part enjoyable.
+1. **Contextual adaptation.** Fit inclusion to the local social context and the issue at hand. Meet communities where they are, start from non-threatening entry points, and align methods and formats with community needs. Invest in skills, address digital, mobility and accessibility barriers, connect to lived experience, and make taking part enjoyable. Design the initiative to be open to under-represented groups from the outset, so that every step can be made inclusive or corrected along the way (Albert, 2025).
 2. **Trust-building.** Ensure mutuality and reciprocity, with tangible returns for participants and their communities. Avoid narrow demographic framing and respect people's intersectional identities. Define roles and responsibilities clearly to manage expectations.
 3. **Communication.** Allow time to develop shared vocabularies and common understandings, and adapt materials to the needs of each audience.
 4. **Time and flexibility.** Build in time to develop relationships, adapt your engagement strategy as you learn, especially with vulnerable groups or contentious topics, and plan for follow-up beyond the project.
-5. **Partnerships.** Work with community champions, civil society organisations, gatekeepers and multipliers to reach and understand the communities you want to engage. Involve local decision-makers during the initiative to improve the uptake of its results.
+5. **Partnerships.** Work with community champions, civil society and other intermediary organisations, gatekeepers and multipliers to reach and understand the communities you want to engage. Involve local decision-makers during the initiative to improve the uptake of its results.
+6. **Knowing who takes part.** Collect demographic data on your participants, keeping to the data minimisation principle, and consider sharing it in anonymised form so that others can learn who citizen science reaches (Albert, 2025).
 
 ## In this section
 
@@ -37,6 +38,8 @@ Drawing on 23 inclusive citizen science initiatives, Schuerz et al. (2026) make 
 * [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md) Check your practices, communication and activities for inclusion.
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 Pateman, R. M., & West, S. E. (2023). Citizen science: Pathways to impact and why participant diversity matters. _Citizen Science: Theory and Practice, 8_(1), 50. [https://doi.org/10.5334/cstp.569](https://doi.org/10.5334/cstp.569)
 

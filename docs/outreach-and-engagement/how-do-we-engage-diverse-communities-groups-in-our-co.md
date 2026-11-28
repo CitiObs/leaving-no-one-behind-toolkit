@@ -25,13 +25,15 @@ When you approach a community, go to where its members already are rather than e
 "Because everyone can't go to the library, we have to go where they are." — a practitioner from a library-based citizen science initiative (Schuerz et al., 2026)
 {% endhint %}
 
-It is important to note that engaging diverse communities is an ongoing process that develops slowly. Building up connections with communities that are not yet participating takes time and requires dedicated attention. It is possible that the various communities will not be represented in a CO. However, it is important to stay open to all groups and make sure the interests and voices of the community at large are well represented in the CO.
+It is important to note that engaging diverse communities is an ongoing process that develops slowly. Building up connections with communities that are not yet participating takes time and requires dedicated attention. Inclusive engagement takes more time and resources than a typical citizen science project, including time to manage expectations and to follow through after the project has formally ended, and initiatives often underestimate this (Albert, 2025). It is possible that the various communities will not be represented in a CO. However, it is important to stay open to all groups and make sure the interests and voices of the community at large are well represented in the CO.
 
 On a final note, it is worth to note that it will be impossible for a CO to engage all the communities, however the toolkit offers various resources that cover specific groups which can be used when required.
 
-## Case study
+## Example from the Map4Rec project
 
-_(not yet identified)_
+{% hint style="info" %}
+Map4Rec engaged Ukrainian refugee children in exploring and mapping informal places for sport and recreation in six cities in the Twente region of the Netherlands. Through indoor workshops and neighbourhood walks, the children co-designed location-based games and used the Epicollect app to record how they saw and used urban green spaces, suggesting improvements along the way. The result was a map of 152 locations. The tailored approach gave the children missions on environmental mapping, biodiversity, sport and health, and fostered their connection to the city's recreational spaces, their well-being and environmental stewardship (Albert, 2025). [Read more about Map4Rec](https://impetus4cs.eu/map4rec-second-edition/)
+{% endhint %}
 
 ## Useful resources
 
@@ -74,6 +76,8 @@ _(not yet identified)_
 [How can we ensure our Citizen Observatory practices are equitable, diverse and inclusive (EDI)?](../planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi.md)
 
 ## References
+
+Albert, A. (2025). _D4.4 – Why inclusion needs to be at the forefront of citizen science: Policy brief_. IMPETUS project. Zenodo. [https://doi.org/10.5281/zenodo.16993049](https://doi.org/10.5281/zenodo.16993049)
 
 CitiMeasure. (n.d.). Guidelines on Competencies for Digital Inclusion. [https://citimeasure.eu/inclusion-guidelines/#page=2](https://citimeasure.eu/inclusion-guidelines/#page=2)
 
