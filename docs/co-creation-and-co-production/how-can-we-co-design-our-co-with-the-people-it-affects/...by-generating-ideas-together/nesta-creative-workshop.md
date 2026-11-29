@@ -11,15 +11,13 @@ The Creative Workshop is one of the tools in the [Development Impact and You (DI
 
 ## At a glance
 
-|                          |                                                                                              |
-| ------------------------ | -------------------------------------------------------------------------------------------- |
-| **Workshop type**        | Co-design / co-creation; Ideation / prototyping                                              |
-| **Source / Origin**      | Nesta, Development Impact and You (DIY) Toolkit                                              |
-| **Target audience**      | Preparation: CO team. Participants: the people your CO affects, partners and outside experts |
-| **Number of sessions**   | 1                                                                                            |
-| **Duration per session** | About 2 hours for the sample schedule; up to a full day                                      |
-| **Mode of delivery**     | In person; online with the Miro version of the worksheet                                     |
-| **Space / Setting**      | A room with wall space to display work in progress, and space for small groups               |
+* **Workshop type:** Co-design / co-creation; Ideation / prototyping
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Target audience:** Preparation: CO team. Participants: the people your CO affects, partners and outside experts
+* **Number of sessions:** 1
+* **Duration per session:** About 2 hours for the sample schedule; up to a full day
+* **Mode of delivery:** In person; online with the Miro version of the worksheet
+* **Space / Setting:** A room with wall space to display work in progress, and space for small groups
 
 {% embed url="https://vimeo.com/925060502" %}
 Video introduction to Creative Workshops. Video: Stby for the Nesta DIY Toolkit

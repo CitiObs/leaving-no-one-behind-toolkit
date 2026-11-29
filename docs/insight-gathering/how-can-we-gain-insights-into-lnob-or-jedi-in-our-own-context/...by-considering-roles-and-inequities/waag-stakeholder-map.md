@@ -11,13 +11,11 @@ The Stakeholder Map (Stakeholderkaart) is the first tool in the _Handbook for Pu
 
 ## At a glance
 
-|                     |                                                                    |
-| ------------------- | ------------------------------------------------------------------ |
-| **Source / Origin** | Waag Futurelab and STBY, _Handbook for Public-Civic Collaboration_ |
-| **Tool type**       | Workshop / Activity                                                |
-| **Target audience** | CO teams and their partners                                        |
-| **Group size**      | At least one person from each partner in the collaboration         |
-| **Delivery time**   | About 30 minutes                                                   |
+* **Source / Origin:** Waag Futurelab and STBY, _Handbook for Public-Civic Collaboration_
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO teams and their partners
+* **Group size:** At least one person from each partner in the collaboration
+* **Delivery time:** About 30 minutes
 
 <figure><img src="../../../.gitbook/assets/Picture9.png" alt="LNOB method card for the Stakeholder Roles and Responsibilities Map, showing concentric circles"><figcaption><p>LNOB method card: Stakeholder Roles &#x26; Responsibilities Map. © CitiObs Consortium</p></figcaption></figure>
 

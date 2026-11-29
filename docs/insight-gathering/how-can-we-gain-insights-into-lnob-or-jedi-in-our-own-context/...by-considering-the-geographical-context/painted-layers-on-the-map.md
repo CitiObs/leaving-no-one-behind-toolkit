@@ -11,12 +11,10 @@ Painted Layers on the Map was developed by the Citizen Science Lab at Leiden Uni
 
 ## At a glance
 
-|                     |                                                                 |
-| ------------------- | --------------------------------------------------------------- |
-| **Source / Origin** | Citizen Science Lab, Leiden University, for the CitiObs project |
-| **Tool type**       | Workshop / Activity                                             |
-| **Target audience** | CO teams, with community members and local stakeholders         |
-| **Group size**      | Small groups, each working around one map                       |
+* **Source / Origin:** Citizen Science Lab, Leiden University, for the CitiObs project
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO teams, with community members and local stakeholders
+* **Group size:** Small groups, each working around one map
 
 ## Why is this tool helpful?
 

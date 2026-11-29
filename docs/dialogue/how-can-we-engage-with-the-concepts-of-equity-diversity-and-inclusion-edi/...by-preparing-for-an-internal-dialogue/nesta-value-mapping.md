@@ -11,13 +11,11 @@ Value Mapping is a self-administered worksheet from Nesta's [Development Impact 
 
 ## At a glance
 
-|                     |                                                    |
-| ------------------- | -------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit    |
-| **Tool type**       | Workshop / Activity                                |
-| **Target audience** | CO core team and partners                          |
-| **Delivery time**   | About an hour individually, plus a team discussion |
-| **Ease of use**     | Fairly simple and self-administered                |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO core team and partners
+* **Delivery time:** About an hour individually, plus a team discussion
+* **Ease of use:** Fairly simple and self-administered
 
 {% embed url="https://vimeo.com/925047827" %}
 Video introduction to Value Mapping. Video: Stby for the Nesta DIY Toolkit

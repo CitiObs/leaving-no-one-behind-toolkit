@@ -12,12 +12,10 @@ The Inclusive Citizen Science Blueprint was developed by Laura Temmerman of imec
 
 ## At a glance
 
-|                     |                                                                                      |
-| ------------------- | ------------------------------------------------------------------------------------ |
-| **Source / Origin** | Laura Temmerman, imec-SMIT, Vrije Universiteit Brussel, for the Urban ReLeaf project |
-| **Tool type**       | Guide / Framework                                                                    |
-| **Target audience** | CO teams and city staff planning a citizen science campaign                          |
-| **Format**          | Five-page PDF guide                                                                  |
+* **Source / Origin:** Laura Temmerman, imec-SMIT, Vrije Universiteit Brussel, for the Urban ReLeaf project
+* **Tool type:** Guide / Framework
+* **Target audience:** CO teams and city staff planning a citizen science campaign
+* **Format:** Five-page PDF guide
 
 ## Why is this tool helpful?
 

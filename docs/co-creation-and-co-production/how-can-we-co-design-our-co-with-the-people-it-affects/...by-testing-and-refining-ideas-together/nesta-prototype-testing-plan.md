@@ -11,13 +11,11 @@ The Prototype Testing Plan is a worksheet from Nesta's [Development Impact and Y
 
 ## At a glance
 
-|                     |                                                                   |
-| ------------------- | ----------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                   |
-| **Tool type**       | Guide / Framework                                                 |
-| **Target audience** | CO team and participants                                          |
-| **Delivery time**   | A few hours to plan; testing takes place over the following weeks |
-| **Ease of use**     | Requires some dialogue with colleagues or peers                   |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO team and participants
+* **Delivery time:** A few hours to plan; testing takes place over the following weeks
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925079536" %}
 Video introduction to Prototype Testing Plan. Video: Stby for the Nesta DIY Toolkit

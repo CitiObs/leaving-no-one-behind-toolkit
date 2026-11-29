@@ -11,13 +11,11 @@ Evidence Planning is a worksheet from Nesta's [Development Impact and You (DIY) 
 
 ## At a glance
 
-|                     |                                                 |
-| ------------------- | ----------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit |
-| **Tool type**       | Guide / Framework                               |
-| **Target audience** | CO core team and partners                       |
-| **Delivery time**   | A half-day to full-day session                  |
-| **Ease of use**     | Requires some dialogue with colleagues or peers |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team and partners
+* **Delivery time:** A half-day to full-day session
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925060274" %}
 Video introduction to Evidence Planning. Video: Stby for the Nesta DIY Toolkit

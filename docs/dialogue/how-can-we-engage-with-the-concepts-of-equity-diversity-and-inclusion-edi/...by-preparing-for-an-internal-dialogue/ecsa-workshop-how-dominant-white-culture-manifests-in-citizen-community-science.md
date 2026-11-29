@@ -11,12 +11,10 @@ This recording is the first in a series of Diversity & Inclusiveness workshops h
 
 ## At a glance
 
-|                     |                                          |
-| ------------------- | ---------------------------------------- |
-| **Tool type**       | Video / Media                            |
-| **Target audience** | CS and CO project leaders and initiators |
-| **Phase**           | Before, during and after your activities |
-| **Format**          | Workshop recording, about 1.5 hours      |
+* **Tool type:** Video / Media
+* **Target audience:** CS and CO project leaders and initiators
+* **Phase:** Before, during and after your activities
+* **Format:** Workshop recording, about 1.5 hours
 
 ## Why is this tool helpful?
 

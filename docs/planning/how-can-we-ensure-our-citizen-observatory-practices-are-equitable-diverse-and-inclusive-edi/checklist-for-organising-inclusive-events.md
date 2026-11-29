@@ -12,13 +12,11 @@ The Checklist for organising inclusive events was developed by Carina Veeckman a
 
 ## At a glance
 
-|                     |                                                           |
-| ------------------- | --------------------------------------------------------- |
-| **Source / Origin** | Vrije Universiteit Brussel, for the Urban ReLeaf project  |
-| **Tool type**       | Checklist                                                 |
-| **Target audience** | CO teams and anyone organising an event with participants |
-| **Format**          | Three-page PDF checklist                                  |
-| **Licence**         | CC BY-SA 4.0                                              |
+* **Source / Origin:** Vrije Universiteit Brussel, for the Urban ReLeaf project
+* **Tool type:** Checklist
+* **Target audience:** CO teams and anyone organising an event with participants
+* **Format:** Three-page PDF checklist
+* **Licence:** CC BY-SA 4.0
 
 ## Why is this tool helpful?
 

@@ -11,13 +11,11 @@ The following recommendations have been extracted from the [CSI-COP project](htt
 
 ## At a glance
 
-|                     |                                                                |
-| ------------------- | -------------------------------------------------------------- |
-| **Tool type**       | Checklist                                                      |
-| **Target audience** | CO teams and citizen science project leaders planning outreach |
-| **Phase**           | Before, during and after your activities                       |
-| **Format**          | One-page checklist                                             |
-| **Licence**         | CC BY-NC-SA 4.0                                                |
+* **Tool type:** Checklist
+* **Target audience:** CO teams and citizen science project leaders planning outreach
+* **Phase:** Before, during and after your activities
+* **Format:** One-page checklist
+* **Licence:** CC BY-NC-SA 4.0
 
 ## Why is this tool helpful?
 

@@ -11,13 +11,11 @@ The _Leave No One Behind_ film was created for the Leave No One Behind Partnersh
 
 ## At a glance
 
-|                     |                                                                                      |
-| ------------------- | ------------------------------------------------------------------------------------ |
-| **Source / Origin** | Leave No One Behind Partnership (Project Everyone, CIVICUS, Development Initiatives) |
-| **Tool type**       | Video / Media                                                                        |
-| **Target audience** | CO teams, community groups and audiences new to the LNOB pledge                      |
-| **Delivery time**   | About 3 minutes to watch, plus discussion                                            |
-| **Format**          | Short film, in English, French, Spanish, Portuguese and German                       |
+* **Source / Origin:** Leave No One Behind Partnership (Project Everyone, CIVICUS, Development Initiatives)
+* **Tool type:** Video / Media
+* **Target audience:** CO teams, community groups and audiences new to the LNOB pledge
+* **Delivery time:** About 3 minutes to watch, plus discussion
+* **Format:** Short film, in English, French, Spanish, Portuguese and German
 
 {% embed url="https://www.youtube.com/watch?v=pBqe8JD62QE" %}
 Leave No One Behind. Leave No One Behind Partnership, 2016. Footage © HUMAN / GoodPlanet Foundation

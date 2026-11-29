@@ -11,12 +11,10 @@ The Guidelines on Competencies for Digital Inclusion were developed through a co
 
 ## At a glance
 
-|                     |                                                             |
-| ------------------- | ----------------------------------------------------------- |
-| **Source / Origin** | Eurocities, CitiMeasure project                             |
-| **Tool type**       | Guide / Framework                                           |
-| **Target audience** | CO leads, facilitators and the city partners they work with |
-| **Format**          | Guidelines (PDF)                                            |
+* **Source / Origin:** Eurocities, CitiMeasure project
+* **Tool type:** Guide / Framework
+* **Target audience:** CO leads, facilitators and the city partners they work with
+* **Format:** Guidelines (PDF)
 
 <figure><img src="../../.gitbook/assets/image.png" alt="Cover of the CitiMeasure Guidelines on Competencies for Digital Inclusion"><figcaption><p>CitiMeasure Guidelines on Competencies for Digital Inclusion. © Eurocities / CitiMeasure</p></figcaption></figure>
 

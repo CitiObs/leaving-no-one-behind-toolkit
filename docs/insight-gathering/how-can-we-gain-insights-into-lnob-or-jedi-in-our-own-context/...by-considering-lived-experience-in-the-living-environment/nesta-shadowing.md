@@ -11,13 +11,11 @@ Shadowing is a research method from Nesta's [Development Impact and You (DIY) To
 
 ## At a glance
 
-|                     |                                                   |
-| ------------------- | ------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit   |
-| **Tool type**       | Workshop / Activity                               |
-| **Target audience** | CO team members working with willing participants |
-| **Delivery time**   | Half a day to a day per person shadowed           |
-| **Ease of use**     | Requires some dialogue with colleagues or peers   |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO team members working with willing participants
+* **Delivery time:** Half a day to a day per person shadowed
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925058640" %}
 Video introduction to Shadowing. Video: Stby for the Nesta DIY Toolkit

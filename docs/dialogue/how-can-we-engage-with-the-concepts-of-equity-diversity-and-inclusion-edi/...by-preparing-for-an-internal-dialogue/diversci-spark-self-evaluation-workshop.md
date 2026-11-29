@@ -12,15 +12,13 @@ The Spark Self-Evaluation workshop is designed for collective reflection and int
 
 ## At a glance
 
-|                          |                                                                                                                 |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------- |
-| **Workshop type**        | Reflection / self-evaluation                                                                                    |
-| **Source / Origin**      | DiverSci                                                                                                        |
-| **Target audience**      | CO teams and the organisations behind them                                                                      |
-| **Group size**           | Up to about 25 participants                                                                                     |
-| **Number of sessions**   | 1                                                                                                               |
-| **Duration per session** | At least 2 hours; up to half a day                                                                              |
-| **Mode of delivery**     | Online (interactive cards and boards, in several languages) or on site (printable cards and boards, in English) |
+* **Workshop type:** Reflection / self-evaluation
+* **Source / Origin:** DiverSci
+* **Target audience:** CO teams and the organisations behind them
+* **Group size:** Up to about 25 participants
+* **Number of sessions:** 1
+* **Duration per session:** At least 2 hours; up to half a day
+* **Mode of delivery:** Online (interactive cards and boards, in several languages) or on site (printable cards and boards, in English)
 
 <figure><img src="../../../.gitbook/assets/image (1).png" alt="Diversci Spark workshop cards and boards"><figcaption><p>Diversci Spark workshop materials. © DiverSci</p></figcaption></figure>
 

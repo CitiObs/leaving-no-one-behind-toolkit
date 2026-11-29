@@ -11,13 +11,11 @@ This peer-reviewed article by Christian Humm and Philipp Schrögel of the Karlsr
 
 ## At a glance
 
-|                     |                                                                       |
-| ------------------- | --------------------------------------------------------------------- |
-| **Source / Origin** | Karlsruhe Institute of Technology, "Science for All" project, Germany |
-| **Tool type**       | Paper / Report                                                        |
-| **Target audience** | CO teams planning outreach and engagement                             |
-| **Format**          | Open-access journal article, _Frontiers in Communication_             |
-| **Licence**         | CC BY                                                                 |
+* **Source / Origin:** Karlsruhe Institute of Technology, "Science for All" project, Germany
+* **Tool type:** Paper / Report
+* **Target audience:** CO teams planning outreach and engagement
+* **Format:** Open-access journal article, _Frontiers in Communication_
+* **Licence:** CC BY
 
 ## Why is this tool helpful?
 

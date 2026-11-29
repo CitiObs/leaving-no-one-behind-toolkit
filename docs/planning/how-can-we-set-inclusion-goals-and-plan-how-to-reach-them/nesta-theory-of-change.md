@@ -11,13 +11,11 @@ The Theory of Change is a planning tool from Nesta's [Development Impact and You
 
 ## At a glance
 
-|                     |                                                      |
-| ------------------- | ---------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit      |
-| **Tool type**       | Guide / Framework                                    |
-| **Target audience** | CO core team, partners and community representatives |
-| **Delivery time**   | A half-day to full-day session                       |
-| **Ease of use**     | Requires some dialogue with colleagues or peers      |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team, partners and community representatives
+* **Delivery time:** A half-day to full-day session
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925048083" %}
 Video introduction to Theory of Change. Video: Stby for the Nesta DIY Toolkit

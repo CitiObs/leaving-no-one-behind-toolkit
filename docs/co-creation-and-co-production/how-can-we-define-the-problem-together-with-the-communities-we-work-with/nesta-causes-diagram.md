@@ -11,13 +11,11 @@ The Causes Diagram is a self-administered worksheet from Nesta's [Development Im
 
 ## At a glance
 
-|                     |                                                 |
-| ------------------- | ----------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit |
-| **Tool type**       | Workshop / Activity                             |
-| **Target audience** | CO team and community members, together         |
-| **Delivery time**   | 1–2 hours                                       |
-| **Ease of use**     | Fairly simple and self-administered             |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO team and community members, together
+* **Delivery time:** 1–2 hours
+* **Ease of use:** Fairly simple and self-administered
 
 {% embed url="https://vimeo.com/925060611" %}
 Video introduction to Causes Diagram. Video: Stby for the Nesta DIY Toolkit

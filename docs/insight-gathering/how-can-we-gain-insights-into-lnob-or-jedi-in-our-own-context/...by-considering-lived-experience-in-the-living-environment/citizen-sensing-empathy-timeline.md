@@ -11,13 +11,11 @@ The Empathy Timeline is a method from _Citizen Sensing: A Toolkit_ (Woods et al.
 
 ## At a glance
 
-|                     |                                                     |
-| ------------------- | --------------------------------------------------- |
-| **Source / Origin** | Making Sense project, _Citizen Sensing: A Toolkit_  |
-| **Tool type**       | Workshop / Activity                                 |
-| **Target audience** | Community members, with the CO team as facilitators |
-| **Group size**      | Small groups                                        |
-| **Delivery time**   | About 30 minutes                                    |
+* **Source / Origin:** Making Sense project, _Citizen Sensing: A Toolkit_
+* **Tool type:** Workshop / Activity
+* **Target audience:** Community members, with the CO team as facilitators
+* **Group size:** Small groups
+* **Delivery time:** About 30 minutes
 
 ## Why is this tool helpful?
 

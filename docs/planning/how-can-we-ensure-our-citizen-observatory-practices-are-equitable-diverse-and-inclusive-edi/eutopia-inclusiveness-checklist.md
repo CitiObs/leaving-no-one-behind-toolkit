@@ -11,13 +11,11 @@ The Inclusiveness Checklist was developed by Carina Veeckman, Lawrence Van den B
 
 ## At a glance
 
-|                     |                                                                 |
-| ------------------- | --------------------------------------------------------------- |
-| **Source / Origin** | Vrije Universiteit Brussel, EUTOPIA Citizen Science Starter Kit |
-| **Tool type**       | Checklist                                                       |
-| **Target audience** | CO teams and citizen science project leaders                    |
-| **Format**          | Four-page PDF checklist                                         |
-| **Licence**         | CC BY 4.0                                                       |
+* **Source / Origin:** Vrije Universiteit Brussel, EUTOPIA Citizen Science Starter Kit
+* **Tool type:** Checklist
+* **Target audience:** CO teams and citizen science project leaders
+* **Format:** Four-page PDF checklist
+* **Licence:** CC BY 4.0
 
 ## Why is this tool helpful?
 

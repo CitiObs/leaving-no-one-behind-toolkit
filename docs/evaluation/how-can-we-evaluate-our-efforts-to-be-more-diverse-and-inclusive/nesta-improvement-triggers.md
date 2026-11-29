@@ -11,13 +11,11 @@ Improvement Triggers is a self-administered worksheet from Nesta's [Development 
 
 ## At a glance
 
-|                     |                                                 |
-| ------------------- | ----------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit |
-| **Tool type**       | Guide / Framework                               |
-| **Target audience** | CO core team                                    |
-| **Delivery time**   | About an hour                                   |
-| **Ease of use**     | Fairly simple and self-administered             |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team
+* **Delivery time:** About an hour
+* **Ease of use:** Fairly simple and self-administered
 
 {% embed url="https://vimeo.com/925059817" %}
 Video introduction to Improvement Triggers. Video: Stby for the Nesta DIY Toolkit

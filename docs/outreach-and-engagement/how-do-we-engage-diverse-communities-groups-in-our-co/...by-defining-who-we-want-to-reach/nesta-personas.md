@@ -11,13 +11,11 @@ Personas is a worksheet from Nesta's [Development Impact and You (DIY) Toolkit](
 
 ## At a glance
 
-|                     |                                                                   |
-| ------------------- | ----------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                   |
-| **Tool type**       | Workshop / Activity                                               |
-| **Target audience** | CO core team                                                      |
-| **Delivery time**   | A few hours, after you have gathered information about each group |
-| **Ease of use**     | Requires some dialogue with colleagues or peers                   |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO core team
+* **Delivery time:** A few hours, after you have gathered information about each group
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925058510" %}
 Video introduction to Personas. Video: Stby for the Nesta DIY Toolkit

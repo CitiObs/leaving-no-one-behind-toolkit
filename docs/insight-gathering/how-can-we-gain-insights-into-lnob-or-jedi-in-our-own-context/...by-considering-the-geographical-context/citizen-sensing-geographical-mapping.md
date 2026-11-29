@@ -11,13 +11,11 @@ Geographical Mapping is a method from _Citizen Sensing: A Toolkit_ (Woods et al.
 
 ## At a glance
 
-|                     |                                                          |
-| ------------------- | -------------------------------------------------------- |
-| **Source / Origin** | Making Sense project, _Citizen Sensing: A Toolkit_       |
-| **Tool type**       | Workshop / Activity                                      |
-| **Target audience** | Community members, with the CO team as facilitators      |
-| **Group size**      | Several small groups, each working on its own map        |
-| **Delivery time**   | About 45 minutes of group work and 30 minutes to present |
+* **Source / Origin:** Making Sense project, _Citizen Sensing: A Toolkit_
+* **Tool type:** Workshop / Activity
+* **Target audience:** Community members, with the CO team as facilitators
+* **Group size:** Several small groups, each working on its own map
+* **Delivery time:** About 45 minutes of group work and 30 minutes to present
 
 ## Why is this tool helpful?
 

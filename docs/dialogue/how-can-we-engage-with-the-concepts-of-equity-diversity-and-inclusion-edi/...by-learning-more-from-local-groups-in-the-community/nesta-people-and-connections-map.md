@@ -11,13 +11,11 @@ The People & Connections Map is a worksheet from Nesta's [Development Impact and
 
 ## At a glance
 
-|                     |                                                                               |
-| ------------------- | ----------------------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                               |
-| **Tool type**       | Workshop / Activity                                                           |
-| **Target audience** | CO core team, with input from partners                                        |
-| **Delivery time**   | Best spread over a few days, revised after a first round                      |
-| **Ease of use**     | More complex: its inputs and outputs are strategic, so involve several people |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO core team, with input from partners
+* **Delivery time:** Best spread over a few days, revised after a first round
+* **Ease of use:** More complex: its inputs and outputs are strategic, so involve several people
 
 <figure><img src="../../../.gitbook/assets/image (7).png" alt="The NESTA People and Connections Map worksheet, with concentric circles divided into sections"><figcaption><p>People &#x26; Connections Map worksheet. Nesta DIY Toolkit, CC BY-NC-SA 4.0</p></figcaption></figure>
 

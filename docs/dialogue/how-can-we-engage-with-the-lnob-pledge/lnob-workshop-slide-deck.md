@@ -11,12 +11,10 @@ The CitiObs LNOB workshop materials introduce the pledge to "Leave No One Behind
 
 ## At a glance
 
-|                     |                                                                 |
-| ------------------- | --------------------------------------------------------------- |
-| **Source / Origin** | Citizen Science Lab, Leiden University, for the CitiObs project |
-| **Tool type**       | Downloadable materials                                          |
-| **Target audience** | Facilitators running an LNOB workshop with a CO team            |
-| **Format**          | Slide decks (PDF) on Zenodo                                     |
+* **Source / Origin:** Citizen Science Lab, Leiden University, for the CitiObs project
+* **Tool type:** Downloadable materials
+* **Target audience:** Facilitators running an LNOB workshop with a CO team
+* **Format:** Slide decks (PDF) on Zenodo
 
 <figure><img src="../../.gitbook/assets/Picture1.png" alt="A slide from the LNOB workshop slide deck"><figcaption><p>Screenshot of the LNOB workshop slide deck. CitiObs Consortium</p></figcaption></figure>
 

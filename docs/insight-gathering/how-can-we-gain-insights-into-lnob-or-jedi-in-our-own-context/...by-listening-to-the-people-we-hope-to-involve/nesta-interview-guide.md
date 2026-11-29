@@ -11,13 +11,11 @@ The Interview Guide is a worksheet from Nesta's [Development Impact and You (DIY
 
 ## At a glance
 
-|                     |                                                             |
-| ------------------- | ----------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit             |
-| **Tool type**       | Survey / Questionnaire                                      |
-| **Target audience** | CO team members preparing interviews with community members |
-| **Delivery time**   | Half a day to prepare; 45–90 minutes per interview          |
-| **Ease of use**     | Requires some dialogue with colleagues or peers             |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Survey / Questionnaire
+* **Target audience:** CO team members preparing interviews with community members
+* **Delivery time:** Half a day to prepare; 45–90 minutes per interview
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925059482" %}
 Video introduction to Interview Guide. Video: Stby for the Nesta DIY Toolkit

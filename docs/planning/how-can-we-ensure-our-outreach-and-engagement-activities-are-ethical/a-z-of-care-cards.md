@@ -11,14 +11,12 @@ The A-Z of Care cards were created as part of the Creativity + Care programme at
 
 ## At a glance
 
-|                     |                                                 |
-| ------------------- | ----------------------------------------------- |
-| **Tool type**       | Workshop / Activity                             |
-| **Target audience** | Anyone: CO teams, facilitators and participants |
-| **Group size**      | One person or a group                           |
-| **Delivery time**   | From five minutes to an hour                    |
-| **Phase**           | Before, during and after your activities        |
-| **Format**          | Printable card set (PDF)                        |
+* **Tool type:** Workshop / Activity
+* **Target audience:** Anyone: CO teams, facilitators and participants
+* **Group size:** One person or a group
+* **Delivery time:** From five minutes to an hour
+* **Phase:** Before, during and after your activities
+* **Format:** Printable card set (PDF)
 
 ## Why is this tool helpful?
 

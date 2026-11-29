@@ -11,13 +11,11 @@ Target Group is a worksheet from Nesta's [Development Impact and You (DIY) Toolk
 
 ## At a glance
 
-|                     |                                                                       |
-| ------------------- | --------------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                       |
-| **Tool type**       | Guide / Framework                                                     |
-| **Target audience** | CO core team                                                          |
-| **Delivery time**   | A few hours, revised after talking to the groups themselves           |
-| **Ease of use**     | More complex: plan it with colleagues, and revise after a first round |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team
+* **Delivery time:** A few hours, revised after talking to the groups themselves
+* **Ease of use:** More complex: plan it with colleagues, and revise after a first round
 
 {% embed url="https://vimeo.com/925048242" %}
 Video introduction to Target Group. Video: Stby for the Nesta DIY Toolkit

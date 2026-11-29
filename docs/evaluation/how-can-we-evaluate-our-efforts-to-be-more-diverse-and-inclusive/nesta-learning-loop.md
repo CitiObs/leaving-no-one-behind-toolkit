@@ -11,13 +11,11 @@ The Learning Loop is a self-administered worksheet from Nesta's [Development Imp
 
 ## At a glance
 
-|                     |                                                 |
-| ------------------- | ----------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit |
-| **Tool type**       | Guide / Framework                               |
-| **Target audience** | CO core team, with participants                 |
-| **Delivery time**   | About an hour per cycle                         |
-| **Ease of use**     | Fairly simple and self-administered             |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team, with participants
+* **Delivery time:** About an hour per cycle
+* **Ease of use:** Fairly simple and self-administered
 
 {% embed url="https://vimeo.com/925058974" %}
 Video introduction to Learning Loop. Video: Stby for the Nesta DIY Toolkit

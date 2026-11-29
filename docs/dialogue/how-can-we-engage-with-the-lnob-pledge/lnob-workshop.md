@@ -11,14 +11,12 @@ A facilitated 2.5–3 hour session introducing Justice, Equity, Diversity and In
 
 ## At a glance
 
-|                         |                                                               |
-| ----------------------- | ------------------------------------------------------------- |
-| **Duration**            | 2.5 hours (3 hours maximum)                                   |
-| **Group size**          | Up to \~25 participants                                       |
-| **Format**              | In person (recommended) or online                             |
-| **Facilitators needed** | 2 — one lead, one support                                     |
-| **Preparation time**    | 1–2 hours, plus distribute pre-reading at least 1 week before |
-| **Difficulty**          | Intermediate                                                  |
+* **Duration:** 2.5 hours (3 hours maximum)
+* **Group size:** Up to \~25 participants
+* **Format:** In person (recommended) or online
+* **Facilitators needed:** 2 — one lead, one support
+* **Preparation time:** 1–2 hours, plus distribute pre-reading at least 1 week before
+* **Difficulty:** Intermediate
 
 ## Why run this workshop?
 

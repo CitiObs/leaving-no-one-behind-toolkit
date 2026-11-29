@@ -11,13 +11,11 @@ Thinking Hats is a group discussion technique from Nesta's [Development Impact a
 
 ## At a glance
 
-|                     |                                                                          |
-| ------------------- | ------------------------------------------------------------------------ |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                          |
-| **Tool type**       | Workshop / Activity                                                      |
-| **Target audience** | CO core team and partners                                                |
-| **Delivery time**   | 1–2 hours for one discussion; DIY suggests up to a day for the worksheet |
-| **Ease of use**     | Requires some dialogue with colleagues or peers                          |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO core team and partners
+* **Delivery time:** 1–2 hours for one discussion; DIY suggests up to a day for the worksheet
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925047962" %}
 Video introduction to Thinking Hats. Video: Stby for the Nesta DIY Toolkit

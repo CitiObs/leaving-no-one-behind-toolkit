@@ -11,13 +11,11 @@ The Experience Map is a worksheet from Nesta's [Development Impact and You (DIY)
 
 ## At a glance
 
-|                     |                                                  |
-| ------------------- | ------------------------------------------------ |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit  |
-| **Tool type**       | Guide / Framework                                |
-| **Target audience** | CO core team, with input from participants       |
-| **Delivery time**   | Interviews, then a few hours to compare the maps |
-| **Ease of use**     | Requires some dialogue with colleagues or peers  |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team, with input from participants
+* **Delivery time:** Interviews, then a few hours to compare the maps
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925060119" %}
 Video introduction to Experience Map. Video: Stby for the Nesta DIY Toolkit

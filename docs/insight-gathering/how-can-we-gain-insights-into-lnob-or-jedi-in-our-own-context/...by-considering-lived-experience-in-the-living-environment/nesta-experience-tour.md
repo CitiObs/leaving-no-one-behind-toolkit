@@ -11,13 +11,11 @@ The Experience Tour is a tool from Nesta's [Development Impact and You (DIY) Too
 
 ## At a glance
 
-|                     |                                                                       |
-| ------------------- | --------------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                       |
-| **Tool type**       | Workshop / Activity                                                   |
-| **Target audience** | CO team members, ideally with a community member as guide             |
-| **Delivery time**   | A few hours per tour; DIY suggests spreading the work over a few days |
-| **Ease of use**     | More complex: plan it with colleagues, and revise after a first round |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO team members, ideally with a community member as guide
+* **Delivery time:** A few hours per tour; DIY suggests spreading the work over a few days
+* **Ease of use:** More complex: plan it with colleagues, and revise after a first round
 
 {% embed url="https://vimeo.com/925059951" %}
 Video introduction to Experience Tour. Video: Stby for the Nesta DIY Toolkit

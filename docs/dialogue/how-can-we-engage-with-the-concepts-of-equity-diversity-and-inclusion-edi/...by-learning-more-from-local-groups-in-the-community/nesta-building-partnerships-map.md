@@ -11,13 +11,11 @@ The Building Partnerships Map is a self-administered worksheet from Nesta's [Dev
 
 ## At a glance
 
-|                     |                                                      |
-| ------------------- | ---------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit      |
-| **Tool type**       | Guide / Framework                                    |
-| **Target audience** | CO leads and their community partners                |
-| **Delivery time**   | About an hour, revisited as the partnership develops |
-| **Ease of use**     | Fairly simple and self-administered                  |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO leads and their community partners
+* **Delivery time:** About an hour, revisited as the partnership develops
+* **Ease of use:** Fairly simple and self-administered
 
 {% embed url="https://vimeo.com/925060997" %}
 Video introduction to Building Partnerships Map. Video: Stby for the Nesta DIY Toolkit

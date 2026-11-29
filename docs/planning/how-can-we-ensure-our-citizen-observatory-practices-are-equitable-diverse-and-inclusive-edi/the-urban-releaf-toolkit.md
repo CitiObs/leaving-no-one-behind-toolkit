@@ -12,13 +12,11 @@ The Urban ReLeaf Toolkit was produced by the [Urban ReLeaf](https://cordis.europ
 
 ## At a glance
 
-|                     |                                                                                                    |
-| ------------------- | -------------------------------------------------------------------------------------------------- |
-| **Source / Origin** | Urban ReLeaf project, coordinated by the Vrije Universiteit Brussel                                |
-| **Tool type**       | Guide / Framework                                                                                  |
-| **Target audience** | Civil servants, policymakers and public-sector organisations, and the CO teams that work with them |
-| **Format**          | Online toolkit and a 79-page PDF, with downloadable tools and templates                            |
-| **Licence**         | CC BY-SA 4.0 (text); most images may not be reused without permission                              |
+* **Source / Origin:** Urban ReLeaf project, coordinated by the Vrije Universiteit Brussel
+* **Tool type:** Guide / Framework
+* **Target audience:** Civil servants, policymakers and public-sector organisations, and the CO teams that work with them
+* **Format:** Online toolkit and a 79-page PDF, with downloadable tools and templates
+* **Licence:** CC BY-SA 4.0 (text); most images may not be reused without permission
 
 ## Why is this tool helpful?
 

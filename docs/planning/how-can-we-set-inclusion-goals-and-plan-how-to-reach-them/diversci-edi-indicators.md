@@ -11,12 +11,10 @@ The Equity, Diversity & Inclusion (EDI) Indicators, also known as the DiverSci E
 
 ## At a glance
 
-|                     |                                                         |
-| ------------------- | ------------------------------------------------------- |
-| **Tool type**       | Checklist                                               |
-| **Target audience** | Any organisation, including CO teams and their partners |
-| **Phase**           | Before, during and after your activities                |
-| **Format**          | Web checklist, with a plain PDF version to download     |
+* **Tool type:** Checklist
+* **Target audience:** Any organisation, including CO teams and their partners
+* **Phase:** Before, during and after your activities
+* **Format:** Web checklist, with a plain PDF version to download
 
 ## Why is this tool helpful?
 

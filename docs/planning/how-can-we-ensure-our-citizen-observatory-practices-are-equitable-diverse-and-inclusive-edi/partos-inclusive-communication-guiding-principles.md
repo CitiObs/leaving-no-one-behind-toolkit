@@ -11,12 +11,10 @@ The _Basic Principles for Inclusive Communication for International Cooperation_
 
 ## At a glance
 
-|                     |                                                    |
-| ------------------- | -------------------------------------------------- |
-| **Tool type**       | Guide / Framework                                  |
-| **Target audience** | Everyone who writes, films or photographs for a CO |
-| **Phase**           | Before, during and after your activities           |
-| **Format**          | Short guide (PDF)                                  |
+* **Tool type:** Guide / Framework
+* **Target audience:** Everyone who writes, films or photographs for a CO
+* **Phase:** Before, during and after your activities
+* **Format:** Short guide (PDF)
 
 ## Why is this tool helpful?
 

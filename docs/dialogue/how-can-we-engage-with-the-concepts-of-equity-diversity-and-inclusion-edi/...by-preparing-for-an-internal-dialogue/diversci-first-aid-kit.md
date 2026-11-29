@@ -11,12 +11,10 @@ The First Aid Kit from [DiverSci](https://www.diversci.eu/), an international co
 
 ## At a glance
 
-|                     |                                                  |
-| ------------------- | ------------------------------------------------ |
-| **Tool type**       | Guide / Framework                                |
-| **Target audience** | Anyone in a CO team, especially those new to EDI |
-| **Phase**           | Before, during and after your activities         |
-| **Format**          | Web page                                         |
+* **Tool type:** Guide / Framework
+* **Target audience:** Anyone in a CO team, especially those new to EDI
+* **Phase:** Before, during and after your activities
+* **Format:** Web page
 
 ## Why is this tool helpful?
 

@@ -11,13 +11,11 @@ The Marketing Mix is a worksheet from Nesta's [Development Impact and You (DIY) 
 
 ## At a glance
 
-|                     |                                                 |
-| ------------------- | ----------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit |
-| **Tool type**       | Guide / Framework                               |
-| **Target audience** | CO core team and community partners             |
-| **Delivery time**   | A few hours per target group                    |
-| **Ease of use**     | Requires some dialogue with colleagues or peers |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Guide / Framework
+* **Target audience:** CO core team and community partners
+* **Delivery time:** A few hours per target group
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925058848" %}
 Video introduction to Marketing Mix. Video: Stby for the Nesta DIY Toolkit

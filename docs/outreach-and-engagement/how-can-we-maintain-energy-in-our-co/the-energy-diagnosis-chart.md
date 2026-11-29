@@ -11,13 +11,11 @@ The Energy Diagnosis Chart was developed by Margaret Gold (CWTS, Leiden Universi
 
 ## At a glance
 
-|                     |                                                                           |
-| ------------------- | ------------------------------------------------------------------------- |
-| **Source / Origin** | Margaret Gold, CitiObs project                                            |
-| **Tool type**       | Workshop / Activity                                                       |
-| **Target audience** | CO team members and participants                                          |
-| **Delivery time**   | About 35 minutes for mapping and comparing, plus time for action planning |
-| **Format**          | Printable two-page chart, available on Zenodo                             |
+* **Source / Origin:** Margaret Gold, CitiObs project
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO team members and participants
+* **Delivery time:** About 35 minutes for mapping and comparing, plus time for action planning
+* **Format:** Printable two-page chart, available on Zenodo
 
 <figure><img src="../../.gitbook/assets/image (9).png" alt="The Energy Diagnosis Chart, a radar chart with twelve spokes scored from 0 to 5"><figcaption><p>The CitiObs Energy Diagnosis Chart. Margaret Gold, CitiObs project</p></figcaption></figure>
 

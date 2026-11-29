@@ -12,13 +12,11 @@ Storyworld is a worksheet from Nesta's [Development Impact and You (DIY) Toolkit
 
 ## At a glance
 
-|                     |                                                                       |
-| ------------------- | --------------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit                       |
-| **Tool type**       | Workshop / Activity                                                   |
-| **Target audience** | CO team and participants                                              |
-| **Delivery time**   | A few hours; best revised after a first round                         |
-| **Ease of use**     | More complex: plan it with colleagues, and revise after a first round |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Workshop / Activity
+* **Target audience:** CO team and participants
+* **Delivery time:** A few hours; best revised after a first round
+* **Ease of use:** More complex: plan it with colleagues, and revise after a first round
 
 {% embed url="https://vimeo.com/925048507" %}
 Video introduction to Storyworld. Video: Stby for the Nesta DIY Toolkit

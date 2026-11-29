@@ -11,13 +11,11 @@ The following guidance to ensure accessibility for d/Deaf & Hard of Hearing (DHH
 
 ## At a glance
 
-|                     |                                                                             |
-| ------------------- | --------------------------------------------------------------------------- |
-| **Tool type**       | Guide / Framework                                                           |
-| **Target audience** | CO teams and citizen science project leaders who want to involve DHH adults |
-| **Phase**           | Before, during and after your activities                                    |
-| **Format**          | Two-page guide                                                              |
-| **Licence**         | CC BY-NC-SA 4.0                                                             |
+* **Tool type:** Guide / Framework
+* **Target audience:** CO teams and citizen science project leaders who want to involve DHH adults
+* **Phase:** Before, during and after your activities
+* **Format:** Two-page guide
+* **Licence:** CC BY-NC-SA 4.0
 
 ## Why is this tool helpful?
 

@@ -11,13 +11,11 @@ The SOCIO-BEE Checklist for Social Inclusion, also known as the Inclusion and No
 
 ## At a glance
 
-|                     |                                                                                     |
-| ------------------- | ----------------------------------------------------------------------------------- |
-| **Tool type**       | Checklist                                                                           |
-| **Target audience** | Projects, institutions and individuals involved in citizen science                  |
-| **Phase**           | Before starting, team creation, development, live phase, and analysis and reporting |
-| **Format**          | 23 questions with a 1–5 self-rating, guidance and space for notes                   |
-| **Licence**         | CC BY-NC-SA 4.0                                                                     |
+* **Tool type:** Checklist
+* **Target audience:** Projects, institutions and individuals involved in citizen science
+* **Phase:** Before starting, team creation, development, live phase, and analysis and reporting
+* **Format:** 23 questions with a 1–5 self-rating, guidance and space for notes
+* **Licence:** CC BY-NC-SA 4.0
 
 ## Why is this tool helpful?
 

@@ -11,13 +11,11 @@ This whitepaper by Barbara Kieslinger, Katja Mayer, Teresa Schaefer and Stefanie
 
 ## At a glance
 
-|                     |                                                                          |
-| ------------------- | ------------------------------------------------------------------------ |
-| **Tool type**       | Paper / Report                                                           |
-| **Target audience** | CO teams and researchers who want to evaluate with participants          |
-| **Phase**           | Before, during and after: co-evaluation should be planned from the start |
-| **Format**          | Whitepaper (PDF)                                                         |
-| **Licence**         | CC BY 4.0                                                                |
+* **Tool type:** Paper / Report
+* **Target audience:** CO teams and researchers who want to evaluate with participants
+* **Phase:** Before, during and after: co-evaluation should be planned from the start
+* **Format:** Whitepaper (PDF)
+* **Licence:** CC BY 4.0
 
 ## Why is this tool helpful?
 

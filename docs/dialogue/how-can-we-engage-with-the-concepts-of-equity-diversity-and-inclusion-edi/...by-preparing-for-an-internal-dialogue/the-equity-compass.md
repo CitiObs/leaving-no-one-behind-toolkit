@@ -11,13 +11,11 @@ The Equity Compass was developed in the [YESTEM project](https://yestem.org/) (Y
 
 ## At a glance
 
-|                     |                                                                                                               |
-| ------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Source / Origin** | YESTEM project (2017–2022)                                                                                    |
-| **Tool type**       | Guide / Framework                                                                                             |
-| **Target audience** | CO teams; any scope from organisational policy to a single session                                            |
-| **Format**          | Guidance in editions for different audiences, a worksheet, a fortune teller, videos, and a free online course |
-| **Licence**         | CC BY-NC-ND 4.0                                                                                               |
+* **Source / Origin:** YESTEM project (2017–2022)
+* **Tool type:** Guide / Framework
+* **Target audience:** CO teams; any scope from organisational policy to a single session
+* **Format:** Guidance in editions for different audiences, a worksheet, a fortune teller, videos, and a free online course
+* **Licence:** CC BY-NC-ND 4.0
 
 <figure><img src="../../../.gitbook/assets/image (3).png" alt="The Equity Compass, with eight axes running from inequitable practice at the centre to equitable practice at the edge"><figcaption><p>The Equity Compass. © YESTEM 2022, CC BY-NC-ND 4.0</p></figcaption></figure>
 

@@ -11,13 +11,11 @@ The Question Ladder is a worksheet from Nesta's [Development Impact and You (DIY
 
 ## At a glance
 
-|                     |                                                               |
-| ------------------- | ------------------------------------------------------------- |
-| **Source / Origin** | Nesta, Development Impact and You (DIY) Toolkit               |
-| **Tool type**       | Survey / Questionnaire                                        |
-| **Target audience** | CO team members preparing a survey, interview or conversation |
-| **Delivery time**   | 1–2 hours to build a set of questions                         |
-| **Ease of use**     | Requires some dialogue with colleagues or peers               |
+* **Source / Origin:** Nesta, Development Impact and You (DIY) Toolkit
+* **Tool type:** Survey / Questionnaire
+* **Target audience:** CO team members preparing a survey, interview or conversation
+* **Delivery time:** 1–2 hours to build a set of questions
+* **Ease of use:** Requires some dialogue with colleagues or peers
 
 {% embed url="https://vimeo.com/925048762" %}
 Video introduction to Question Ladder. Video: Stby for the Nesta DIY Toolkit

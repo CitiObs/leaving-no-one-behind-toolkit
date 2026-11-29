@@ -11,12 +11,10 @@ The Inclusion Wheel was developed by the [Association for Science and Discovery 
 
 ## At a glance
 
-|                     |                                                                |
-| ------------------- | -------------------------------------------------------------- |
-| **Source / Origin** | Association for Science and Discovery Centres (ASDC), UK       |
-| **Tool type**       | Checklist                                                      |
-| **Target audience** | CO core team and partner organisations                         |
-| **Format**          | Printable wheel (PDF) in English, German, Dutch and Portuguese |
+* **Source / Origin:** Association for Science and Discovery Centres (ASDC), UK
+* **Tool type:** Checklist
+* **Target audience:** CO core team and partner organisations
+* **Format:** Printable wheel (PDF) in English, German, Dutch and Portuguese
 
 <figure><img src="../../../.gitbook/assets/image (1) (1).png" alt="The ASDC Inclusion Wheel, with twelve questions arranged around a circle"><figcaption><p>The Inclusion Wheel. © Association for Science and Discovery Centres</p></figcaption></figure>
 
