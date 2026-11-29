@@ -22,14 +22,14 @@ A facilitated 2.5–3 hour session introducing Justice, Equity, Diversity and In
 
 ## Why run this workshop?
 
-This workshop gives a CO team a shared foundation for LNOB work. Without it, conversations about inclusion tend to stay abstract or rely on assumptions that different team members do not share. The session builds a common vocabulary around Equity, Diversity and Inclusion (EDI), JEDI and LNOB, makes visible the groups that may be missing from a CO's activities, and opens a conversation about concrete next steps — pointed toward relevant resources in this toolkit.
+This workshop gives a CO team a shared foundation for LNOB work. Without it, conversations about inclusion tend to stay abstract or rely on assumptions that different team members do not share. The session builds a common vocabulary around Equity, Diversity and Inclusion (EDI), JEDI and LNOB, helps to makes visible the groups that may be missing from a CO's activities, and opens a conversation about concrete next steps — pointed toward relevant resources in this toolkit.
 
 ## Objectives
 
 By the end of the session, participants will be able to:
 
 * Explain the terms justice, equity, diversity and inclusion (JEDI) and 'Leave No One Behind' (LNOB)
-* Describe why prioritising JEDI matters in Citizen Science (CS) and participatory research
+* Describe why prioritising JEDI matters in CS and participatory research
 * Identify groups that may be absent or underrepresented in their own CO
 * Begin to plan how those groups might be meaningfully engaged
 * Know which parts of the LNOB Toolkit are most relevant to their context
@@ -45,7 +45,6 @@ By the end of the session, participants will be able to:
 **Materials**
 
 * Presentation slide deck
-* Facilitator guide
 * Participant workbook
 * Optional: pre-reading (1–2 pages on LNOB concepts — distribute at least 1 week before the session; the introduction in Section 1 of this toolkit, [How can we understand what 'Leave No One Behind' (LNOB) means?](../../reflection/how-can-we-understand-what-leave-no-one-behind-lnob-means/), is a suitable option)
 
@@ -191,11 +190,3 @@ _Who leads:_ CO contact point
 {% hint style="info" %}
 **Send pre-reading at least one week before.** A short (1–2 page) introduction to LNOB gives participants a shared starting point. The introduction in Section 1 of this toolkit works well for this purpose.
 {% endhint %}
-
-## Guidance for future facilitators
-
-As the CitiObs project tests and develops the LNOB Toolkit through mentoring sessions with Frontrunner Cases, we are building facilitator guidance for teams who want to run this workshop independently. This will include facilitator notes, advice on method selection, and tips for adapting the workshop to different contexts and group sizes. It will be added here as it is developed.
-
-## Downloads
-
-[Presentation slide deck](lnob-workshop-slide-deck.md). The facilitator guide and participant workbook will be added here once they are published.

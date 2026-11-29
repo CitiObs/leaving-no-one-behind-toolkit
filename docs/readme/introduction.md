@@ -8,12 +8,14 @@ icon: right-to-bracket
 
 This toolkit aims **to enable you and your community to reflect on diversity and inclusion in your own context, and move beyond just awareness and dialogue towards concrete actions that lead to a more inclusive, diverse, and representative community of participants**.&#x20;
 
-Keeping in mind that every Citizen Observatory (CO) is different, and the range of issues being investigated will affect different groups of people and stakeholders, we have endeavoured to collect a range of relevant resources developed by the European community of citizen science practitioners.&#x20;
+Keeping in mind that every Citizen Observatory (CO) or Citizen Science (CS) initiative is different, and the range of issues being investigated will affect different groups of people and stakeholders, we have endeavoured to collect a range of relevant resources developed by the European community of citizen science practitioners.&#x20;
+
+Throughout this Toolkit we predominantly use the term Citizen Observatory or CO, but the resources are relevant for community-based research or data-gathering practices that use any other term, be that Citizen Science, Community Science, or other relevant term used by the initiators and participants.
 
 The contents of the LNOB Toolkit include:&#x20;
 
 * **Workshop materials** that introduce the concepts of Justice, Equity, Diversity and Inclusion (JEDI) and the pledge to "Leave No One Behind' along with guidance on how to run this workshop with internal stakeholders;&#x20;
-* Descriptions of **workshop facilitation methods** to reflect and discuss how these concepts might be relevant in the context of one's own Citizen Observatory (CO) along with guidance on running such workshops with a wide range of stakeholders; and&#x20;
+* Descriptions of **workshop facilitation methods** to reflect and discuss how these concepts might be relevant in the context of one's own CO along with guidance on running such workshops with a wide range of stakeholders; and&#x20;
 * **Sign-posted guidance for a range of tools or methods** that can be applied towards enabling or improving diverse and representative inclusion throughout the activities and lifecycle of the CO.
 
 ### How this toolkit approaches diversity & inclusion

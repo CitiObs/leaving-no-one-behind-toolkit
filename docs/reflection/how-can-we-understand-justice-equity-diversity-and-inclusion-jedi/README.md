@@ -6,7 +6,7 @@ icon: comment-question
 
 ## The JEDI acronym stands for Justice, Equity, Diversity & Inclusion
 
-As citizen observatories continue to make important contributions to environmental monitoring and governance, it is crucial to embed equity, diversity, and inclusion into their fabric, such that the collaborative and participatory practices of COs can achieve long-lasting and sustainable outcomes that benefit all of society.
+As Citizen Observatories make important contributions to environmental monitoring and governance, it is crucial to embed equity, diversity, and inclusion into their fabric, such that the collaborative and participatory practices of COs can achieve long-lasting and sustainable outcomes that benefit all of society.
 
 ### **Equity**
 

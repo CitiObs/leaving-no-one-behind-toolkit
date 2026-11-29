@@ -1,9 +1,10 @@
 ---
-description: Licence and how to cite this toolkit
 icon: copyright
 ---
 
-# Using this work
+# Using this Work
+
+This resource has been produced by the Citizen Science Lab at Leiden University, one of the partners in the CitiObs Consortium, with inputs from the ECSA EIE Working Group (such as the Glossary and several of the tool reviews), feedback gathered during workshops held at the 2024 and 2026 European Citizen Science conferences, and testing with the CitiObs alliance partner CO Cases throughout development. Further credit is due to the wider field of CS practice for the knowledge and experience went into the many tools, methods, case studies, and academic reflections that are sign-posted here.
 
 This work is licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -13,10 +14,8 @@ This work is licensed under [Creative Commons Attribution-ShareAlike 4.0 Interna
 
 ### You are free to
 
-1. **Share**: copy and redistribute the material in any medium or format, for any purpose, even commercially.
-2. **Adapt**: remix, transform and build upon the material, for any purpose, even commercially.
-
-The licensor (the CitiObs project and its partners) cannot revoke these freedoms as long as you follow the licence terms.
+1. **Share**: copy and redistribute the material in any medium or format, for any purpose.
+2. **Adapt**: remix, transform and build upon the material, for any purpose.
 
 ### Under the following terms
 

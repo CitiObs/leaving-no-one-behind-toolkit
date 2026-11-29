@@ -4,7 +4,7 @@ icon: desktop-arrow-down
 
 # GlobalScape JEDI Workshop Materials
 
-The GlobalScape JEDI in Science Communication workshop was developed by Jon Chase (Leiden University) and colleagues as a practical, facilitated introduction to justice, equity, diversity and inclusion for science communicators from different regions of the world. It explains what JEDI means and how it applies in practice, drawing on recent research and inviting participants to share experiences with one another.
+The GlobalScape JEDI in Science Communication workshop was developed by Jon Chase at Leiden University as a practical, facilitated introduction to justice, equity, diversity and inclusion for science communicators from different regions of the world. It explains what JEDI means and how it applies in practice, drawing on recent research and inviting participants to share experiences with one another.
 
 The materials are available openly and can be adapted to a citizen science or citizen observatory context. They include a Facilitator's Guide, a Workbook, and a Slide Deck, making them suitable for use in team workshops or training sessions. Recordings of the workshop in two parts are also available on YouTube.
 
