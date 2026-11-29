@@ -30,6 +30,7 @@ Perform an EDI ‘health check’ within the CO
 ✓ Examples (in resources):
 
 * [SOCIO-BEE Checklist for Social Inclusion](socio-bee-checklist-for-social-inclusion.md)
+* [EUTOPIA Inclusiveness Checklist](eutopia-inclusiveness-checklist.md)
 * BTUS Practical Guide: Towards inclusive user involvement
 * BTUS Electronic Guide: Some Key questions for inclusive involvement
 * Pandya’s Framework for engaging diverse communities in Citizen Science
@@ -136,6 +137,7 @@ Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, broug
 * [Inclusive Citizen Science Blueprint](inclusive-citizen-science-blueprint.md)
 * [Checklist for organising inclusive events](checklist-for-organising-inclusive-events.md)
 * [SOCIO-BEE Checklist for Social Inclusion](socio-bee-checklist-for-social-inclusion.md)
+* [EUTOPIA Inclusiveness Checklist](eutopia-inclusiveness-checklist.md)
 * [Partos Inclusive Communication Guiding Principles](partos-inclusive-communication-guiding-principles.md)
 
 ## References
@@ -173,5 +175,7 @@ Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [htt
 Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
 
 Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)
+
+Veeckman, C., Van den Bogaert, L., Keersmaekers, F., & Livémont, E. (2023). _EUTOPIA Citizen Science Starter Kit – Tool 17: Inclusiveness checklist_. Zenodo. [https://doi.org/10.5281/zenodo.8284260](https://doi.org/10.5281/zenodo.8284260)
 
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)

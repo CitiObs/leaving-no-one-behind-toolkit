@@ -57,6 +57,7 @@
     * [Inclusive Citizen Science Blueprint](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/inclusive-citizen-science-blueprint.md)
     * [Checklist for organising inclusive events](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/checklist-for-organising-inclusive-events.md)
     * [SOCIO-BEE Checklist for Social Inclusion](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/socio-bee-checklist-for-social-inclusion.md)
+    * [EUTOPIA Inclusiveness Checklist](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/eutopia-inclusiveness-checklist.md)
     * [Partos Inclusive Communication Guiding Principles](planning/how-can-we-ensure-our-citizen-observatory-practices-are-equitable-diverse-and-inclusive-edi/partos-inclusive-communication-guiding-principles.md)
   * [How can we set inclusion goals and plan how to reach them?](planning/how-can-we-set-inclusion-goals-and-plan-how-to-reach-them/README.md)
     * [NESTA Theory of Change](planning/how-can-we-set-inclusion-goals-and-plan-how-to-reach-them/nesta-theory-of-change.md)

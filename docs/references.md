@@ -237,7 +237,11 @@ Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusiv
 
 Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_. Zenodo. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761)
 
+Veeckman, C., Talboom, S., Gijsel, L., Devoghel, H., & Duerinckx, A. (2019). _Communication in citizen science: A practical guide to communication and engagement in citizen science_. SCIVIL.
+
 Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)
+
+Veeckman, C., Van den Bogaert, L., Keersmaekers, F., & Livémont, E. (2023). _EUTOPIA Citizen Science Starter Kit – Tool 17: Inclusiveness checklist_. Zenodo. [https://doi.org/10.5281/zenodo.8284260](https://doi.org/10.5281/zenodo.8284260)
 
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)
 
