@@ -77,6 +77,10 @@ Gharesifard, M., Vivas Lalinde, I. et al. (2022). _CitiMeasure Guidelines on Com
 
 Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & Postle, K. (2011). _Making a Change: A guide to running successful and accessible workshops and training_. Shaping Our Lives. [https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/](https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/)
 
+Gold, M. (2025). _The LNOB toolkit mentoring session with Frontrunner Cases_ \[Presentation]. Zenodo. [https://zenodo.org/records/17680335](https://zenodo.org/records/17680335)
+
+Gold, M. (2026). _The CitiObs Energy Diagnosis Chart for Citizen Observatories_ \[Figure]. Zenodo. [https://doi.org/10.5281/zenodo.22856991](https://doi.org/10.5281/zenodo.22856991)
+
 Haklay, M. (2013). Citizen science and volunteered geographic information: Overview and typology of participation. In D. Sui, S. Elwood, & M. Goodchild (Eds.), _Crowdsourcing geographic knowledge: Volunteered geographic information (VGI) in theory and practice_ (pp. 105–122). Springer. [https://doi.org/10.1007/978-94-007-4587-2\_7](https://doi.org/10.1007/978-94-007-4587-2_7)
 
 Hinsenkamp, M., Rigler, D., Stepankova, O., Shah, H., Gialelis, Y., Pierce, R., Celentano, U., Zhitomirsky-Geffet, M., Vallverdú, J., & Özdemir, D. (2020). _Guidelines for diverse citizen science recruitment_ (CSI-COP Deliverable D2.2). Zenodo. [https://doi.org/10.5281/zenodo.3923820](https://doi.org/10.5281/zenodo.3923820)
@@ -234,6 +238,8 @@ Wöhrer, V., Buchner, T., Kerschhofer-Puhalo, N., Kieslinger, B., Mayer, K., Sch
 Woods, M., Balestrini, M., Bejtullahu, S., Bocconi, S., Boerwinkel, G., Boonstra, M., Boschman, D.-S., Camprodon, G., Coulson, S., Diez, T., Fazey, I., Hemment, D., van den Horn, C., Ilazi, T., Jansen-Dings, I., Kresin, F., McQuillan, D., Nascimento, S., Pareschi, E., … Seiz, G. (2018). _Citizen sensing: A toolkit_. Making Sense. [https://doi.org/10.20933/100001112](https://doi.org/10.20933/100001112)
 
 YESTEM. (n.d.). _The Equity Compass_. [https://yestem.org/tools/the-equity-compass/](https://yestem.org/tools/the-equity-compass/)
+
+YESTEM Project UK Team. (2020). _The Equity Compass: A tool for supporting socially just practice_. YESTEM. [https://yestem.org/wp-content/uploads/2026/05/EQUITY-COMPASS-YESTEM-INSIGHT.pdf](https://yestem.org/wp-content/uploads/2026/05/EQUITY-COMPASS-YESTEM-INSIGHT.pdf)
 
 YouCount (2022). _Inclusive & transformative Citizen Social Science with young people_. [https://www.youcountproject.eu/blog/10-key-learnings-from-our-webinars](https://www.youcountproject.eu/blog/10-key-learnings-from-our-webinars)
 

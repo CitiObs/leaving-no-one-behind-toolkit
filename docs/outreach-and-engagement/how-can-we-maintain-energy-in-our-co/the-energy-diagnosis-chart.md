@@ -7,18 +7,19 @@ icon: screwdriver-wrench
 
 # The Energy Diagnosis Chart
 
-The Energy Diagnosis Chart was developed in the [CitiObs](https://citiobs.eu/) project, in response to needs expressed by the Citizen Observatories (COs) taking part as Frontrunner and Fellow cases, to help them understand and strengthen their participation models. It is a participatory diagnostic tool that maps the vitality and sustainability of a citizen science initiative or community project across 12 dimensions, organised into four domains: _Task Effort & Support_, _Team & Social Connection_, _Growth & Continuity_, and _Impact & Outcomes_.
+The Energy Diagnosis Chart was developed by Margaret Gold (CWTS, Leiden University) in the [CitiObs](https://citiobs.eu/) project, in response to needs expressed by the Citizen Observatories (COs) taking part as Frontrunner and Fellow cases, to help them understand and strengthen their participation models (Gold, 2026). It is a participatory diagnostic tool that maps the vitality and sustainability of a citizen science initiative or community project across 12 dimensions, organised into four domains: _Task Effort & Support_, _Team & Social Connection_, _Growth & Continuity_, and _Impact & Outcomes_.
 
 ## At a glance
 
 |                     |                                                                           |
 | ------------------- | ------------------------------------------------------------------------- |
-| **Source / Origin** | CitiObs project                                                           |
+| **Source / Origin** | Margaret Gold, CitiObs project                                            |
 | **Tool type**       | Workshop / Activity                                                       |
 | **Target audience** | CO team members and participants                                          |
 | **Delivery time**   | About 35 minutes for mapping and comparing, plus time for action planning |
+| **Format**          | Printable two-page chart, available on Zenodo                             |
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt="The Energy Diagnosis Chart, a radar chart with twelve spokes scored from 0 to 5"><figcaption><p>The Energy Diagnosis Chart. © CitiObs Consortium</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt="The Energy Diagnosis Chart, a radar chart with twelve spokes scored from 0 to 5"><figcaption><p>The CitiObs Energy Diagnosis Chart. Margaret Gold, CitiObs project</p></figcaption></figure>
 
 ## Why is this tool helpful?
 
@@ -38,7 +39,7 @@ The chart surfaces how alive and sustainable an initiative feels, not through ex
 
 ## What you will need
 
-* The Energy Diagnosis Chart, with its second page "From Energy to Action", one per person or group
+* [The Energy Diagnosis Chart](https://doi.org/10.5281/zenodo.22856991), with its second page "From Energy to Action", one per person or group
 * Pens
 
 ## What will you find out?
@@ -77,4 +78,10 @@ The chart was developed with the CitiObs Frontrunner and Fellow cases.
 
 ## Source and downloads
 
-SOURCE: CitiObs project (grant agreement 101086421). _The Energy Diagnosis Chart_.
+SOURCE: Gold, M. (2026). _The CitiObs Energy Diagnosis Chart for Citizen Observatories_ \[Figure]. Zenodo. [https://doi.org/10.5281/zenodo.22856991](https://doi.org/10.5281/zenodo.22856991)
+
+* [The Energy Diagnosis Chart, with "From Energy to Action" (Zenodo)](https://doi.org/10.5281/zenodo.22856991)
+
+## References
+
+Gold, M. (2026). _The CitiObs Energy Diagnosis Chart for Citizen Observatories_ \[Figure]. Zenodo. [https://doi.org/10.5281/zenodo.22856991](https://doi.org/10.5281/zenodo.22856991)
