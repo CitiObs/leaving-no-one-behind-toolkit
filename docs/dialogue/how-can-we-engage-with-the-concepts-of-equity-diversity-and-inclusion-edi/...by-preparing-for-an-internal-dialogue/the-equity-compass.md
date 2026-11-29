@@ -1,25 +1,103 @@
 ---
+description: >-
+  A framework of eight dimensions of equity for reflecting on how you work with
+  under-served groups, and where your practice could become more equitable.
 icon: screwdriver-wrench
 ---
 
 # The Equity Compass
 
-The Equity Compass is a reflection tool produced by the [YESTEM project](https://yestem.org/) in the context of engaging young people with science, with the aim of supporting socially just practice. The tool helps partners to reflect on how they work with underserved young people and to think about how they might introduce more participatory approaches, improve professional development and better articulate where they want to be going.&#x20;
+The Equity Compass was developed by the [YESTEM project](https://yestem.org/) (Youth Equity in STEM), a partnership led by University College London and the University of Michigan with science centres, community organisations and youth groups in the UK and the USA. It is a framework for reflecting on current practice and developing more equitable practice, with eight dimensions of equity, each with guiding questions (YESTEM Project UK Team, 2020).
 
-The Compass is made up of eight different dimensions describing a different aspect of equity, which are designed to help you think and discuss equity from a different perspective.
+## At a glance
 
-SOURCE: [https://yestem.org/tools/the-equity-compass/](https://yestem.org/tools/the-equity-compass/)
+|                     |                                                                                             |
+| ------------------- | ------------------------------------------------------------------------------------------- |
+| **Source / Origin** | YESTEM project, University College London and University of Michigan                        |
+| **Tool type**       | Guide / Framework                                                                           |
+| **Target audience** | CO teams; any scope from organisational policy to a single session                          |
+| **Format**          | Guidance, worksheet, fortune teller, editions for different audiences, and an online course |
+| **Licence**         | CC BY-NC-ND 4.0                                                                             |
 
-<figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3).png" alt="The Equity Compass, with eight axes running from inequitable practice at the centre to equitable practice at the edge"><figcaption><p>The Equity Compass. © YESTEM 2022, CC BY-NC-ND 4.0</p></figcaption></figure>
 
-**The Equity Compass resources include:**
+## Why is this tool helpful?
 
-* [The Equity Compass Guidance (PDF, 960.3kB)](https://inclusion.sciencecentres.org.uk/documents/39/EQUITY-COMPASS-YESTEM-INSIGHT.pdf)
-* [The Equity Compass Worksheet](http://yestem.org/wp-content/uploads/2021/10/Equity-Compass-worksheet-editable.pdf)
-* [The Equity Compass Fortune Teller](http://yestem.org/wp-content/uploads/2021/11/Equity-Compass-Fortune-Teller-COLOUR.pdf)
-* The Equity Compass insights for different audiences
-  * The Equity Compass - [Teachers edition](http://yestem.org/wp-content/uploads/2021/09/Equity-Compass-Teacher-Edition.pdf)
-  * The Equity Compass - [School leaders and governors edition](http://yestem.org/wp-content/uploads/2021/10/2021-YESTEM-Insight-Equity-Compass-School-Leaders-and-Governors-Edition.pdf)
-  * The Equity Compass - [STEM Ambassadors edition](http://yestem.org/wp-content/uploads/2022/03/2022-YESTEM-Insight-Equity-Compass-STEM-Ambassadors-Edition.pdf)&#x20;
+The Compass helps a team take a social justice view of what it does, and of how and why it does it. Each axis runs from inequitable practice at the centre to equitable practice at the edge:
+
+* **Challenging the status quo:** prioritising minoritised communities rather than the dominant; transforming power relations rather than reproducing them; redistributing resources rather than reinforcing privilege
+* **Working with and valuing minoritised communities:** working with people rather than doing things to them; an asset-based rather than a deficit-based approach
+* **Embedding equity:** equity mainstreamed rather than tokenistic
+* **Extending equity:** a community and society orientation rather than an individual one; a long-term rather than a short-term perspective
+
+It was written for informal STEM learning with young people, but it has been applied with adults, in formal education and beyond STEM, and transfers well to a Citizen Observatory (CO). It fits the DIALOGUE stage, when a team prepares for an internal conversation, and can be revisited as the CO develops.
+
+## Who should be involved?
+
+**Preparation**
+
+* A facilitator who has read the guidance and chosen the scope
+
+**Delivery**
+
+* The CO core team, individually or together
+* Partners and participants, where you want to compare views
+
+## What you will need
+
+* The Equity Compass guidance and worksheet
+* Optionally, the Equity Compass fortune teller as a playful way into the questions
+
+## What will you find out?
+
+* Where your practice sits on each dimension of equity
+* Which dimensions to prioritise for development
+* Ideas for future activities, and a baseline to track progress against
+
+## How to use it
+
+1. Choose your scope: anything from your organisation's policy to a single session.
+2. Work through the eight axes, using each axis's guiding questions to reflect, for example "Who has agency, power and legitimacy?" or "Is the practice done to, for or with people?".
+3. Decide where your practice sits on each axis, and mark it on the compass.
+4. Treat the areas marked near the centre as priorities for development.
+5. Use the questions to generate ideas for future activities.
+6. Revisit the compass over time, and look for movement outwards.
+
+{% hint style="success" %}
+**Top tip:** Treat the guiding questions as prompts for discussion, not as a checklist. Focus on how and why you work, not only on what you do.
+{% endhint %}
+
+## Inclusivity principles
+
+✓ **Knowledge Equity:** Asks whether the practice values participants' assets rather than treating them in deficit terms
+
+✓ **Relationship Building:** Asks whether the practice is done with people, and over the long term
+
+✓ **Diverse Engagement:** Prioritises minoritised communities and the redistribution of power and resources
+
+## Where it has been used
+
+The Compass was developed and used by the YESTEM partners, including Stemettes, We The Curious, Knowle West Media Centre and Hanwell Zoo, whose experiences are shared in short videos. It is also used in [LNOB mentoring workshops](../../how-can-we-engage-with-the-lnob-pledge/lnob-workshop-slide-deck.md) in the CitiObs project.
+
+## Related tools
+
+* [The Inclusion Wheel](the-inclusion-wheel.md)
+* [NESTA Value Mapping](nesta-value-mapping.md)
+* [Diversci Spark — Self-Evaluation Workshop](diversci-spark-self-evaluation-workshop.md)
+
+## Source and downloads
+
+SOURCE: YESTEM Project UK Team. (2020). _The Equity Compass: A tool for supporting socially just practice_. YESTEM. Licensed under CC BY-NC-ND 4.0. [https://yestem.org/tools/the-equity-compass/](https://yestem.org/tools/the-equity-compass/)
+
+* [The Equity Compass guidance (PDF)](https://inclusion.sciencecentres.org.uk/documents/39/EQUITY-COMPASS-YESTEM-INSIGHT.pdf)
+* [The Equity Compass worksheet (PDF)](http://yestem.org/wp-content/uploads/2021/10/Equity-Compass-worksheet-editable.pdf)
+* [The Equity Compass fortune teller (PDF)](http://yestem.org/wp-content/uploads/2021/11/Equity-Compass-Fortune-Teller-COLOUR.pdf)
+* Editions for [teachers](http://yestem.org/wp-content/uploads/2021/09/Equity-Compass-Teacher-Edition.pdf), [school leaders and governors](http://yestem.org/wp-content/uploads/2021/10/2021-YESTEM-Insight-Equity-Compass-School-Leaders-and-Governors-Edition.pdf) and [STEM Ambassadors](http://yestem.org/wp-content/uploads/2022/03/2022-YESTEM-Insight-Equity-Compass-STEM-Ambassadors-Edition.pdf)
 * [Video resources](https://yestem.org/tools/the-equity-compass/#video)
-* A free, self-paced online course on the Future Learn platform: [**Equity in Informal STEM Learning: Using the Equity Compass**](https://www.futurelearn.com/courses/equity-informal-stem-learning-using-the-equity-compass/1)
+* Free, self-paced online course: [Equity in Informal STEM Learning: Using the Equity Compass](https://www.futurelearn.com/courses/equity-informal-stem-learning-using-the-equity-compass/1)
+
+## References
+
+YESTEM Project UK Team. (2020). _The Equity Compass: A tool for supporting socially just practice_. YESTEM. [https://inclusion.sciencecentres.org.uk/documents/39/EQUITY-COMPASS-YESTEM-INSIGHT.pdf](https://inclusion.sciencecentres.org.uk/documents/39/EQUITY-COMPASS-YESTEM-INSIGHT.pdf)
+
+YESTEM. (n.d.). _The Equity Compass_. [https://yestem.org/tools/the-equity-compass/](https://yestem.org/tools/the-equity-compass/)
