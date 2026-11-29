@@ -4,7 +4,7 @@ icon: arrow-progress
 
 # ...by preparing for an internal dialogue?
 
-A good way to start to prepare the members of your CO or core team of partners for considering how to address issues of diversity and inclusion in your own activities is to set aside dedicated time to explore these themes in more detail, in an open dialoge with each other.&#x20;
+A good way to start to prepare the members of your CO or core team of partners for considering how to address issues of diversity and inclusion in your own activities is to set aside dedicated time to explore these themes in more detail, in an open dialogue with each other.&#x20;
 
 ✓ Organise a CO and team meeting to have structured conversations on Equity, Diversity and Inclusion through workshops.
 

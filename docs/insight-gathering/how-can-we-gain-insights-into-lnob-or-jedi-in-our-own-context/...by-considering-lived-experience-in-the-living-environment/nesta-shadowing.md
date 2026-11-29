@@ -29,6 +29,8 @@ Routines become so familiar that people no longer notice them, so they rarely me
 
 Shadowing must be done with care. Ask permission, explain why you are there, and let the person decide what you see and when you leave. Used this way, it builds understanding and respect between the CO and the people it hopes to reach. It fits the INSIGHT GATHERING stage, especially early in a CO's life.
 
+<figure><img src="../../../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+
 ## Who should be involved?
 
 **Preparation**

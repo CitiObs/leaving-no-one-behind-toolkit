@@ -19,13 +19,13 @@ The Empathy Timeline is a method from _Citizen Sensing: A Toolkit_ (Woods et al.
 | **Group size**      | Small groups                                        |
 | **Delivery time**   | About 30 minutes                                    |
 
-<figure><img src="../../../.gitbook/assets/Picture5.png" alt="LNOB method card for the Empathy Timeline, with the question &#x27;What is at stake for who?&#x27;"><figcaption><p>LNOB method card: Empathy Timeline. © CitiObs Consortium</p></figcaption></figure>
-
 ## Why is this tool helpful?
 
-The key question of the method is "How were you affected by the problem, and how did you contribute to it, in the last 24 hours?". Answering both halves helps people see an environmental issue from more than one side. Community members become aware of their own subjective viewpoints and personal perceptions, and think about the role they themselves play in the issue.
+The key question of the method is "_How were you affected by the problem, and how did you contribute to it, in the last 24 hours_?". Answering both halves helps people see an environmental issue from more than one side. Community members become aware of their own subjective viewpoints and personal perceptions, and think about the role they themselves play in the issue.
 
 For a Citizen Observatory (CO), this matters because the same issue is experienced very differently by different people. Hearing how others are affected helps the group understand what is at stake, and for whom. Drawing and presenting timelines together also builds relationships, as people discuss the issue in a way they may not have done before. The Citizen Sensing Toolkit places it in community building; in this toolkit it fits the INSIGHT GATHERING stage.
+
+<figure><img src="../../../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
 
 ## Who should be involved?
 
@@ -53,12 +53,55 @@ For a Citizen Observatory (CO), this matters because the same issue is experienc
 
 ## How to use it
 
-1. Split the participants into small groups, and give each group an A1 sheet and materials.
-2. Ask each group to draw two parallel timelines across the sheet, each running for 24 hours, from midnight to midnight.
-3. On the first timeline, participants record the moments in their day when they were affected by the issue.
-4. On the second timeline, they record the moments when they contributed to it.
-5. Ask participants to mark each moment with a green dot if it was positive, or a red dot if it was negative.
-6. Invite each group to present its timelines and insights to the wider group, and discuss the differences.
+{% stepper %}
+{% step %}
+Using A1 sheets of paper, draw two parallel lines horizontally across each
+
+sheet. At the ends of both lines, mark out a 24-hour timeline (midnight to
+
+midnight). Also, in preparation, cut out different icons or images related to
+
+the issue at hand. Include some abstract shapes too, adding anything that
+
+might spark creative thought.
+{% endstep %}
+
+{% step %}
+Have the community members form small groups, and ask them to fill in
+
+the timelines. In the first half of the exercise, the first line represents the
+
+ways that the participants were affected by the problem in the previous
+
+24 hours. Ask them to consider what they encountered throughout the
+
+day in relation to the issue, specifying that they include positive things
+
+as well as negatives. Then switch to the second timeline, asking the
+
+participants to repeat the process to represent how they contributed to
+
+that issue, and the times they did so.
+{% endstep %}
+
+{% step %}
+Once the groups have populated the timeline with all their activities, ask
+
+the community members to use green and red sticker dots to identify
+
+which things they consider to be positive, and which negative.
+{% endstep %}
+
+{% step %}
+Ask each group to present their findings back to the other participants,
+
+with particular attention paid to their discussions and the insights
+
+that they had during the task. This is a truly eye-opening activity, and
+
+phenomenal for building relationships between community members!
+{% endstep %}
+{% endstepper %}
 
 {% hint style="success" %}
 **Top tip:** encourage people to include positive moments as well as negative ones. Leave time for the group presentations: the toolkit found them especially valuable for building relationships.

@@ -29,6 +29,8 @@ The people a Citizen Observatory (CO) most wants to involve often live with the 
 
 Adapted for inclusion, the tour can follow the routes a resident takes every day, or visit the places where the CO currently holds its activities and look at them through the eyes of someone who does not yet take part. Is the venue easy to reach? Who feels welcome there? It fits the INSIGHT GATHERING stage, before the CO plans its outreach.
 
+<figure><img src="../../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+
 ## Who should be involved?
 
 **Preparation**

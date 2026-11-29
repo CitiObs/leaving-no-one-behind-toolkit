@@ -18,13 +18,13 @@ Painted Layers on the Map was developed by the Citizen Science Lab at Leiden Uni
 | **Target audience** | CO teams, with community members and local stakeholders         |
 | **Group size**      | Small groups, each working around one map                       |
 
-<figure><img src="../../../.gitbook/assets/Picture8.png" alt="LNOB method card for Painted Layers on the Map"><figcaption><p>LNOB method card: Painted Layers on the Map. © CitiObs Consortium</p></figcaption></figure>
-
 ## Why is this tool helpful?
 
 A place-based Citizen Observatory (CO) works within a physical environment shaped by many factors at once: traffic, industry, green space, housing, and who lives where. These are usually held in separate datasets and are rarely looked at together. Painting them as layers on one satellite image makes the overlaps visible, for example areas of high traffic pollution next to schools and playgrounds.
 
 The method helps a CO see its area through the lens of environmental justice. It prompts the group to ask which areas have become "sacrifice zones", who experiences higher impacts, which communities are left behind, and where formal and informal data already exists or is missing. It fits the INSIGHT GATHERING stage, before a CO decides where and with whom to work.
+
+<figure><img src="../../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
 ## Who should be involved?
 

@@ -10,8 +10,6 @@ We have selected a short-list of effective workshop facilitation methods to aid 
 Instead of asking how inclusive your initiative is, ask who is left out. Initiatives that set out to engage "everyone" tend to reach mainly the most privileged groups (Albert, 2025).
 {% endhint %}
 
-In the section below we briefly introduce and describe the selected methods, along with images of the Method Cards that were utilised during the method feedback selection workshops. Descriptive documentation will be developed during the upcoming testing phase with the Frontrunner and Alliance Cases. The final LNOB Toolkit will contain this more detailed documentation, along with guidance for the application of these methods with different stakeholder groups, at different stages of the CO lifecycle.
-
 ## Resources in this section
 
 [_…by considering the geographical context?_](...by-considering-the-geographical-context/)

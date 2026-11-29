@@ -66,7 +66,7 @@ The pledge to leave no one behind can feel abstract. The film puts faces and voi
 
 ## Where it has been used
 
-The film was launched at the opening of the UN General Assembly in September 2016 and was shown at events around the world.
+The film was launched at the opening of the UN General Assembly in September 2016 and has been shown at events around the world.
 
 ## Related tools
 

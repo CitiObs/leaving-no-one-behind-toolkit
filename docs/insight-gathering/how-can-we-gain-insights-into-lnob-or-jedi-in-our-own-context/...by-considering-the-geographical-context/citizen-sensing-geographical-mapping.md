@@ -19,13 +19,13 @@ Geographical Mapping is a method from _Citizen Sensing: A Toolkit_ (Woods et al.
 | **Group size**      | Several small groups, each working on its own map        |
 | **Delivery time**   | About 45 minutes of group work and 30 minutes to present |
 
-<figure><img src="../../../.gitbook/assets/Picture7.png" alt="LNOB method card for Geographical Mapping, with the question &#x27;Where is the issue?&#x27;"><figcaption><p>LNOB method card: Geographical Mapping. © CitiObs Consortium</p></figcaption></figure>
-
 ## Why is this tool helpful?
 
 The key question of the method is "Where does the issue occur, and why does it happen there?". Asking it early in a Citizen Observatory (CO) shows the location and nature of problem hotspots as residents experience them. These can then be cross-referenced with other data, such as the location of schools, hospitals, resources and neighbourhood associations, and with where the participants themselves live and work.
 
 Later, when the CO is ready to start measuring, the same map helps the group plan where to place sensors or run measurement activities. The toolkit stresses that the exercise should be hands-on: when a diverse group of participants and stakeholders map the issues themselves, they can raise their own concerns and build a more complete picture of the problem together. In the Making Sense pilots, the method was found to level the playing field, treating citizens as the experts on their own neighbourhood. It fits the INSIGHT GATHERING stage, and the Citizen Sensing Toolkit also uses it for scoping, community building and planning.
+
+<figure><img src="../../../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
 
 ## Who should be involved?
 

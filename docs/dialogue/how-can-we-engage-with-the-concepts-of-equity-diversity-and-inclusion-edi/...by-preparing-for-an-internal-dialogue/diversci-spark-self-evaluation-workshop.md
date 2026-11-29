@@ -8,7 +8,7 @@ icon: calendar-lines-pen
 
 # Diversci Spark — Self-Evaluation Workshop
 
-Spark is a workshop for collective reflection and internal self-evaluation on equity, diversity and inclusion (EDI), developed by [DiverSci](https://www.diversci.eu/), an international collective of science engagement professionals. Participants first assess their organisation against five pillars, then analyse the result together and plan a roadmap for change. Spark is designed not only as a diagnostic exercise but as a way of committing to and implementing change.
+The Spark Self-Evaluation workshop is designed for collective reflection and internal self-evaluation on equity, diversity and inclusion (EDI), developed by [DiverSci](https://www.diversci.eu/), an international collective of science engagement professionals. Participants first assess their organisation against five pillars, then analyse the result together and plan a roadmap for change. Spark is designed not only as a diagnostic exercise but as a way of committing to and implementing change.
 
 ## At a glance
 
@@ -26,7 +26,7 @@ Spark is a workshop for collective reflection and internal self-evaluation on eq
 
 ## Why is this workshop helpful?
 
-Many teams agree that inclusion matters but find it hard to talk about honestly, or do not know where their organisation stands. Spark gives a structured way to have that conversation. It has four objectives: raising awareness, self-evaluation, discussion and confrontation of different views, and a roadmap for change.
+Many teams agree that inclusion matters but find it hard to talk about it honestly, or do not know where their organisation stands. Spark gives a structured way to have that conversation. It has four objectives: raising awareness, self-evaluation, discussion and confrontation of different views, and developing a roadmap for change.
 
 The self-evaluation covers DiverSci's five pillars: **Access, Content, Partners, Staff and Strategy**. For a Citizen Observatory (CO), these cover how people can take part, what the CO works on and communicates, who it works with, who is in the team, and how inclusion is built into its plans. The workshop fits the DIALOGUE stage, when a team prepares for an internal conversation about inclusion, and can be repeated to see what has changed.
 
