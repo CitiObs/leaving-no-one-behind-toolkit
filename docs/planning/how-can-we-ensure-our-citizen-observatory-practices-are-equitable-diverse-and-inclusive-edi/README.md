@@ -34,6 +34,21 @@ Perform an EDI ‘health check’ within the CO
 * BTUS Electronic Guide: Some Key questions for inclusive involvement
 * Pandya’s Framework for engaging diverse communities in Citizen Science
 
+Build inclusion into every step of your campaign
+
+A CO can be open to everyone in principle and still exclude people in practice, through tasks that take too much time, tools that need a smartphone, or recruitment that only reaches the usual participants. Planning for inclusion from the start, step by step, avoids having to fix these problems later (Veeckman et al., 2026).
+
+✓ Choose your target groups deliberately, before any design begins, and learn what would make taking part meaningful or impossible for them.
+
+✓ Check each task and data collection tool against each group, and plan low-tech options where technology is a barrier.
+
+✓ Set participation KPIs at the start, and assess them at the end.
+
+✓ Examples:
+
+* [The Urban ReLeaf Toolkit](the-urban-releaf-toolkit.md), which walks a team through a whole citizen science campaign
+* [Inclusive Citizen Science Blueprint](inclusive-citizen-science-blueprint.md), four phases and eight steps for building inclusion into every stage
+
 Review communications and activities for inclusive language and the removal of barriers
 
 The language, design, and format used in your CO communication plays a significant role in accessibility. Using inclusive communication will increase awareness of barriers to inclusivity in general, which in turn will ensure your activities and development work are also inclusive.
@@ -55,6 +70,7 @@ Allow time to build a shared vocabulary. Language barriers go beyond multilingua
 * Allow time to agree on shared terms and a common understanding of the project's aims.
 * Examples (in resources):
   * [Partos Inclusive Communication Guiding Principles](partos-inclusive-communication-guiding-principles.md)
+  * [Checklist for organising inclusive events](checklist-for-organising-inclusive-events.md)
   * The GlobeScape “Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication” workshop
   * The SensJus Visual Consent Form
   * The OXFAM Inclusive Language Guide
@@ -116,6 +132,9 @@ Acting4DHH, led by Web2Learn with the Deaf Association of Northern Greece, broug
 
 ## Resources in this section
 
+* [The Urban ReLeaf Toolkit](the-urban-releaf-toolkit.md)
+* [Inclusive Citizen Science Blueprint](inclusive-citizen-science-blueprint.md)
+* [Checklist for organising inclusive events](checklist-for-organising-inclusive-events.md)
 * [SOCIO-BEE Checklist for Social Inclusion](socio-bee-checklist-for-social-inclusion.md)
 * [Partos Inclusive Communication Guiding Principles](partos-inclusive-communication-guiding-principles.md)
 
@@ -152,5 +171,7 @@ SensJus. (n.d.). _Our visual consent forms now out as Creative Commons_. [https:
 Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [https://shapingourlives.org.uk/report/venue-accessibility-checklist/](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
 
 Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
+
+Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
 
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)

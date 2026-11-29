@@ -33,6 +33,8 @@ Buzzelli, M., Jerrett, M., Burnett, R., & Finklestein, N. (2003). Spatiotemporal
 
 Chase, J., Russo, P., Roche, J. (2023). _GlobalScape Workshop Materials: Justice, Equity, Diversity and Inclusion (JEDI) in Science Communication_. [https://doi.org/10.5281/zenodo.7764990](https://doi.org/10.5281/zenodo.7764990)
 
+Chautard, A., & Hann, D. C. (2019). _Best practice guide: Developing inclusive conferences_. School of Geography and the Environment, University of Oxford.
+
 CitiMeasure, May 31, 2023. [Closing the gap: how cities are ensuring digital inclusion](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)
 
 Citizen Science Lab, Leiden University. (n.d.). _Painted Layers on the Map_ \[Workshop method]. CitiObs project, plenary workshop, Barcelona.
@@ -203,9 +205,13 @@ Shaping Our Lives. (n.d.) Venue accessibility checklist. Shaping Our Lives. [htt
 
 Shirk, J. L., Ballard, H. L., Wilderman, C. C., Phillips, T., Wiggins, A., Jordan, R., McCallie, E., Minarchek, M., Lewenstein, B. V., Krasny, M. E., & Bonney, R. (2012). Public participation in scientific research: A framework for deliberate design. _Ecology and Society, 17_(2), Article 29. [https://doi.org/10.5751/ES-04705-170229](https://doi.org/10.5751/ES-04705-170229)
 
+SPARC. (2017). _Diversity, equity and inclusion: Learnings and next steps. An OpenCon report on conference planning_ (Version 1).
+
 Stickdorn, M., & Schneider, J. (2010). _This is service design thinking_. BIS Publishers. [https://www.servicedesignbooks.org/isbn/9789063692568/this-is-service-design-thinking](https://www.servicedesignbooks.org/isbn/9789063692568/this-is-service-design-thinking)
 
 Teachers College, Columbia University. (2012). Question. In _Social innovation toolkit_. [http://www.socialinnovationtoolkit.com/question.html](http://www.socialinnovationtoolkit.com/question.html)
+
+Temmerman, L. (2026). _Urban ReLeaf Tool – Inclusive Citizen Science Blueprint_. Zenodo. [https://doi.org/10.5281/zenodo.24472074](https://doi.org/10.5281/zenodo.24472074)
 
 Tennyson, R. (2003). _The partnering toolbook_. International Business Leaders Forum. Fourth edition (2011): [https://archive.thepartneringinitiative.org/wp-content/uploads/2014/08/Partnering-Toolbook-en-20113.pdf](https://archive.thepartneringinitiative.org/wp-content/uploads/2014/08/Partnering-Toolbook-en-20113.pdf)
 
@@ -228,6 +234,10 @@ United Nations General Assembly. (2015b). _Transforming Our World: The 2030 Agen
 United Nations, Department of Economic and Social Affairs (UN). (2015a). _2030 Agenda for Sustainable Development_. [https://sdgs.un.org/2030agenda](https://sdgs.un.org/2030agenda)
 
 Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
+
+Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_ (Version 1). Zenodo. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761)
+
+Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
 
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)
 
