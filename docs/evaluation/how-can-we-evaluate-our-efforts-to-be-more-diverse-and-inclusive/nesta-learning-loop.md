@@ -65,15 +65,11 @@ Adapted for inclusion, gather stories and feedback from participants, including 
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                      |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------ |
-| Safe Spaces                            |           |                                                                          |
-| Clear Communication                    |     ✓     | Feeds back to participants what was learned and what will change         |
-| Representativeness of the community    |           |                                                                          |
-| Knowledge Equity                       |           |                                                                          |
-| Relationship Building                  |     ✓     | Keeps the CO in an ongoing, two-way relationship with participants       |
-| Understanding of Needs and Motivations |           |                                                                          |
-| Diverse Engagement                     |     ✓     | Checks who took part and adjusts the next cycle to involve those missing |
+✓ **Clear Communication:** Feeds back to participants what was learned and what will change
+
+✓ **Relationship Building:** Keeps the CO in an ongoing, two-way relationship with participants
+
+✓ **Diverse Engagement:** Checks who took part and adjusts the next cycle to involve those missing
 
 ## Where it has been used
 

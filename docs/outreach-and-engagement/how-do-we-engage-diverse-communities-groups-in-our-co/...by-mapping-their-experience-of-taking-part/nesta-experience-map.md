@@ -67,15 +67,11 @@ Adapted for inclusion, map the journeys of people from the groups you want to in
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                          |
-| -------------------------------------- | :-------: | ------------------------------------------------------------ |
-| Safe Spaces                            |           |                                                              |
-| Clear Communication                    |     ✓     | Shows where information, feedback or expectations break down |
-| Representativeness of the community    |           |                                                              |
-| Knowledge Equity                       |           |                                                              |
-| Relationship Building                  |           |                                                              |
-| Understanding of Needs and Motivations |     ✓     | Records motivations and barriers at each step of taking part |
-| Diverse Engagement                     |     ✓     | Helps remove barriers that keep some groups out of the CO    |
+✓ **Clear Communication:** Shows where information, feedback or expectations break down
+
+✓ **Understanding of Needs and Motivations:** Records motivations and barriers at each step of taking part
+
+✓ **Diverse Engagement:** Helps remove barriers that keep some groups out of the CO
 
 ## Where it has been used
 

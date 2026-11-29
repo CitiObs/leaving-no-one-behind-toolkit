@@ -68,15 +68,9 @@ Adapted for inclusion, use the tool to describe the groups who are most affected
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                     |
-| -------------------------------------- | :-------: | ----------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                         |
-| Clear Communication                    |           |                                                                         |
-| Representativeness of the community    |     ✓     | Names the groups the CO is missing, compared with who is affected       |
-| Knowledge Equity                       |           |                                                                         |
-| Relationship Building                  |           |                                                                         |
-| Understanding of Needs and Motivations |     ✓     | Describes each group's needs and what would make taking part worthwhile |
-| Diverse Engagement                     |           |                                                                         |
+✓ **Representativeness of the community:** Names the groups the CO is missing, compared with who is affected
+
+✓ **Understanding of Needs and Motivations:** Describes each group's needs and what would make taking part worthwhile
 
 ## Where it has been used
 

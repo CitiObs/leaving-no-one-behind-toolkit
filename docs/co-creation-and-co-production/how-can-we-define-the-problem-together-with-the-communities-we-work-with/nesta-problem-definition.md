@@ -70,15 +70,11 @@ Adapted for inclusion, fill in the worksheet with community members, not for the
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                      |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------ |
-| Safe Spaces                            |           |                                                                          |
-| Clear Communication                    |           |                                                                          |
-| Representativeness of the community    |           |                                                                          |
-| Knowledge Equity                       |     ✓     | Community members and researchers define the problem together, as equals |
-| Relationship Building                  |           |                                                                          |
-| Understanding of Needs and Motivations |     ✓     | Surfaces what matters to the community about the issue                   |
-| Diverse Engagement                     |     ✓     | Involves the people affected from the very first step of the research    |
+✓ **Knowledge Equity:** Community members and researchers define the problem together, as equals
+
+✓ **Understanding of Needs and Motivations:** Surfaces what matters to the community about the issue
+
+✓ **Diverse Engagement:** Involves the people affected from the very first step of the research
 
 ## Where it has been used
 

@@ -66,15 +66,11 @@ The Building Partnerships Map helps a CO plan these partnerships deliberately, p
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                         |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                             |
-| Clear Communication                    |     ✓     | Partners agree where they stand and what to expect at each phase                            |
-| Representativeness of the community    |     ✓     | Partners help the CO reach groups it is not yet in contact with                             |
-| Knowledge Equity                       |           |                                                                                             |
-| Relationship Building                  |     ✓     | Plans long-term, two-way partnerships with organisations that already work in the community |
-| Understanding of Needs and Motivations |           |                                                                                             |
-| Diverse Engagement                     |           |                                                                                             |
+✓ **Clear Communication:** Partners agree where they stand and what to expect at each phase
+
+✓ **Representativeness of the community:** Partners help the CO reach groups it is not yet in contact with
+
+✓ **Relationship Building:** Plans long-term, two-way partnerships with organisations that already work in the community
 
 ## Where it has been used
 

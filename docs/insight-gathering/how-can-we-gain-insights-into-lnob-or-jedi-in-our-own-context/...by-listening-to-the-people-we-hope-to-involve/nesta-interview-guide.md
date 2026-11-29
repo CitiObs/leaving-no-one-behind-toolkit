@@ -70,15 +70,13 @@ Adapted for inclusion, the guide is a way of listening rather than extracting in
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                            |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------ |
-| Safe Spaces                            |     ✓     | Interviews take place where and when the interviewee feels comfortable         |
-| Clear Communication                    |     ✓     | Plans clear, respectful questions and lets people show or draw as well as tell |
-| Representativeness of the community    |           |                                                                                |
-| Knowledge Equity                       |     ✓     | Treats the interviewee as the expert on their own experience                   |
-| Relationship Building                  |           |                                                                                |
-| Understanding of Needs and Motivations |     ✓     | Probes people's experiences, motivations and barriers in their own words       |
-| Diverse Engagement                     |           |                                                                                |
+✓ **Safe Spaces:** Interviews take place where and when the interviewee feels comfortable
+
+✓ **Clear Communication:** Plans clear, respectful questions and lets people show or draw as well as tell
+
+✓ **Knowledge Equity:** Treats the interviewee as the expert on their own experience
+
+✓ **Understanding of Needs and Motivations:** Probes people's experiences, motivations and barriers in their own words
 
 ## Where it has been used
 

@@ -67,15 +67,11 @@ Adapted for inclusion, work through the worksheet once for each group you want t
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                          |
-| -------------------------------------- | :-------: | ------------------------------------------------------------ |
-| Safe Spaces                            |           |                                                              |
-| Clear Communication                    |     ✓     | Adapts messages, languages and channels to each group        |
-| Representativeness of the community    |           |                                                              |
-| Knowledge Equity                       |           |                                                              |
-| Relationship Building                  |     ✓     | Works through trusted messengers and places in the community |
-| Understanding of Needs and Motivations |     ✓     | Weighs what people gain against what taking part costs them  |
-| Diverse Engagement                     |           |                                                              |
+✓ **Clear Communication:** Adapts messages, languages and channels to each group
+
+✓ **Relationship Building:** Works through trusted messengers and places in the community
+
+✓ **Understanding of Needs and Motivations:** Weighs what people gain against what taking part costs them
 
 ## Where it has been used
 

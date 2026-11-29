@@ -81,6 +81,8 @@ Haklay, M. (2013). Citizen science and volunteered geographic information: Overv
 
 Hinsenkamp, M., Rigler, D., Stepankova, O., Shah, H., Gialelis, Y., Pierce, R., Celentano, U., Zhitomirsky-Geffet, M., Vallverdú, J., & Özdemir, D. (2020). _Guidelines for diverse citizen science recruitment_ (CSI-COP Deliverable D2.2). Zenodo. [https://doi.org/10.5281/zenodo.3923820](https://doi.org/10.5281/zenodo.3923820)
 
+Humm, C., & Schrögel, P. (2020). Science for all? Practical recommendations on reaching underserved audiences. _Frontiers in Communication, 5_, 42. [https://doi.org/10.3389/fcomm.2020.00042](https://doi.org/10.3389/fcomm.2020.00042)
+
 IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO. [https://www.ideo.com/post/designkit](https://www.ideo.com/post/designkit)
 
 IDEO. (2011). _Human centered design toolkit_ (2nd ed.). IDEO. [http://www.ideo.com/work/human-centered-design-toolkit/](http://www.ideo.com/work/human-centered-design-toolkit/)

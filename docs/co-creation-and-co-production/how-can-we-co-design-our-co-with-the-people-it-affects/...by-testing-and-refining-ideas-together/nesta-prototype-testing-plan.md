@@ -67,15 +67,11 @@ Adapted for inclusion, test prototypes with people from the groups you want to i
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                |
-| -------------------------------------- | :-------: | ---------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                    |
-| Clear Communication                    |     ✓     | Closes the loop by telling testers what changed as a result of their feedback      |
-| Representativeness of the community    |           |                                                                                    |
-| Knowledge Equity                       |     ✓     | Treats testers' feedback as part of the design, not an afterthought                |
-| Relationship Building                  |           |                                                                                    |
-| Understanding of Needs and Motivations |           |                                                                                    |
-| Diverse Engagement                     |     ✓     | Involves people from different groups in testing and improving the CO's activities |
+✓ **Clear Communication:** Closes the loop by telling testers what changed as a result of their feedback
+
+✓ **Knowledge Equity:** Treats testers' feedback as part of the design, not an afterthought
+
+✓ **Diverse Engagement:** Involves people from different groups in testing and improving the CO's activities
 
 ## Where it has been used
 

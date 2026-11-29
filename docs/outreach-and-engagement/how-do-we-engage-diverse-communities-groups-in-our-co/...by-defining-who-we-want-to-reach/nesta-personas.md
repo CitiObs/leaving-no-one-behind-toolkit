@@ -66,15 +66,9 @@ Personas need care in an inclusion context, because a badly made persona turns i
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                   |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                       |
-| Clear Communication                    |           |                                                                                       |
-| Representativeness of the community    |     ✓     | Helps the team keep the groups it wants to reach in view                              |
-| Knowledge Equity                       |           |                                                                                       |
-| Relationship Building                  |           |                                                                                       |
-| Understanding of Needs and Motivations |     ✓     | Keeps the needs, motivations and constraints of real people at the centre of planning |
-| Diverse Engagement                     |           |                                                                                       |
+✓ **Representativeness of the community:** Helps the team keep the groups it wants to reach in view
+
+✓ **Understanding of Needs and Motivations:** Keeps the needs, motivations and constraints of real people at the centre of planning
 
 ## Where it has been used
 

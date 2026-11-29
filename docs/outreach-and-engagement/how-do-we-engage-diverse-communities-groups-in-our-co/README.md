@@ -91,6 +91,7 @@ Map4Rec engaged Ukrainian refugee children in exploring and mapping informal pla
 * [NESTA Marketing Mix](...by-tailoring-how-we-reach-out/nesta-marketing-mix.md)
 * [Inclusive approaches for d/Deaf and Hard of Hearing](...by-tailoring-how-we-reach-out/inclusive-approaches-for-d-deaf-and-hard-of-hearing.md)
 * [Best practices for a diverse and inclusive project](...by-tailoring-how-we-reach-out/best-practices-for-a-diverse-and-inclusive-project.md)
+* [Science for All? Practical Recommendations on Reaching Underserved Audiences](...by-tailoring-how-we-reach-out/science-for-all-practical-recommendations.md)
 
 [_…by mapping their experience of taking part?_](...by-mapping-their-experience-of-taking-part/)
 

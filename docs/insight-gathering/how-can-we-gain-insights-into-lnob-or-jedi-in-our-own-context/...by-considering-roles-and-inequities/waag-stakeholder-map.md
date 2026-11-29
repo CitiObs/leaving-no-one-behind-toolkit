@@ -65,15 +65,11 @@ For a Citizen Observatory (CO), the map has a second use: it shows who is missin
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                    |
-| -------------------------------------- | :-------: | -------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                        |
-| Clear Communication                    |     ✓     | Makes roles, responsibilities and expectations explicit for all partners               |
-| Representativeness of the community    |     ✓     | Asks who is missing from the collaboration                                             |
-| Knowledge Equity                       |           |                                                                                        |
-| Relationship Building                  |     ✓     | Gives partners a shared picture of the collaboration and how they relate to each other |
-| Understanding of Needs and Motivations |           |                                                                                        |
-| Diverse Engagement                     |           |                                                                                        |
+✓ **Clear Communication:** Makes roles, responsibilities and expectations explicit for all partners
+
+✓ **Representativeness of the community:** Asks who is missing from the collaboration
+
+✓ **Relationship Building:** Gives partners a shared picture of the collaboration and how they relate to each other
 
 ## Where it has been used
 

@@ -63,15 +63,7 @@ Adapted for inclusion, apply the questions to a specific barrier, such as "Our t
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                          |
-| -------------------------------------- | :-------: | ------------------------------------------------------------ |
-| Safe Spaces                            |           |                                                              |
-| Clear Communication                    |           |                                                              |
-| Representativeness of the community    |           |                                                              |
-| Knowledge Equity                       |           |                                                              |
-| Relationship Building                  |           |                                                              |
-| Understanding of Needs and Motivations |           |                                                              |
-| Diverse Engagement                     |     ✓     | Generates concrete changes so that more groups can take part |
+✓ **Diverse Engagement:** Generates concrete changes so that more groups can take part
 
 ## Where it has been used
 

@@ -68,15 +68,11 @@ Adapted for inclusion, the tool asks who is most affected by the issue, who the 
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                          |
-| -------------------------------------- | :-------: | ---------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                              |
-| Clear Communication                    |           |                                                                              |
-| Representativeness of the community    |     ✓     | Asks who is most affected and who the CO hopes to reach                      |
-| Knowledge Equity                       |     ✓     | Community representatives help shape and test the plan's assumptions         |
-| Relationship Building                  |           |                                                                              |
-| Understanding of Needs and Motivations |           |                                                                              |
-| Diverse Engagement                     |     ✓     | Makes the involvement of diverse groups an explicit outcome of the CO's plan |
+✓ **Representativeness of the community:** Asks who is most affected and who the CO hopes to reach
+
+✓ **Knowledge Equity:** Community representatives help shape and test the plan's assumptions
+
+✓ **Diverse Engagement:** Makes the involvement of diverse groups an explicit outcome of the CO's plan
 
 ## Where it has been used
 

@@ -67,15 +67,9 @@ Adapted for inclusion, the "beneficiaries" perspective becomes a question about 
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                               |
-| -------------------------------------- | :-------: | ----------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                   |
-| Clear Communication                    |           |                                                                   |
-| Representativeness of the community    |           |                                                                   |
-| Knowledge Equity                       |           |                                                                   |
-| Relationship Building                  |           |                                                                   |
-| Understanding of Needs and Motivations |     ✓     | Considers what each group would gain or lose from taking part     |
-| Diverse Engagement                     |     ✓     | Plans evidence of whether diverse groups are involved and benefit |
+✓ **Understanding of Needs and Motivations:** Considers what each group would gain or lose from taking part
+
+✓ **Diverse Engagement:** Plans evidence of whether diverse groups are involved and benefit
 
 ## Where it has been used
 

@@ -66,15 +66,11 @@ For a Citizen Observatory (CO), this matters because the same issue is experienc
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                   |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                       |
-| Clear Communication                    |           |                                                                                       |
-| Representativeness of the community    |           |                                                                                       |
-| Knowledge Equity                       |     ✓     | Treats each person's everyday experience as valid knowledge about the issue           |
-| Relationship Building                  |     ✓     | Presenting and discussing timelines builds understanding between community members    |
-| Understanding of Needs and Motivations |     ✓     | Shows how differently the issue affects people, and what is at stake for each of them |
-| Diverse Engagement                     |           |                                                                                       |
+✓ **Knowledge Equity:** Treats each person's everyday experience as valid knowledge about the issue
+
+✓ **Relationship Building:** Presenting and discussing timelines builds understanding between community members
+
+✓ **Understanding of Needs and Motivations:** Shows how differently the issue affects people, and what is at stake for each of them
 
 ## Where it has been used
 

@@ -71,15 +71,11 @@ The method helps a CO see its area through the lens of environmental justice. It
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                 |
-| -------------------------------------- | :-------: | ----------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                     |
-| Clear Communication                    |     ✓     | Painting on a satellite image makes complex data easy to see and discuss            |
-| Representativeness of the community    |     ✓     | Asks directly which communities experience higher impacts and which are left behind |
-| Knowledge Equity                       |     ✓     | Places local knowledge alongside formal monitoring and demographic data             |
-| Relationship Building                  |           |                                                                                     |
-| Understanding of Needs and Motivations |           |                                                                                     |
-| Diverse Engagement                     |           |                                                                                     |
+✓ **Clear Communication:** Painting on a satellite image makes complex data easy to see and discuss
+
+✓ **Representativeness of the community:** Asks directly which communities experience higher impacts and which are left behind
+
+✓ **Knowledge Equity:** Places local knowledge alongside formal monitoring and demographic data
 
 ## Where it has been used
 

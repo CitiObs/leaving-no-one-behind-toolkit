@@ -64,15 +64,9 @@ Used for inclusion, the ladder helps the team move from "Why don't people join u
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                       |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                           |
-| Clear Communication                    |     ✓     | Helps the team write clear, open questions, tested with community members |
-| Representativeness of the community    |           |                                                                           |
-| Knowledge Equity                       |           |                                                                           |
-| Relationship Building                  |           |                                                                           |
-| Understanding of Needs and Motivations |     ✓     | Builds questions that reach people's motivations and barriers             |
-| Diverse Engagement                     |           |                                                                           |
+✓ **Clear Communication:** Helps the team write clear, open questions, tested with community members
+
+✓ **Understanding of Needs and Motivations:** Builds questions that reach people's motivations and barriers
 
 ## Where it has been used
 

@@ -69,15 +69,11 @@ Shadowing must be done with care. Ask permission, explain why you are there, and
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                           |
-| -------------------------------------- | :-------: | --------------------------------------------------------------------------------------------- |
-| Safe Spaces                            |     ✓     | With informed consent and the participant in control, people can take part on their own terms |
-| Clear Communication                    |           |                                                                                               |
-| Representativeness of the community    |           |                                                                                               |
-| Knowledge Equity                       |     ✓     | Treats people's own routines and choices as the source of knowledge                           |
-| Relationship Building                  |           |                                                                                               |
-| Understanding of Needs and Motivations |     ✓     | Shows the everyday constraints and motivations behind whether people take part                |
-| Diverse Engagement                     |           |                                                                                               |
+✓ **Safe Spaces:** With informed consent and the participant in control, people can take part on their own terms
+
+✓ **Knowledge Equity:** Treats people's own routines and choices as the source of knowledge
+
+✓ **Understanding of Needs and Motivations:** Shows the everyday constraints and motivations behind whether people take part
 
 ## Where it has been used
 

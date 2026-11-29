@@ -68,15 +68,11 @@ Adapted for inclusion, the tour can follow the routes a resident takes every day
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                   |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                       |
-| Clear Communication                    |           |                                                                                       |
-| Representativeness of the community    |           |                                                                                       |
-| Knowledge Equity                       |     ✓     | A community guide shapes the route and how it is read, so local knowledge leads       |
-| Relationship Building                  |     ✓     | Takes the team out to where people live, rather than expecting them to come to the CO |
-| Understanding of Needs and Motivations |     ✓     | Reveals everyday barriers and needs by experiencing them first-hand                   |
-| Diverse Engagement                     |           |                                                                                       |
+✓ **Knowledge Equity:** A community guide shapes the route and how it is read, so local knowledge leads
+
+✓ **Relationship Building:** Takes the team out to where people live, rather than expecting them to come to the CO
+
+✓ **Understanding of Needs and Motivations:** Reveals everyday barriers and needs by experiencing them first-hand
 
 ## Where it has been used
 

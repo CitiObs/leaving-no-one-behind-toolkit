@@ -66,15 +66,9 @@ Used for inclusion, the tool helps a team check whether equity, diversity and in
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                   |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                       |
-| Clear Communication                    |     ✓     | Gives the team a shared vocabulary for what it values and why                         |
-| Representativeness of the community    |           |                                                                                       |
-| Knowledge Equity                       |           |                                                                                       |
-| Relationship Building                  |     ✓     | Agreed values give partners and communities a clear picture of what the CO stands for |
-| Understanding of Needs and Motivations |           |                                                                                       |
-| Diverse Engagement                     |           |                                                                                       |
+✓ **Clear Communication:** Gives the team a shared vocabulary for what it values and why
+
+✓ **Relationship Building:** Agreed values give partners and communities a clear picture of what the CO stands for
 
 ## Where it has been used
 

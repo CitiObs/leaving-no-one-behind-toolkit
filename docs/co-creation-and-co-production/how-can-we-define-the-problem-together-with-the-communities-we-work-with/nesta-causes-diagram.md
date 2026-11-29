@@ -67,15 +67,9 @@ Adapted for inclusion, use the diagram to bring local and lived knowledge alongs
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                    |
-| -------------------------------------- | :-------: | ---------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                        |
-| Clear Communication                    |           |                                                                        |
-| Representativeness of the community    |           |                                                                        |
-| Knowledge Equity                       |     ✓     | Brings residents' everyday knowledge together with scientific evidence |
-| Relationship Building                  |           |                                                                        |
-| Understanding of Needs and Motivations |           |                                                                        |
-| Diverse Engagement                     |     ✓     | Community members shape how the problem is understood                  |
+✓ **Knowledge Equity:** Brings residents' everyday knowledge together with scientific evidence
+
+✓ **Diverse Engagement:** Community members shape how the problem is understood
 
 ## Where it has been used
 

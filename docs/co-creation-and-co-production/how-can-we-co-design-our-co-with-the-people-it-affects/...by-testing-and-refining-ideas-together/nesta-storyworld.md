@@ -68,15 +68,9 @@ DIY suggests three uses: as preparation for a creative workshop, as a team activ
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                              |
-| -------------------------------------- | :-------: | -------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                  |
-| Clear Communication                    |           |                                                                                  |
-| Representativeness of the community    |           |                                                                                  |
-| Knowledge Equity                       |     ✓     | Participants can build their own profile and decide how their world is described |
-| Relationship Building                  |           |                                                                                  |
-| Understanding of Needs and Motivations |     ✓     | Keeps the team's ideas grounded in people's real lives and needs                 |
-| Diverse Engagement                     |           |                                                                                  |
+✓ **Knowledge Equity:** Participants can build their own profile and decide how their world is described
+
+✓ **Understanding of Needs and Motivations:** Keeps the team's ideas grounded in people's real lives and needs
 
 ## Where it has been used
 

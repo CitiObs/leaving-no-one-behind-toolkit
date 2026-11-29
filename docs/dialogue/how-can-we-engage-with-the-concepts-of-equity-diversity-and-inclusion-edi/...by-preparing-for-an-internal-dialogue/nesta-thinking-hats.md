@@ -68,15 +68,11 @@ For inclusion work, use the hats to look at one concrete question, such as "Who 
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                            |
-| -------------------------------------- | :-------: | ---------------------------------------------------------------------------------------------- |
-| Safe Spaces                            |     ✓     | Each hat gives people permission to raise feelings and doubts without having to defend them    |
-| Clear Communication                    |     ✓     | A shared structure means everyone knows what kind of contribution is wanted at each moment     |
-| Representativeness of the community    |           |                                                                                                |
-| Knowledge Equity                       |     ✓     | Facts, feelings and lived experience are treated as equally valid ways of looking at the issue |
-| Relationship Building                  |           |                                                                                                |
-| Understanding of Needs and Motivations |           |                                                                                                |
-| Diverse Engagement                     |           |                                                                                                |
+✓ **Safe Spaces:** Each hat gives people permission to raise feelings and doubts without having to defend them
+
+✓ **Clear Communication:** A shared structure means everyone knows what kind of contribution is wanted at each moment
+
+✓ **Knowledge Equity:** Facts, feelings and lived experience are treated as equally valid ways of looking at the issue
 
 ## Where it has been used
 

@@ -159,15 +159,15 @@ After the session, document the results as planned and share them back with the 
 
 The Creative Workshop is built around co-creation with the people affected by an issue, which makes it a strong format for valuing their knowledge and involving them in shaping a Citizen Observatory. Who takes part, and how safe they feel to contribute, depend on the CO's own outreach and facilitation, as the method itself does not prescribe either.
 
-| Principle                              | Addressed | How                                                                                                       |
-| -------------------------------------- | :-------: | --------------------------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                                           |
-| Clear Communication                    |     ✓     | The plan is introduced at the start, and each group's work in progress is shared with everyone            |
-| Representativeness of the community    |           |                                                                                                           |
-| Knowledge Equity                       |     ✓     | People who experience the problem co-create ideas alongside partners and outside experts                  |
-| Relationship Building                  |     ✓     | Brings the CO team, partners and community together to work side by side                                  |
-| Understanding of Needs and Motivations |     ✓     | Sharing experiences, and steps such as creating personas, bring participants' needs and barriers to light |
-| Diverse Engagement                     |     ✓     | The people affected help to generate and select the ideas the CO goes on to develop                       |
+✓ **Clear Communication:** The plan is introduced at the start, and each group's work in progress is shared with everyone
+
+✓ **Knowledge Equity:** People who experience the problem co-create ideas alongside partners and outside experts
+
+✓ **Relationship Building:** Brings the CO team, partners and community together to work side by side
+
+✓ **Understanding of Needs and Motivations:** Sharing experiences, and steps such as creating personas, bring participants' needs and barriers to light
+
+✓ **Diverse Engagement:** The people affected help to generate and select the ideas the CO goes on to develop
 
 ## Where it has been used
 

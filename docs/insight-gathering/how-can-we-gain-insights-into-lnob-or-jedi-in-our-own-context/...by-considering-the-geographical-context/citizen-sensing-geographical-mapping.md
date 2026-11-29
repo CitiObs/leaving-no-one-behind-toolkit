@@ -69,15 +69,13 @@ Later, when the CO is ready to start measuring, the same map helps the group pla
 
 ## Inclusivity principles
 
-| Principle                              | Addressed | How                                                                                   |
-| -------------------------------------- | :-------: | ------------------------------------------------------------------------------------- |
-| Safe Spaces                            |           |                                                                                       |
-| Clear Communication                    |     ✓     | A shared visual map lets people take part without relying on technical language       |
-| Representativeness of the community    |           |                                                                                       |
-| Knowledge Equity                       |     ✓     | Treats residents as the experts on their own neighbourhood                            |
-| Relationship Building                  |     ✓     | Group mapping and presentations bring residents and stakeholders together             |
-| Understanding of Needs and Motivations |     ✓     | Shows where people experience the issue and which places and resources matter to them |
-| Diverse Engagement                     |           |                                                                                       |
+✓ **Clear Communication:** A shared visual map lets people take part without relying on technical language
+
+✓ **Knowledge Equity:** Treats residents as the experts on their own neighbourhood
+
+✓ **Relationship Building:** Group mapping and presentations bring residents and stakeholders together
+
+✓ **Understanding of Needs and Motivations:** Shows where people experience the issue and which places and resources matter to them
 
 ## Where it has been used
 
