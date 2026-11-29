@@ -14,10 +14,20 @@ In the section below we briefly introduce and describe the selected methods, alo
 
 ## Resources in this section
 
+[_…by considering the geographical context?_](...by-considering-the-geographical-context/)
+
+* [Citizen Sensing Geographical Mapping](...by-considering-the-geographical-context/citizen-sensing-geographical-mapping.md)
+* [Painted Layers on the Map](...by-considering-the-geographical-context/painted-layers-on-the-map.md)
+
 [_…by considering lived experience in the living environment?_](...by-considering-lived-experience-in-the-living-environment/)
 
 * [NESTA Experience Tour](...by-considering-lived-experience-in-the-living-environment/nesta-experience-tour.md)
 * [NESTA Shadowing](...by-considering-lived-experience-in-the-living-environment/nesta-shadowing.md)
+* [Citizen Sensing Empathy Timeline](...by-considering-lived-experience-in-the-living-environment/citizen-sensing-empathy-timeline.md)
+
+[_…by considering roles and inequities?_](...by-considering-roles-and-inequities/)
+
+* [Waag Stakeholder Map](...by-considering-roles-and-inequities/waag-stakeholder-map.md)
 
 [_…by listening to the people we hope to involve?_](...by-listening-to-the-people-we-hope-to-involve/)
 

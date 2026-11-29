@@ -35,7 +35,11 @@ Chase, J., Russo, P., Roche, J. (2023). _GlobalScape Workshop Materials: Justice
 
 CitiMeasure, May 31, 2023. [Closing the gap: how cities are ensuring digital inclusion](https://citimeasure.eu/closing-the-gap-how-cities-are-ensuring-digital-inclusion/)
 
+Citizen Science Lab, Leiden University. (n.d.). _Painted Layers on the Map_ \[Workshop method]. CitiObs project, plenary workshop, Barcelona.
+
 CitSci4all. (n.d.) _Toolkit for Citizen Science for climate change initiatives with Deaf and hard-of-hearing adults (DHH)_. [https://citsci4all.eu/citizen-science-toolkit/](https://citsci4all.eu/citizen-science-toolkit/)
+
+CitSci4All. (2022). _Guide on Deaf and Hard of Hearing adults' engagement in citizen science projects for climate change_ (synthesised version, Project Result 1). Erasmus+ project 2021-1-FR01-KA220-ADU-000035221. [https://citsci4all.eu/wp-content/uploads/2022/08/PR1.6.The-Guide\_Synthesised\_Version\_Final\_EN\_v4.pdf](https://citsci4all.eu/wp-content/uploads/2022/08/PR1.6.The-Guide_Synthesised_Version_Final_EN_v4.pdf)
 
 CIVICUS, Development Initiatives & Project Everyone (2016). _Leave No One Behind Toolkit_. Leave No One Behind Partnership. [www.leavenoonebehind.global](http://www.leavenoonebehind.global)
 
@@ -44,6 +48,8 @@ Collective Impact Forum. (2023). _Racial Equity Toolkit_. (Requires sign-up) [ht
 Cooper, C. B., Hawn, C. L., Larson, L. R., Parrish, J. K., Bowser, G., Cavalier, D., Dunn, R. R., Haklay, M., Gupta, K. K., Jelks, N. O., Johnson, V. A., Katti, M., Leggett, Z., Wilson, O. R., & Wilson, S. (2021). Inclusion in citizen science: The conundrum of rebranding. _Science, 372_(6549), 1386–1388. [https://doi.org/10.1126/science.abi6487](https://doi.org/10.1126/science.abi6487)
 
 Corburn, J., Osleeb, J., & Porter, M. (2006). Urban asthma and the neighbourhood environment in New York City. _Health & Place, 12_(2), 167–179. [https://doi.org/10.1016/j.healthplace.2004.11.002](https://doi.org/10.1016/j.healthplace.2004.11.002)
+
+CSI-COP. (2020). _CSI-COP framework for engaging citizen scientists_ (Deliverable D2.3). Zenodo. [https://doi.org/10.5281/zenodo.4066515](https://doi.org/10.5281/zenodo.4066515)
 
 da Schio, N. (2022). The empowering virtues of citizen science: Claiming clean air in Brussels. _Engaging Science, Technology, and Society, 8_(1), 29–52. [https://doi.org/10.17351/ests2022.795](https://doi.org/10.17351/ests2022.795)
 
@@ -61,6 +67,8 @@ Diversci. (n.d.). _First Aid Kit_. Diversci. [https://www.diversci.eu/first-aid-
 
 Eberle, B. (1997). _Scamper worksheet_. Prufrock Press. Current edition (2008): [https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462](https://www.routledge.com/Scamper-Creative-Games-and-Activities-for-Imagination-Development-Combined/Eberle/p/book/9781593633462)
 
+European Citizen Science Association. (n.d.). _Diversity & inclusiveness workshop #1: How dominant white culture manifests in citizen/community science_ \[Video]. YouTube. [https://youtu.be/7CpCEM95Plg](https://youtu.be/7CpCEM95Plg)
+
 Fletcher, A. (2008). _Hart’s Ladder of Participation_. [https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder\_of\_Participation\_1.pdf](https://higherlogicdownload.s3.amazonaws.com/ASTC/00e37246-8bd9-481f-900c-ad9d6b6b3393/UploadedImages/Ladder_of_Participation_1.pdf)
 
 Gabrys, J. (2017). Citizen sensing, air pollution and fracking: From ‘caring about your air’ to speculative practices of evidencing harm. _The Sociological Review, 65_(2\_suppl), 172–192. [https://doi.org/10.1177/0081176917710421](https://doi.org/10.1177/0081176917710421)
@@ -70,6 +78,8 @@ Gharesifard, M., Vivas Lalinde, I. et al. (2022). _CitiMeasure Guidelines on Com
 Glynn, M., Branfield, F., Beresford, P., Bewley, C., Croft, S., Fleming, J., & Postle, K. (2011). _Making a Change: A guide to running successful and accessible workshops and training_. Shaping Our Lives. [https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/](https://shapingourlives.org.uk/report/making-a-change-a-guide-to-running-successful-and-accessible-workshops-and-training/)
 
 Haklay, M. (2013). Citizen science and volunteered geographic information: Overview and typology of participation. In D. Sui, S. Elwood, & M. Goodchild (Eds.), _Crowdsourcing geographic knowledge: Volunteered geographic information (VGI) in theory and practice_ (pp. 105–122). Springer. [https://doi.org/10.1007/978-94-007-4587-2\_7](https://doi.org/10.1007/978-94-007-4587-2_7)
+
+Hinsenkamp, M., Rigler, D., Stepankova, O., Shah, H., Gialelis, Y., Pierce, R., Celentano, U., Zhitomirsky-Geffet, M., Vallverdú, J., & Özdemir, D. (2020). _Guidelines for diverse citizen science recruitment_ (CSI-COP Deliverable D2.2). Zenodo. [https://doi.org/10.5281/zenodo.3923820](https://doi.org/10.5281/zenodo.3923820)
 
 IDEO & Bill & Melinda Gates Foundation. (2012). _Human centred design toolkit_. IDEO. [https://www.ideo.com/post/designkit](https://www.ideo.com/post/designkit)
 
@@ -85,7 +95,13 @@ Kharas, H., McArthur, J. W., & Ohno, I. (2019). _Leave No One Behind. Time for S
 
 Kieslinger, B., Mayer, K., Schaefer, T., & Schuerz, S. (2022). _Whitepaper on co-evaluation of citizen social science_. Zenodo. [https://doi.org/10.5281/zenodo.7139025](https://doi.org/10.5281/zenodo.7139025)
 
+Knowle West Media Centre. (2022). _A-Z of Care_ \[Card set]. Creativity + Care programme. [https://kwmc.org.uk/archive-sites/bristolapproach/resources/a-z-of-care/index.html](https://kwmc.org.uk/archive-sites/bristolapproach/resources/a-z-of-care/index.html)
+
 Leave No One Behind Partnership / Project Everyone (2016). _Leave No One Behind Film_. Available via YouTube: [https://www.youtube.com/watch?v=pBqe8JD62QE](https://www.youtube.com/watch?v=pBqe8JD62QE)
+
+López Belloso, M., Segú Odriozola, M., & Beloki Marañon, U. (2024). _SOCIO-BEE checklist for social inclusion_. SOCIO-BEE project, Universidad de Deusto. [https://socio-bee.eu/wp-content/uploads/2024/07/SOCIO-BEE-Inclusion-checklist.pdf](https://socio-bee.eu/wp-content/uploads/2024/07/SOCIO-BEE-Inclusion-checklist.pdf)
+
+Martens, E., & Oomen, W. (2023). _Basic principles for inclusive communication for international cooperation_. Partos Innovation Hub; Humanitarian Communication Expertise Centre (HuCom). [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
 
 Mullen, C., Flores, A., Grineski, S., & Collins, T. (2022). Exploring the distributional environmental justice implications of an air quality monitoring network in Los Angeles County. _Environmental Research, 206_, 112612. [https://doi.org/10.1016/j.envres.2021.112612](https://doi.org/10.1016/j.envres.2021.112612)
 
@@ -155,8 +171,6 @@ Pandya, R.E. (2012), A framework for engaging diverse communities in citizen sci
 
 Partos. (n.d.). _Community of Practice on Inclusive Communication_. Partos. [https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/](https://www.partos.nl/werkgroep/community-of-practice-inclusive-communications/)
 
-Partos. (n.d.). _Inclusive Communication Guiding Principles_. Partos. [https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication\_EN\_Principles.pdf](https://www.partos.nl/wp-content/uploads/2023/12/InclusiveCommunication_EN_Principles.pdf)
-
 Partos. (n.d.). _Leave No One Behind Platform_. Partos. [https://www.partos.nl/werkgroep/leave-no-one-behind-platform/](https://www.partos.nl/werkgroep/leave-no-one-behind-platform/)
 
 Passani, A., & Ancona, A. (2023). _IMPETUS D5.1 Impact assessment methodology and collaterals_. Zenodo. [https://doi.org/10.5281/zenodo.10277363](https://doi.org/10.5281/zenodo.10277363)
@@ -166,6 +180,8 @@ Pateman, R. M., & West, S. E. (2023). Citizen science: Pathways to impact and wh
 Polaine, A., Løvlie, L., & Reason, B. (2013). _Service design: From insight to implementation_. Rosenfeld Media. [https://polaine.com/books](https://polaine.com/books)
 
 Pritchard, H., & Gabrys, J. (2016). From citizen sensing to collective monitoring: Working through the perceptive and affective problematics of environmental pollution. _GeoHumanities, 2_(2), 354–371. [https://doi.org/10.1080/2373566X.2016.1234355](https://doi.org/10.1080/2373566X.2016.1234355)
+
+Raijmakers, B., Ruarus, I., Kreutzer, P., & van Leeuwen, T. (2024). _Handboek publiek-civiele samenwerking_ \[Handbook for public-civic collaboration]. Waag Futurelab; STBY. [https://waag.org/en/article/toolkit-public-civic-collaboration/](https://waag.org/en/article/toolkit-public-civic-collaboration/)
 
 Rickenbacker, H., Brown, F., & Bilec, M. (2019). Creating environmental consciousness in underserved communities: Implementation and outcomes of community-based environmental justice and air pollution research. _Sustainable Cities and Society, 47_, 101473. [https://doi.org/10.1016/j.scs.2019.101473](https://doi.org/10.1016/j.scs.2019.101473)
 
@@ -193,6 +209,8 @@ UN Sustainable Development Group (UNSDG). (2022). _Operationalizing Leaving No O
 
 UNICEF. (2021). _A guidance Note for Leaving No One Behind (LNOB)_. UNICEF. [https://www.unicef.org/media/102136/file/LNOB-in-WASH-Guidance-Note.pdf](https://www.unicef.org/media/102136/file/LNOB-in-WASH-Guidance-Note.pdf)
 
+United Nations. (2006). _Convention on the Rights of Persons with Disabilities_. [https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities)
+
 United Nations (UN). (1948) Universal Declaration of Human Rights. [https://www.un.org/en/about-us/universal-declaration-of-human-rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) \[Accessed 8 August 2024].
 
 United Nations Development Programme. (2018). _What does it mean to leave no one behind? A UNDP discussion paper and framework for implementation_. [https://www.undp.org/publications/what-does-it-mean-leave-no-one-behind](https://www.undp.org/publications/what-does-it-mean-leave-no-one-behind)
@@ -210,6 +228,8 @@ W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https:
 Wiarda, Giannelos, Schuerz, Reber, & Doorn. (2023). Ethics Framework and Guidelines for Participatory Processes in the Activities of Research Funding Organizations. Zenodo. [https://doi.org/10.5281/zenodo.8089673](https://doi.org/10.5281/zenodo.8089673)
 
 Wöhrer, V., Buchner, T., Kerschhofer-Puhalo, N., Kieslinger, B., Mayer, K., Schuerz, S., Streicher, B., et al. (2021). 'Hard to reach' or 'easy to ignore'. Strategies and reflections on including co-researchers. _Proceedings of Austrian Citizen Science Conference 2020 — PoS(ACSC2020)_, 017. [https://doi.org/10.22323/1.393.0017](https://doi.org/10.22323/1.393.0017)
+
+Woods, M., Balestrini, M., Bejtullahu, S., Bocconi, S., Boerwinkel, G., Boonstra, M., Boschman, D.-S., Camprodon, G., Coulson, S., Diez, T., Fazey, I., Hemment, D., van den Horn, C., Ilazi, T., Jansen-Dings, I., Kresin, F., McQuillan, D., Nascimento, S., Pareschi, E., … Seiz, G. (2018). _Citizen sensing: A toolkit_. Making Sense. [https://doi.org/10.20933/100001112](https://doi.org/10.20933/100001112)
 
 YESTEM. (n.d.). _The Equity Compass_. [https://yestem.org/tools/the-equity-compass/](https://yestem.org/tools/the-equity-compass/)
 

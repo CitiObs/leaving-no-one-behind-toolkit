@@ -40,7 +40,9 @@ Also developed by Waag Smart Citizen Lab for the Citizen Sensing Toolkit, the ai
 
 <figure><img src="../../../.gitbook/assets/Picture5.png" alt="" width="331"><figcaption></figcaption></figure>
 
-Drawing an empathy timeline helps stakeholders to better understand each other and to look at different sides of the problem and how it is experienced. Using this method helps community members to become aware of their own subjective viewpoints on environmental problems, to think about their own personal perceptions, and to consider what their own role in the issue might be. This reflexivity can be achieved by having community members talk about the ways that they are affected by the issue, but also the ways that they contribute to it. An empathy timeline facilitates community building by bringing people together to discuss issues and consider them in a way that they perhaps have not often done before. (**Source:** [https://waag.org/sites/waag/files/2018-03/Citizen-Sensing-A-Toolkit.pdf](https://waag.org/sites/waag/files/2018-03/Citizen-Sensing-A-Toolkit.pdf))
+Drawing two timelines of the past 24 hours, one of how they were affected by an environmental issue and one of how they contributed to it, helps community members look at different sides of the problem, become aware of their own viewpoints, and consider their own role in the issue. Presenting the timelines to each other also builds understanding within the community.
+
+The [Citizen Sensing Empathy Timeline](citizen-sensing-empathy-timeline.md) page explains how to run it, step by step.
 
 ## The Experience Mapping Method
 

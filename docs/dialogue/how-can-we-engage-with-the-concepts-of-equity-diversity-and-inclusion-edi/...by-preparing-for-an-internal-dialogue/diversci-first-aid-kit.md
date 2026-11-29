@@ -45,7 +45,7 @@ The First Aid Kit is part of the DiverSci toolkit for science engagement organis
 ## Related tools
 
 * [Diversci Spark — Self-Evaluation Workshop](diversci-spark-self-evaluation-workshop.md)
-* [DiverSci EDI Indicators](../../../planning/how-can-we-set-inclusion-goals-and-plan-how-to-reach-them/)
+* [DiverSci EDI Indicators](../../../planning/how-can-we-set-inclusion-goals-and-plan-how-to-reach-them/diversci-edi-indicators.md)
 
 ## Source
 
