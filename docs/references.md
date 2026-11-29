@@ -235,9 +235,9 @@ United Nations, Department of Economic and Social Affairs (UN). (2015a). _2030 A
 
 Varga, D., Doran, C., Ortega, B., & Segú Odriozola, M. (2023). How can inclusive citizen science transform the Sustainable Development Agenda? Recommendations for a wider and more meaningful inclusion in the design of citizen science initiatives. _Citizen Science: Theory and Practice, 8_(1), 29. [https://doi.org/10.5334/cstp.572](https://doi.org/10.5334/cstp.572)
 
-Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_ (Version 1). Zenodo. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761)
+Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_. Zenodo. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761)
 
-Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
+Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)
 
 W3C. (n.d.). _Resources for Getting Started with Digital Accessibility_. [https://www.w3.org/WAI/roles/new/](https://www.w3.org/WAI/roles/new/)
 

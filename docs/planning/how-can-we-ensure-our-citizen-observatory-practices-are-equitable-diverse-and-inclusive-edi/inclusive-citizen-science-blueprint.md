@@ -109,4 +109,4 @@ SOURCE: Temmerman, L. (2026). _Urban ReLeaf Tool – Inclusive Citizen Science B
 
 Temmerman, L. (2026). _Urban ReLeaf Tool – Inclusive Citizen Science Blueprint_. Zenodo. [https://doi.org/10.5281/zenodo.24472074](https://doi.org/10.5281/zenodo.24472074)
 
-Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
+Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)

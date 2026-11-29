@@ -87,7 +87,7 @@ The checklist was written for the events of the six Urban ReLeaf pilot cities, a
 
 ## Source and downloads
 
-SOURCE: Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_ (Version 1). Zenodo. Licensed under CC BY-SA 4.0. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761). From [The Urban ReLeaf Toolkit](the-urban-releaf-toolkit.md) (Veeckman et al., 2026).
+SOURCE: Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_. Zenodo. Licensed under CC BY-SA 4.0. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761). From [The Urban ReLeaf Toolkit](the-urban-releaf-toolkit.md) (Veeckman et al., 2026).
 
 * [Checklist for organising inclusive events (PDF, Zenodo)](https://doi.org/10.5281/zenodo.23417761)
 * For checking a venue in more detail: [Shaping Our Lives Venue Accessibility Checklist](https://shapingourlives.org.uk/report/venue-accessibility-checklist/)
@@ -98,6 +98,6 @@ Chautard, A., & Hann, D. C. (2019). _Best practice guide: Developing inclusive c
 
 SPARC. (2017). _Diversity, equity and inclusion: Learnings and next steps. An OpenCon report on conference planning_ (Version 1).
 
-Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_ (Version 1). Zenodo. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761)
+Veeckman, C. (2026). _Urban ReLeaf Tool – Checklist for organising inclusive events_. Zenodo. [https://doi.org/10.5281/zenodo.23417761](https://doi.org/10.5281/zenodo.23417761)
 
-Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
+Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)

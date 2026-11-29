@@ -91,7 +91,7 @@ The toolkit draws on campaigns in the six Urban ReLeaf cities: Athens, Cascais, 
 
 ## Source and downloads
 
-SOURCE: Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. Licensed under CC BY-SA 4.0. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
+SOURCE: Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. Licensed under CC BY-SA 4.0. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)
 
 **The online toolkit**
 
@@ -103,8 +103,8 @@ The online version lets you browse the four actions, read the stories of the six
 
 The 79-page PDF contains every chapter, the stories of the six cities, and the most prominent tools from the repository.
 
-* [The Urban ReLeaf Toolkit (PDF, Zenodo)](https://zenodo.org/records/23797684)
+* [The Urban ReLeaf Toolkit (PDF, Zenodo)](https://doi.org/10.5281/zenodo.23797684)
 
 ## References
 
-Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Urban ReLeaf consortium. [https://doi.org/10.5281/zenodo.21770907](https://doi.org/10.5281/zenodo.21770907)
+Veeckman, C., Temmerman, L., Harwell, T., Moorthy, I., Hager, G., Lampkowski, M., Oliveira, M., Kirby, M., Woods, M., & Bloor, L. (2026). _The Urban ReLeaf Toolkit: Citizen-powered data ecosystems for inclusive and green urban transitions_. Zenodo. [https://doi.org/10.5281/zenodo.23797684](https://doi.org/10.5281/zenodo.23797684)
